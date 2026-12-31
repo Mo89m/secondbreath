@@ -1,0 +1,136 @@
+{
+ "corrections": [
+  {
+   "where": "N37, N39, N40 (against N13, N19, N22): who guards Eric",
+   "problem": "Hawke orders 'never leave him alone', and N13 and N22 show a guard (Quantum 19) glued to Eric. In N37 Eric stands in a doorway with nobody near him, and N39 uses a different man (Quantum 31). The film breaks its own rule at the moment that matters most.",
+   "fix": "Make the second guard in N37 Quantum 19, the same watcher as in N13 and N22: Blake has called him away from Eric's door, his gas mask is on his belt. In N39 the same man comes back round the corner to his post and Eric takes him. In N39 'people' and N40, change Quantum 31 to 19. Add to the N37 picture: 'the guard who never left Eric has just stepped away from that door'.",
+   "weight": "must"
+  },
+  {
+   "where": "N27 to N29: positions round the desk",
+   "problem": "In N27 the desk stands between them and Lily is behind it, by the safe. In N28 she is 'before the desk' and one step back meets the desk's edge. From behind the desk a step back leads to the wall and the open safe, so N29's 'corner between the bodies' cannot follow.",
+   "fix": "N28 place: 'SET A, the end of the desk'. Picture: 'He comes round toward her side. She steps sideways, away from the open panel, to the end of the desk, so that he does not see behind it; her free hand finds the desk's corner and she stops, the corner between them.' The clip AS_OpenLilyBackStep becomes one side step plus the stop (2.8-3.4). He never passes the corner, so he does not see the safe; this also explains why he can tell Hawke only 'she was stealing'.",
+   "weight": "must"
+  },
+  {
+   "where": "N41: Blake in the open hatch, bare face, ash in the air",
+   "problem": "The film says whoever breathes the ash dies. Blake stands in the open hatch with ash falling, no mask, and speaks two lines, while the two guards beside him are masked. The owner's point 2 was exactly this mistake.",
+   "fix": "Blake wears SM_Gas_Mask in N41; both lines come through the filter (no lip sync needed). Face note: 'only the eyes behind the visor: he is counting costs, already elsewhere'; delete 'almost a smile'. Rim light on the visor from the side, no light on the lens axis.",
+   "weight": "must"
+  },
+  {
+   "where": "N19, OP5_H_010 «قفلُها لا يفتحُه إلّا هذه.»",
+   "problem": "1) 'Only this opens it' contradicts the canon and the first tower quest: Walter started D4 by pressing buttons (JM2_030), the player starts it by hand, and the Bible (line 108) says towers are started from their stations. 2) No spoken line in the film ever says what the small black thing is; the owner's point 4 is a flash drive that opens the towers' lock.",
+   "fix": "Replace with «هذه الفلاشةُ تفتحُ قفلَها.» / 'This flash drive opens their lock.' (about 1.8 s, at 0.4). It names the object, stays within the owner's words, and does not say that nothing else can start a tower or who set the lock.",
+   "weight": "must"
+  },
+  {
+   "where": "N31: length and lines",
+   "problem": "At 13 characters a second OP5_L_060 runs from 0.6 to about 3.3 and overlaps the guard at 3.2; OP5_L_070 ends at about 6.5, the last frame. No time is left for the guards to look at each other, leave, and for Lily to wait until the steps are gone.",
+   "fix": "Shot 7.5 s. 0.6 ليلي «بليك يريدُكما في المكتب. الآن!»; 3.0 حارس «ماذا هناك؟»; 3.9 ليلي «لا أعرف. لكنّه غاضبٌ جدًّا!» (ends about 5.7). Guards look at each other 5.0 and leave 5.6; she is alone from 6.6. Cut N35 to 3.0 s (its hand lifts at 2.3). The film becomes 404.6 s, still under 6:45.",
+   "weight": "must"
+  },
+  {
+   "where": "N37: line times",
+   "problem": "The young guard's line (5.8) runs to about 7.3 and Blake's «نفّذ» is set at 7.0: they overlap. The first line touches the second as well, and there is no rest for the focus pull to Eric.",
+   "fix": "Keep 7.5 s and shorten the first line: 0.3 «أختُ المدرّب سرقَت وهربَت.» / 'The trainer's sister stole from us and ran.'; 2.5 «لا أريدُها حيّة. أحضِروا لي جثّتَها.»; 5.3 «إنها طفلة، سيّدي...»; 6.9 «نفّذ.» Focus pull to Eric 4.1-4.8 (on «جثّتَها»); the young guard's head drops at 5.3.",
+   "weight": "should"
+  },
+  {
+   "where": "N41: last line",
+   "problem": "«وحدَه هناك؟ لن يعيشَ يومًا واحدًا.» from 2.9 needs about 2.3 s and runs past the 5.0 s cut; there is no room for him to turn away.",
+   "fix": "«وحدَه؟ لن يعيشَ يومًا واحدًا.» / 'Alone? He won't last one day.' at 2.7 (ends about 4.5). Arm down 4.2 and turn 4.5 stay.",
+   "weight": "should"
+  },
+  {
+   "where": "N23, N24: framing of Lily",
+   "problem": "Hard limit. N23 keeps 'her chest and chin soft' in a close picture. N24 is a low lens at floor level on 'Lily's legs and hands' as she kneels. Neither is needed for the story, and both frame a 16-year-old's body instead of her hands and face.",
+   "fix": "N23: 'globe and hand sharp; behind them only her chin and mouth, soft', the lens placed so that nothing else of her body is in the picture. N24: put the lens at the height of the safe looking along the wall at the panel; show panel, safe door and cold light first, then only her hands and face come down into the light from the side. People: 'Lily (hands, face)'. No legs, no low angle on her.",
+   "weight": "must"
+  },
+  {
+   "where": "N18, N28, N29: framing and delivery",
+   "problem": "Small things that could still be read wrongly: N18 a lens 40 cm above the floor on a girl on her knees, with no direction given; N28 «ما الذي في يدِك؟» spoken 'almost friendly' by a grown man to a girl alone at night, with his shadow coming over her; N28 framed 'chest up' and N29 'from the chest up'.",
+   "fix": "N18: lens in front of her at her face height, never behind or above her. N28 OP5_B_050 delivery: 'flat, cold, a guard's question'; drop 'his shadow comes over the wall' and use the sound of one heavy step. In N28 and N29 write 'head and shoulders' in place of 'chest up'.",
+   "weight": "must"
+  },
+  {
+   "where": "N37: Blake's motive ('hatred, small and personal', 'almost a secret')",
+   "problem": "A man who secretly wants a girl dead for a 'personal' reason invites the audience to guess at a reason the film must never hint at. The real reason (he had her closed fist in his hands, lost her, and hid that from Hawke) is nowhere in the picture.",
+   "fix": "Face note: 'fear for himself: he had her fist in his hands and lost what was in it, and he did not tell Hawke. If she comes back alive she will say so.' Delete 'hatred, small and personal'. In N34, on «فضربَتني», his eyes drop to his own hand (the one that worked at her fist), so the lie is planted.",
+   "weight": "must"
+  },
+  {
+   "where": "N42, NAR_O5_222 «وفي يدِها ما لا يعرفُه.»",
+   "problem": "The 'he' has nobody to refer to: the sentence and the picture are about Lily. To the ear it sounds like a mistake.",
+   "fix": "«وليلي وحدَها على الطريق... وفي يدِها سرٌّ لا يعرفُه أخوها.» / 'And Lily is alone on the road... with a secret in her hand that her brother knows nothing about.' At 0.4 it ends at about 4.6 of 5.0 s. Change it in canon_changes and in the Opening_v3_Final point 14 too.",
+   "weight": "must"
+  },
+  {
+   "where": "N37 and S25: Owen's body",
+   "problem": "In the game Owen is Look 52 (make_hunt1.ps1:54, make_citadel_barracks.ps1:57). The script gives the young guard no body, and the S25 hand is SK_Mechanic_UE5 (opening_v2_eric.py:45), a mechanic's sleeve on the man who wore a guard's uniform a minute earlier.",
+   "fix": "The young guard in N37 is Quantum 52 (SKM_Character_52 + SKM_Character_Body_52), seen from behind (no jaw bone). In S25 film setup a) again with the hand and forearm of Quantum 52, or cover the mechanic's cuff with the same dark sleeve. Voice of OP5_G_040: the voice of أوين in voices.txt (exists), not the voice of حارس; the subtitle shows «حارس».",
+   "weight": "should"
+  },
+  {
+   "where": "Blake's body SK_Security_UE5",
+   "problem": "Checked in the scripts: the same body runs in the street crowd of opening_v2_bite.py:114 (MEN[17]) and is one of the tower crew (opening_towers.py:434). The second choice Man6 (MEN[5]) is in opening_v2_bite.py as well. The villain could be seen as a passer-by seven years earlier.",
+   "fix": "Keep SK_Security_UE5 for Blake and replace MEN[17] at opening_v2_bite.py:114 with a body not used in that shot, for example MEN[14] or MEN[15] (Chef, Doctor: no opening script calls them by index; look at their clothes first). That street shot must then be filmed again, so its status is 'change', not 'keep'. The tower crew is masked (comment in opening_towers.py), so he may stay there if his face cannot be read.",
+   "weight": "should"
+  },
+  {
+   "where": "HUNT_2_084-088 and HUNT_4_040: the drive has no ending",
+   "problem": "Lily tells Eric in chapter 8 that she hid the drive and 'we take it with us', and Hawke says on the bridge 'she has something of mine', but nothing in chapters 11-14 ever takes it, uses it or loses it. SC_JM6_C (she is freed), HUNT_4_080 (Hawke asks only for the spare chip), JM9_290 and FN2_020 all ignore it. The player would wait for it to the end.",
+   "fix": "Ask the owner one question first: what does the drive do beside the two-part key? Until he answers, hold HUNT_2_084-088 and the new HUNT_4_040, and keep only HUNT_2_042. If he accepts the script's proposal (it breaks Hawke's remote shutdown lock), add the smallest ending with them: after C11_C_050, ليلي «انتظر. (تُخرج شيئًا ملفوفًا بقماش) هذه لك. من أجلها هربت.» and إريك «...لهذا كنتِ تنظرين إليّ ولا تتكلمين.»; and open HUNT_4_080 with «الفلاشة لا تهمّني الآن. أريد الشريحة الاحتياطية.» so that Hawke's price stays the chip.",
+   "weight": "must"
+  },
+  {
+   "where": "HUNT_1_050 (new text)",
+   "problem": "Six short sentences in one close-up line. It answers 'why did you help me', turns to his sister, and gives the biggest news of the chapter in one breath; Eric's «...حيّة» then answers something already two sentences old.",
+   "fix": "Split it: HUNT_1_050 أوين «لأنهم أرادوا جثّةَ طفلة. ولي أختٌ في عمرِها... في مزرعة الحصّادين.»; HUNT_1_051 (new) أوين «زرتُها قبل أيام. ورأيتُ ليلي هناك. لم أخبر هوك. ...إنها حيّة.»; then HUNT_1_052 إريك «...حيّة.» Add HUNT_1_051 to Tools/Story/shots_rest.py as 'cu push'.",
+   "weight": "should"
+  },
+  {
+   "where": "canon_changes: places missed",
+   "problem": "These still carry the old story: 18_Eric_and_Mia.md line 109 (chapter 2: on the roof he says why he cannot go to Lily) and line 110 (chapter 3), and row 3 of the chapter table in 00_Story_Bible.md. Owen's scene in Quests.txt (line 563, conv SC_HUNT1_A) now carries the main news of the story, but no notice tells the player.",
+   "fix": "Chapter 2: 'يقول إنه أضاع أثر ليلي ولا يعرف أين هي'. Chapter 3, both files: 'أوين يخبره أن ليلي حيّة في مزرعة الحصّادين (أربعة أبراج وسياج)'. In Quests.txt, after conv SC_HUNT1_A and before the two choice lines, add: notice \"ليلي حيّة — في مزرعة الحصّادين. لا يصل إليها رجلٌ وحده\" \"Lily is alive, at the Harvesters' farm. One man alone cannot reach her\".",
+   "weight": "should"
+  },
+  {
+   "where": "canon_changes: re-recording and line count",
+   "problem": "The project notes say the whole Arabic script is already voiced. NAR_ERIC_030, ERIC_P_066, C01_N_060, C01_N_065, C01_N_070, HUNT_1_050, ERIC_4_150 and HUNT_4_040 keep their ids, so the old sound (and Eric's lip clip) would go on playing 'he sold Lily' under the new subtitle. The table also says 33 film lines while the true number is 36.",
+   "fix": "List these ids as 'remove the old wav and lip clip, record again', with their lines in Tools/Voice/acting.txt. Correct the count to 36 (Hawke 6, Blake 14, Lily 9, guards 5, Eric 2). The speaker حارس already has a voice (voices.txt:62) and so have هوك, ليلي and أوين; only بليك is new.",
+   "weight": "should"
+  },
+  {
+   "where": "N27, N33, N34: the open safe",
+   "problem": "The safe has its own cold light and stays open behind the desk in a room lit by one lamp. Blake in the door, two guards, and Hawke standing in the room would see the glow, yet Hawke must discover it only in N36.",
+   "fix": "In N26, as she rises, her elbow pushes the safe door almost shut: the light narrows to a thread, the door stays unlocked and the panel stays open. In N36 Hawke's hand draws the door open and the cold light comes up on his face, which also gives the shot its first movement.",
+   "weight": "should"
+  },
+  {
+   "where": "N37/N38: how Eric hears",
+   "problem": "Blake speaks 'lower still, almost a secret' under a siren, and Eric stands in a doorway in the background. The whole turn of the story rests on him hearing every word.",
+   "fix": "Put Eric's door three metres behind Blake's shoulder, let the siren fall to its low point from 2.4 to 5.2, and give Blake a pressed voice, not a whisper: he checks for Hawke with his eyes, not with his volume.",
+   "weight": "small"
+  },
+  {
+   "where": "NAR_O5_170 (N21)",
+   "problem": "«أيّامًا، ظلّت تنظّفُ مكتبَه... وتبحث.» puts the adverb first with a comma: written, not spoken. 'His' office also comes with nobody named.",
+   "fix": "«أيّامًا وهي تنظّفُ مكتبَ هوك... وتبحث.» / 'For days she cleaned Hawke's office... and searched.' About the same length.",
+   "weight": "small"
+  },
+  {
+   "where": "HUNT_2_084 grammar",
+   "problem": "«كنتُ سأعطيها لك» is the everyday form; the verb takes two objects.",
+   "fix": "«كنتُ سأعطيك إيّاها... لكنهم لم يتركونا لحظة.»",
+   "weight": "small"
+  },
+  {
+   "where": "S21/N16: the dead mask on the ground",
+   "problem": "The game begins on this spot. If N16 shows a mask at his boot and the first playable picture does not, the cut to play is broken; if it does, the player will try to pick it up although no mask is needed in the forest.",
+   "fix": "Let the mask fall out of the picture in S21 and leave it out of N16 (N16 then changes only in the feeling keys), and drop 'القناع الميت عند قدمه' from the SC_ERIC_P1 note. Only if the owner wants it on the ground: a plain prop at the start point with no E prompt.",
+   "weight": "small"
+  }
+ ]
+}

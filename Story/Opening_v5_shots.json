@@ -1,0 +1,1525 @@
+{
+ "idea": "ONE FINAL CUT, 404.1 s = 6:44.1 (limit 6:45). S01-S18 keep their seconds (211.9). S23 + N13 = 15.5. Citadel block N18-N41 with S25 = 134.0 (129.0 of it new played scenes with spoken lines). Forest + title = 42.7. N14, S24, N15 are cut; narrator lines NAR_O4_175 and NAR_O4_200 are removed, NAR_O4_225 replaced; NAR_O3_190 and NAR_O3_220 (both already recorded) stay.\n\nSTORY. Lily is not sold: she acts. Scrubbing the corridor she hears Hawke tell his assistant Blake that one flash drive opens the lock on the dead towers, that people buy air only while he holds it (he never says who shut them off), and that the trainer must never be left alone, not even with his sister. So she cannot tell Eric: when they meet, a guard steps between them and she can only give him the family sign, three fingers, two, never one = 'wait for me'. For days she searches Hawke's office under cover of her cleaning. One night her cloth turns the desk globe: a panel behind the desk slides away and a safe opens. She takes the drive, hears steps, closes her fist. Blake finds her, sees the fist, orders it open, twists her wrist over the desk corner to force it; her free hand finds a glass ashtray; she strikes and runs. She sends the two hatch guards to 'the furious Mr Blake', takes a mask from the hook, whispers three... two... toward where her brother is, and goes out into the poison. Blake is woken; alarm. Hawke hears 'she was stealing', laughs, then his hand finds the globe turned and his face comes down to the empty safe: 'alive or dead'. Blake, apart, to the guards: 'I do not want her alive. Bring me her body.' A young guard: 'she is a child, sir'. Eric hears it from a doorway: this is how he learns she ran and that she stole SOMETHING, never what. He drops one guard, takes his mask, and a guard's hand (Owen, the one who said 'a child') draws the bolt of the same hatch. Blake stops the pursuit: 'alone out there? he won't last one day'. Eric sprints through the forest masked, the filter dies, he tears the mask off expecting his last breath, and the air is clean. Dawn: Lily alone on a road opens her fist on the drive while two headlights rise behind her (Harvesters, never named); then Eric's face: he will find her, but first he must live. The player knows of the drive; Eric does not. Goal of the game's start: find Lily.\n\nTAKEN FROM EACH DRAFT. From draft B: Hawke's order 'never alone with his sister' (the reason, in one line), Eric's spoken meeting with Lily and the guard between them, the safe seen from INSIDE twice with the same lens (her face, later Hawke's), the fist as 'the hand is the face', the desk corner between the two bodies, the guard's 'she is a child', Eric's separate face shot, Blake stopping the men by hand, and the canon that Eric does NOT know where she is until Owen tells him in chapter 3. From draft A: the hatch of old S25 used by both Lily and Eric (no new exit set), mask hooks there, the count as her farewell while she takes the mask, the kept recorded narrator lines, the dead mask in the leaves, and Lily on the road with the headlights (moved BEFORE N17 so the film still ends on Eric). From the surveys: seven keyed face feelings on Eric (FilmDread, FilmPain, FilmWeep, FilmFury, FilmTired, FilmTender, FilmResolve + lids, gaze, swallow) instead of two constants; the run rebuilt on the captured am_Loco_Run_Fwd at 600 cm/s with a longer flight phase, three short setups with two fixed cameras and near foreground; existing pairs AS_TakedownStrike/Victim, am_Kneel_Safe_Open, am_Kneel2_BodyFloor, AS_KnockedDown.\n\nSETS (four, all corners of Map_Opening, plus one bare road): A = Hawke's office 5 x 4 m (desk, lamp, SM_Globe_01, shelf, low safe niche behind the desk). B = the corridor outside its door (one wall, the door, one lamp; reused by day, and at night under a red turning lamp). D = the hatch room of S25, as built, plus mask hooks. C = S23 yard only for S23 itself. Road = one cracked slab, grey air card, two far lamps.\n\nPEOPLE AT ONCE: never more than three bodies in focus. Hawke is always back, three-quarter back, hand, or eyes only (his Quantum head has no jaw). Guards speak through masks or from behind (no lip sync). Blake is a CC-pack body with a jaw.\n\nHARD LIMIT, kept in every shot: Lily is 16. The whole struggle is about a closed fist. Blake looks at her face, the room, the fist; he touches only wrist and fingers; the desk corner stays between their bodies; she is framed chest-up at her own eye height, in plain covered clothes; no remark, look, touch or framing of any other kind anywhere.",
+ "assistant": "بليك / Blake (proposal, needs the owner's yes; id `blake`; the name is not used anywhere in Docs/Story, Tools/Story/script or SurvivalStrings.inl; second choice كيسلر / Kessler, also free). About 42, Hawke's right hand from the old Horizon security. Broad shoulders, cropped greying hair, a tired hard face, dark security uniform shirt with rolled sleeves, a radio on the belt, no rifle. Speaks quietly; the quieter, the worse. Cold and brutal, a man who hurts people to get things out of them and hides his own failure from Hawke. Towards Lily: suspicion and force over a closed fist, nothing else.\nBody: /Game/Characters/NPCs/Service/Characters/Security/Meshes/SK_Security_UE5 (CC pack, in opening_cast.py MEN). Reason: CC bodies have the jaw bone CC_Base_JawRoot (jaw by loudness, sign -1) and take the Blink/Pain morphs of Tools/Face, and he speaks 16 lines, many in close framing; Quantum heads cannot. Second choice Business/Characters/Man6/Meshes/SK_Man6_UE5. Chosen by name only: look at the body, confirm the Blink morph, make Pain and Fury morphs for him (pain_make.py way), and check he is not a visible passer-by in S06.\nHawke stays the game's own look: Quantum male 59 (SKM_Character_59 + SKM_Character_Body_59, make_gangs.ps1:127); the walkway man in S23 changes from look 31 to 59. Guards: Quantum 07, 19, 31, masked when they speak. Lily: SK_Lily_UE5 in her present plain jacket, jumper and trousers, plus a plain apron to the knee.",
+ "why_not_after_lily": "He does go after her, and the film shows in pictures why he cannot reach her. 1) She left through the hatch minutes before him, at night, in falling ash that covers every footprint: he does not know which way she went. 2) He runs where he can: the men at the hatch, then the trees. 3) The only mask he has is the one he took from a guard, and its filter dies in the forest (S20-S21). Outside this pocket of clean air every road is poison; he has no filter, no weapon, no food: a bottle of water, a photograph and his hands. 4) He does not know she carries something Hawke will kill for; he only heard 'bring me her body'. So the goal stands but is out of reach: find Lily; first stay alive, get a mask and filters, find people.\nThis also mends an old weakness: until now he knew from the first night that she was at the farm and had to explain why he waits. Now he does NOT know where she is. He asks everyone. In chapter 3 (HUNT_1) Owen tells him: he saw her at the Harvesters' farm when he visited his own sister, and hid it from Hawke; with it come the four watchtowers and the electric fence, and the need for people. Chapters 8 and 11 then stand as written: the Harvesters picked her up on the road at dawn after her flight (the headlights of N42), and Grace keeps her as a 'guest'.",
+ "shots": [
+  {
+   "id": "S01",
+   "status": "keep",
+   "seconds": 8,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S02",
+   "status": "keep",
+   "seconds": 5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S03",
+   "status": "keep",
+   "seconds": 3,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S04",
+   "status": "keep",
+   "seconds": 3.1,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S04F",
+   "status": "keep",
+   "seconds": 6.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S04B",
+   "status": "keep",
+   "seconds": 4.3,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S05A",
+   "status": "keep",
+   "seconds": 4.2,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S05B",
+   "status": "keep",
+   "seconds": 3.2,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S05C",
+   "status": "keep",
+   "seconds": 6.6,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S06",
+   "status": "keep",
+   "seconds": 3.9,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N01",
+   "status": "keep",
+   "seconds": 6.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S09",
+   "status": "keep",
+   "seconds": 6,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S10",
+   "status": "change",
+   "seconds": 10,
+   "place": "Control room, night (as built)",
+   "picture": "As now: he types, stops, breathes out, lifts his eyes. Only the face is new.",
+   "camera": "As now, one take, 50 mm.",
+   "people": "Eric (BP_OpenEric)",
+   "clips": "AS_OpenEricEngineer unchanged (its own lids and gaze stay; add no keyed gaze or blinks). NEW: feeling keys only, V.feel(): FilmTired (0,.35)(4.6,.45)(7,.6)(10,.5); FilmTender (0,0)(6.8,0)(7.8,.6)(10,.45).",
+   "props": "As now",
+   "face": "0-4 absorbed, a small line between the brows. 4-6 he stops: tired, lids lower, a long breath out through the nose. 6.8 his eyes find his mother's photograph beside the screen. 7.8-10 tender: lower lids soften, a trace at the mouth corners, never a smile. The only soft look on him before the ash.",
+   "sound": "As now",
+   "lines": []
+  },
+  {
+   "id": "S11",
+   "status": "keep",
+   "seconds": 4,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S12",
+   "status": "keep",
+   "seconds": 3,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S13",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S14",
+   "status": "keep",
+   "seconds": 5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N02",
+   "status": "keep",
+   "seconds": 6.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N03",
+   "status": "keep",
+   "seconds": 3.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N04",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N05",
+   "status": "keep",
+   "seconds": 9.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N06",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N07",
+   "status": "keep",
+   "seconds": 9,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S15",
+   "status": "change",
+   "seconds": 6,
+   "place": "Control room (as built)",
+   "picture": "As now: 0-3 the rows go red past his shoulder; 3-6 his face in the red light, the key refused twice, the hands stop. Face and light are new.",
+   "camera": "As now; the second lens 10 cm nearer so brow and mouth fill the picture.",
+   "people": "Eric (BP_OpenEric)",
+   "clips": "AS_OpenEricDenied unchanged. NEW feeling keys: FilmDread (0,.2)(3.0,.45)(4.8,.55)(5.05,.95)(6,.85); FilmPain (5.1,0)(5.8,.4). No extra blinks (the clip has its own).",
+   "props": "As now + one dim cool side light (a quarter of the red, 60-70 degrees to the side) so brow and mouth throw small shadows.",
+   "face": "3.0 disbelief: the eyes jump over the rows. 3.8 first refusal: brows down, jaw set, 'again'. 4.8-5.05 second refusal: the anger drains, eyes wide, lips part, breath held. 5.4-6.0 no blink, one swallow.",
+   "sound": "As now",
+   "lines": []
+  },
+  {
+   "id": "N08",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S16",
+   "status": "keep",
+   "seconds": 5.6,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N09",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S16P",
+   "status": "change",
+   "seconds": 6,
+   "place": "Control room (as built)",
+   "picture": "0-3.4 as now: the radio in front, his chest and hands behind it, the photograph goes into the breast pocket. NEW from 3.4: the lens rises slowly from the pocket to his face (today the frame cuts his head off, so nothing can be read).",
+   "camera": "38 mm, one take; 3.4-4.8 an even tilt up of about 45 cm, then still.",
+   "people": "Eric (BP_Survivor_Eric, jacket)",
+   "clips": "AS_OpenEricPocket unchanged; own_blinks=True. NEW keys: FilmDread (0,.3)(1.2,.7)(3.2,.5); FilmPain (3.0,.3)(4.4,.75)(6,.7); FilmSwallow (3.3,0)(4.0,1).",
+   "props": "Radio, photograph",
+   "face": "4.6 we find him: jaw tight, eyes on the radio. 5.0 the eyes go down to the pocket and shut for half a second. 5.6 open: the soldier is back, the face closes.",
+   "sound": "As now; the voice in the radio (NAR_O3_125 unchanged)",
+   "lines": []
+  },
+  {
+   "id": "N10",
+   "status": "change",
+   "seconds": 7.5,
+   "place": "South gate (as built)",
+   "picture": "As now, his back to us before the shaking gate in the falling ash; but the mask is ON his head (straps across the back of the head), not hanging on his chest: the film has just said who breathes the ash dies.",
+   "camera": "As now: 35 mm, still.",
+   "people": "Eric (BP_Survivor_Eric), masked",
+   "clips": "As now",
+   "props": "SM_Gas_Mask worn: on_bone(s,'WornMask',MASK,him,'head',...) on CharacterMesh0 (opening_v2_eric.py:97), replacing hung_mask() at :239",
+   "face": "Not seen",
+   "sound": "As now + his slow breath through the filter",
+   "lines": []
+  },
+  {
+   "id": "S16B",
+   "status": "change",
+   "seconds": 6.5,
+   "place": "South gate (as built)",
+   "picture": "As now: hand, chain, bars. If the mask's edge enters the picture it is on his face.",
+   "camera": "As now",
+   "people": "Eric (hand)",
+   "clips": "AS_OpenEricChain unchanged",
+   "props": "Mask on the head bone",
+   "face": "Not in the picture",
+   "sound": "As now + the filter: the breath stops at the snag (3.32) and comes back short",
+   "lines": []
+  },
+  {
+   "id": "N11",
+   "status": "change",
+   "seconds": 9,
+   "place": "South gate (as built)",
+   "picture": "At the bars, ash on his shoulders, mask on. The knocking thins, one last weak blow, nothing. His eyes behind the clear visor wait for one more. It does not come. The glass fogs once from a long broken breath and clears; the eyes are wet. He lowers his head.",
+   "camera": "NEW place: three-quarter front (30-40 degrees off his nose), 10-15 cm below his eyes, 65-85 mm, head a third to half of the picture height; focus on the near eye. One soft key 40 degrees to the side and above, none on the lens axis (no reflection on the visor); a tiny catch light in both eyes.",
+   "people": "Eric, masked",
+   "clips": "As now (AS_OpenEricChair at half speed). NEW keys, masked=True (brows, lids, gaze carry it): FilmPain (0,.45)(1.2,.7)(2.4,.55)(3.6,.8)(5.5,.6)(9,.45); FilmWeep (3.0,0)(4.6,.6)(6.2,.85)(9,.75); heavy blink 4.0, lids shut 6.3-7.0; FilmGazeY (0,0)(2.6,-.1)(4.8,-.3). Fog: a small white card inside the visor, opacity 0-0.45-0 at 5.0-6.2.",
+   "props": "SM_Gas_Mask worn (clear visor; material M_Gas_Mask_Glass), ash on the shoulders",
+   "face": "0-1.5 listening: eyes wide, fixed on the plate; a small flinch of the lids at each blow. 1.9 silence: brows lift in the middle, he waits two full seconds. 3.2-5.0 it does not come: grief rises. 4.6 the eyes shut hard. 6.0 open, on his own hand. No sob, no gesture.",
+   "sound": "As now; from 1.0 only the filter: in, a stop, a long unsteady breath out",
+   "lines": []
+  },
+  {
+   "id": "S22",
+   "status": "change",
+   "seconds": 8,
+   "place": "His mother's house (as built), ash coming in at the open door",
+   "picture": "a) 0-1.5 the empty red chair. b) 1.5-5.0 he stands behind it WEARING THE MASK; the wrapped left hand comes down on the chair's back; the head bows. c) 5.0-8.0 close: his eyes behind the glass. Because the mask hides the mouth, the hand speaks too: it lies open, then the fingers close slowly on the wood.",
+   "camera": "a, b as now (35 mm, then drawing back). c) NEW closer end, 100 mm on the visor, still, head at least a third of the picture; soft side key, no light on the lens axis.",
+   "people": "Eric (BP_Survivor_Eric), masked",
+   "clips": "AS_OpenEricChair with a small Blender change: hand lands 4.15, fingers close 5.4-6.4, shoulders rise and fall once, uneven, 6.0-6.6. NEW keys, masked=True: FilmDread (1.5,.8)(2.6,.6)(4.1,.2); FilmWeep (3.8,.1)(4.9,.8)(5.6,.6)(6.8,1.0)(8,.95); FilmPain (3.6,.3)(4.6,.7)(8,.4); lids shut 5.2-5.9 and again from 7.1; FilmGazeY (1.5,-.15)(4.2,-.35).",
+   "props": "SM_RedChair, cloth round the palm, SM_Gas_Mask on the head bone (hung_mask() at opening_v2_eric.py:308 replaced by on_bone), fog card inside the visor, ash on shoulders and floor",
+   "face": "Through the glass: 2.0 the eyes search the room, still hoping. 3.4 they stop on the chair. 4.2 he refuses it; 4.9 the hand touches and it breaks: inner brows up, lower lids up. 5.2 eyes shut hard. 6.4 the glass fogs from one sob he does not let out. 7.1 they shut again.",
+   "sound": "Wind in the door, a floorboard, the hand on wood. The filter: two calm breaths, one caught, then held a second and a half, then out, broken (BreatherExhale_01). No music under c.",
+   "lines": []
+  },
+  {
+   "id": "N12",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S18",
+   "status": "keep",
+   "seconds": 7.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S23",
+   "status": "change",
+   "seconds": 8.5,
+   "place": "The yard, dusk (as built)",
+   "picture": "As now, half a second shorter at the end. The man on the walkway is Hawke, so he now has Hawke's body (look 59, not 31). One step behind him a second, broader shape: Blake.",
+   "camera": "As now: 85 mm, slow creep.",
+   "people": "Eric from behind, the row of young guards, Hawke and Blake as shapes against the lit door",
+   "clips": "As now; am_Stand_Idle_01 for Blake",
+   "props": "As now",
+   "face": "None seen",
+   "sound": "As now; narrator NAR_O4_160 unchanged",
+   "lines": []
+  },
+  {
+   "id": "N13",
+   "status": "change",
+   "seconds": 7,
+   "place": "Small bare room, night (as built)",
+   "picture": "As now, 1.5 s shorter: brother and sister on the bench, her head comes to his shoulder, he bends his head to hers. NEW: in the doorway behind them, dark and out of focus, a guard leans on the frame with his rifle. They are never alone.",
+   "camera": "As now; the door with the guard in the left third, soft.",
+   "people": "Eric, Lily (SK_Lily_UE5), one guard (Quantum 19, soft)",
+   "clips": "AS_OpenLilyLean_Eric / _Lily unchanged, cut at 7.0. Guard: MM_Rifle_Idle_Hipfire at rate 0.7. NEW keys on Eric: FilmTired (0,.55)(7,.6); FilmTender (0,.1)(1.6,.2)(3.0,.7)(7,.6); FilmPain (5.0,0)(6.6,.35).",
+   "props": "AK on the guard",
+   "face": "Eric 0-2: empty, tired, staring ahead; one glance sideways at the door. 2.6 he feels her head: the eyes come back from far away. 3.0-7 tender with wet eyes: ashamed of the day, glad of her. Lily: eyes close; a small frown stays between her brows (she is thinking, not sleeping).",
+   "sound": "As now + the guard's boot shifting once; narrator NAR_O4_165 unchanged",
+   "lines": []
+  },
+  {
+   "id": "N14",
+   "status": "cut",
+   "seconds": 0,
+   "place": "-",
+   "picture": "cut (the sacks: she is not sold)",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "S24",
+   "status": "cut",
+   "seconds": 0,
+   "place": "-",
+   "picture": "cut (Lily on the truck). The fingers of AS_OpenLilyCount are reused in N22 and N32.",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N15",
+   "status": "cut",
+   "seconds": 0,
+   "place": "-",
+   "picture": "cut",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "N18",
+   "status": "new",
+   "seconds": 5,
+   "place": "SET B, corridor, night. One lamp; the office door a hand's width open, a warm strip of light across the wet floor.",
+   "picture": "Lily on her knees wipes the floor beside a bucket, right by the door. A man's voice inside. On 'الأبراج' the cloth stops in mid-stroke; only her head turns to the gap.",
+   "camera": "40 mm, 40 cm over the floor, still. Lily in the left third; the strip of light runs from the door to her hands.",
+   "people": "Lily; Blake only as a voice",
+   "clips": "NEW AS_OpenLilyScrub (5 s): both knees, two slow wipes of 1.1 s, right hand flat on the cloth, left carries her weight; 2.4 the hand stops; 3.0-3.8 only the head turns to the door.",
+   "props": "SM_Bucket_01 (Hospital), cloth (thin mesh on hand_r), door leaf, warm lamp behind it",
+   "face": "0-2.2 tired, dull. 2.4 the eyes stop. 3.0-5.0 wide awake, breath held (Fear morph .3).",
+   "sound": "Wet cloth on concrete, a drip, a far generator; the voice muffled by the door",
+   "lines": [
+    {
+     "who": "بليك",
+     "at": 1.6,
+     "ar": "الأبراجُ المطفأة... الناسُ يسألون عنها.",
+     "en": "The dead towers... people are asking about them.",
+     "how": "[OP5_B_010] behind the door, low, businesslike"
+    }
+   ]
+  },
+  {
+   "id": "N19",
+   "status": "new",
+   "seconds": 10.5,
+   "place": "SET A, the office, seen through the gap of the door",
+   "picture": "What Lily sees: a narrow upright strip. Hawke sits at the desk in the lamp light, three-quarter back to us; Blake stands before the desk facing us. Hawke lifts a small black flash drive between two fingers into the light, turns it, and at the end closes his fist on it. The globe stands on the desk's edge, in the picture, never pointed at.",
+   "camera": "65 mm from her eye height, still; the dark door and frame soft on both sides (a third of the picture open). Focus on Hawke's hand.",
+   "people": "Hawke (seated, three-quarter back: the mouth is never seen), Blake (standing, face to lens, far)",
+   "clips": "Hawke: am_SitChairTable_Idle_01 baked to his skeleton + NEW right arm AS_OpenHawkeDrive (forearm up 0.2-1.2, thumb and forefinger turn the drive slowly, fingers close 9.4-10.0; every finger posed). Blake: am_Stand_Conv_Listen_01_Generic + jaw by loudness.",
+   "props": "Desk (darkest of SM_Desk_01-05), desk lamp, SM_Globe_01, NEW SM_OpenAshtray already on the desk, NEW SM_OpenFlashDrive (black, steel end, one red ring; 1.3x life size so it reads)",
+   "face": "Blake: flat, practical; on Hawke's last line his eyes drop: he has understood the order. Hawke: not seen; the head turns a little to Blake on 'ولا مع أخته'.",
+   "sound": "The voices clear now, a clock, the chair's leather",
+   "lines": [
+    {
+     "who": "هوك",
+     "at": 0.4,
+     "ar": "قفلُها لا يفتحُه إلّا هذه.",
+     "en": "Only this opens their lock.",
+     "how": "[OP5_H_010] quiet, unhurried, the drive rising into the light"
+    },
+    {
+     "who": "هوك",
+     "at": 3,
+     "ar": "وما دامت معي... يشترون الهواءَ منّا.",
+     "en": "And as long as I hold it... they buy their air from us.",
+     "how": "[OP5_H_020] pleased with himself; a rest before the last three words"
+    },
+    {
+     "who": "بليك",
+     "at": 6.2,
+     "ar": "وإن عرفَ المدرّب؟",
+     "en": "And if the trainer finds out?",
+     "how": "[OP5_B_020] flat"
+    },
+    {
+     "who": "هوك",
+     "at": 7.7,
+     "ar": "لا تتركوه وحدَه... ولا مع أخته.",
+     "en": "Never leave him alone... not even with his sister.",
+     "how": "[OP5_H_030] an order without raising the voice"
+    }
+   ]
+  },
+  {
+   "id": "N20",
+   "status": "new",
+   "seconds": 3,
+   "place": "SET B, corridor",
+   "picture": "Lily's face in the strip of light. She has understood. A whisper. A chair scrapes inside: her head goes down at once and the hand wipes again.",
+   "camera": "85 mm, her height, slow push of 5 cm",
+   "people": "Lily",
+   "clips": "AS_OpenLilyScrub held from 3.8 + NEW 0.8 s end: head down 2.3, the hand wipes 2.5",
+   "props": "As N18",
+   "face": "0-0.8 fear. 0.9 a thought: the eyes leave the door and look at nothing. 1.0-2.1 hope, the first in two years; the lips tremble. 2.3 gone: the servant's face again.",
+   "sound": "Her breath; 2.2 a chair scrapes; the cloth",
+   "lines": [
+    {
+     "who": "ليلي",
+     "at": 1,
+     "ar": "إريك...",
+     "en": "Eric...",
+     "how": "[OP5_L_010] a breath, almost no voice"
+    }
+   ]
+  },
+  {
+   "id": "N21",
+   "status": "new",
+   "seconds": 4.5,
+   "place": "SET A, the office, grey day from a high window",
+   "picture": "Lily dusts a shelf of files. She draws one out, feels behind it with her hand, finds nothing, and puts it back exactly on its line in the dust. One action.",
+   "camera": "50 mm from the side, still; the empty desk with the globe soft in the foreground",
+   "people": "Lily alone",
+   "clips": "am_Stand_CupboardHigh_GrabHold_RHand_Take then _PutBack (Loot pack; plays on the ordinary bodies), cloth in her left hand; small Blender pass on the fingers",
+   "props": "Shelf, box files, cloth, desk, SM_Globe_01",
+   "face": "Quick eyes to the door before she touches the file; 3.2 disappointment, lips pressed (Strain .4); at once careful again.",
+   "sound": "Paper, dust, steps going by outside",
+   "lines": [
+    {
+     "who": "الراوي",
+     "at": 0.4,
+     "ar": "أيّامًا، ظلّت تنظّفُ مكتبَه... وتبحث.",
+     "en": "For days she cleaned his office... and searched.",
+     "how": "[NAR_O5_170] calm; a small rest before the last word"
+    }
+   ]
+  },
+  {
+   "id": "N22",
+   "status": "new",
+   "seconds": 7,
+   "place": "SET B, the same corridor by day",
+   "picture": "a) 0-4.0 Eric comes from the yard with a guard at his shoulder and stops when he sees Lily with her bucket, three metres away. The guard steps between them. b) 4.0-7.0 Lily past the guard's sleeve. She may not speak. Low at her side: three fingers... then two. Cut before any 'one'.",
+   "camera": "a) 50 mm on Eric, the guard's shoulder slides into the picture. b) 100 mm on Lily past the sleeve, hand and face both in the picture; focus from the hand (5.2) to her eyes (6.2).",
+   "people": "Eric (BP_Survivor_Eric, no mask, indoors), Lily, one guard (Quantum 19, seen from behind)",
+   "clips": "Eric: am_Loco_Walk_Fwd_NoRM two steps, am_Stand_Idle_01; his FA_ lip clip for the line (mouth part of the feelings x0.35 while it plays). Guard: MM_Rifle_Idle_Hipfire + NEW half step left 2.6-3.1. Lily: NEW AS_OpenLilySignLow (3 s): bucket in the left hand, right arm hangs; three fingers beside the apron 4.6-5.0, two 5.6-5.9 (the fingers of AS_OpenLilyCount; all five posed). Eric keys: FilmTender (0,0)(0.8,.8)(2.0,.5); FilmPain (1.8,0)(2.4,.5); FilmFury (2.9,0)(3.4,.6)(4,.45).",
+   "props": "Bucket, cloth, AK",
+   "face": "Eric: 0.8 he sees her, the whole face opens. 2.0 her look worries him, brows up in the middle. 3.2 the guard: anger, swallowed; jaw set. Lily: 4.2 eyes wide, lips part, nothing comes. 5.2 the sign, with a small brave smile that does not reach the eyes.",
+   "sound": "Boots, the bucket's handle, far shouted drill",
+   "lines": [
+    {
+     "who": "إريك",
+     "at": 1.2,
+     "ar": "ليلي؟ ما بكِ؟",
+     "en": "Lily? What's wrong?",
+     "how": "[OP5_E_010] soft, quick, a brother's voice"
+    },
+    {
+     "who": "حارس",
+     "at": 2.9,
+     "ar": "ممنوع الكلام. تحرّك.",
+     "en": "No talking. Move.",
+     "how": "[OP5_G_010] bored, not cruel; said many times; from behind"
+    }
+   ]
+  },
+  {
+   "id": "N23",
+   "status": "new",
+   "seconds": 5,
+   "place": "SET A, the office, late evening, desk lamp only",
+   "picture": "Close on the desk globe. Her cloth goes over the ball and it gives a little under her hand: a click. The cloth stops. She lays it down, puts her bare hand on the globe and turns it slowly. A second, deeper click; behind her something heavy moves in the wall.",
+   "camera": "85 mm over the desk, 30 cm above its top; globe and hand sharp, her chest and chin soft. Still.",
+   "people": "Lily (hands, chin)",
+   "clips": "NEW AS_OpenLilyGlobe (5 s): right hand wipes 0-1.6; stop 1.7; cloth down 2.2-2.5; fingers spread on the ball and turn it 70 degrees left 2.7-3.9; stop 4.1; the hand comes off 4.4, the head turns away. The ball is keyed to follow the fingers.",
+   "props": "SM_Globe_01 (if the ball is not a separate piece, spin the whole mesh on its axis), a small brass arrow and mark on the base so the turn can be read later, desk, lamp, the ashtray where N30 needs it",
+   "face": "Only the mouth: it opens a little at 4.2",
+   "sound": "Cloth on varnish, click (1.65), the ball on its dry axle, deep click (4.0), a low motor, a panel on a rail",
+   "lines": []
+  },
+  {
+   "id": "N24",
+   "status": "new",
+   "seconds": 3.5,
+   "place": "SET A, low behind the desk",
+   "picture": "At knee height by Hawke's chair a wood panel slides aside by itself; in the dark hole a small steel safe, its door swinging open, a cold light coming on inside. Lily's legs and hands enter as she goes down on her knees before it. (Low and behind the desk: it cannot be seen from the room's door.)",
+   "camera": "35 mm at floor height from inside the corner, still",
+   "people": "Lily (shoulders down, kneeling)",
+   "clips": "NEW AS_OpenLilyKneel (comes round the chair 0.8-1.6, kneels 1.8-3.0); ends in the first pose of am_Kneel_Safe_Open",
+   "props": "Panel (keyed box, 1.2 s slide), /Game/Environment/Buildings/Assetsville/Meshes/InteriorProps/House/SM_Safe_01 in a niche (if its door is part of the mesh: a keyed steel door in front; or /Game/Survival/Tripo/WallSafe/SM_WallSafe), small cold lamp, chair",
+   "face": "Not seen",
+   "sound": "Motor, panel on its rail, the safe's bolt, the hinge",
+   "lines": []
+  },
+  {
+   "id": "N25",
+   "status": "new",
+   "seconds": 6,
+   "place": "Inside the safe, looking out into the office",
+   "picture": "From inside: the flash drive large and soft before the lens on grey felt; beyond it Lily's face, kneeling, lamp light behind her, the safe's cold light on her. Her hand comes in, stops a centimetre short, takes the drive and draws it to her. For a second she only looks at it. Steps outside: the face freezes.",
+   "camera": "28 mm inside the safe, still. Focus on her face; to the drive as her fingers reach it (2.6), back with it. THIS LENS IS USED AGAIN IN N36.",
+   "people": "Lily",
+   "clips": "am_Kneel_Safe_Open (last 1.5 s) then NEW AS_OpenLilyTakeDrive (3.2 s): right arm reaches in, thumb and two fingers lift the drive, draw it to the chest; head snaps toward the door 5.3",
+   "props": "SM_OpenFlashDrive, safe interior (felt floor, two bundles of papers)",
+   "face": "0.8-1.8 disbelief. 2.0 the eyes jump over the inside and stop. 3.6 she has it: brows up, a breath, almost a laugh; she thinks of her brother. 5.3 the sound: the smile dies, eyes to the door, white showing (Fear 0 to .9 in 0.25 s).",
+   "sound": "Hinge, her breath, plastic on felt; 5.2 boots on stone outside, nearer",
+   "lines": [
+    {
+     "who": "ليلي",
+     "at": 3.8,
+     "ar": "...وجدتُها.",
+     "en": "...I found it.",
+     "how": "[OP5_L_020] breathed, not spoken"
+    }
+   ]
+  },
+  {
+   "id": "N26",
+   "status": "new",
+   "seconds": 3.5,
+   "place": "SET A, behind the desk",
+   "picture": "Close: her fist closes over the drive, finger after finger, and sinks into the folds of her apron as she rises. Behind it, soft, the door handle goes down and the door opens on a dark shape.",
+   "camera": "75 mm at the height of her hand; focus from the fist (to 1.8) to the door (2.3)",
+   "people": "Lily (hand, apron); Blake soft in the door",
+   "clips": "NEW AS_OpenLilyFist (the end of AS_OpenLilyTakeDrive): fingers close 0.3-0.8; she rises 0.8-1.6, the hand goes down to her side. Blake: am_Stand_Idle_01.",
+   "props": "Drive, apron, door with handle (2.0-2.8)",
+   "face": "None; the hand is the face: the knuckles whiten",
+   "sound": "The steps stop; handle; hinge; the motor has stopped",
+   "lines": []
+  },
+  {
+   "id": "N27",
+   "status": "new",
+   "seconds": 6,
+   "place": "SET A, the office",
+   "picture": "Blake in the doorway, over Lily's shoulder. The desk is between them. She has the cloth in her left hand and gives the desk top one short stroke; the right hand is a fist at her side. He does not come in yet: he looks at the room, then at her.",
+   "camera": "40 mm over Lily's right shoulder at her eye height, still. The door behind him stays open: the way out is always in the picture.",
+   "people": "Lily (from behind), Blake",
+   "clips": "Blake: am_Stand_Conv_Listen_01_Generic, slow head turn from 3.8, jaw by loudness. Lily: am_Stand_Idle_01 + NEW left arm: takes up the cloth, one short wipe at 2.6.",
+   "props": "Desk, lamp, globe (turned), cloth",
+   "face": "Blake: still, only the eyes move: her face, the desk, the room. 4.4 they narrow: something is wrong here and he does not yet see what. Lily: cheek only, swallowing.",
+   "sound": "The lamp hums; her breath; his boots",
+   "lines": [
+    {
+     "who": "بليك",
+     "at": 0.7,
+     "ar": "ماذا تفعلين هنا؟",
+     "en": "What are you doing in here?",
+     "how": "[OP5_B_030] quiet, no hurry"
+    },
+    {
+     "who": "ليلي",
+     "at": 2.4,
+     "ar": "أنظّف... يا سيّدي.",
+     "en": "Cleaning... sir.",
+     "how": "[OP5_L_030] too quick; the 'sir' comes too late"
+    },
+    {
+     "who": "بليك",
+     "at": 4.6,
+     "ar": "في هذه الساعة؟",
+     "en": "At this hour?",
+     "how": "[OP5_B_040] lower than before"
+    }
+   ]
+  },
+  {
+   "id": "N28",
+   "status": "new",
+   "seconds": 5.5,
+   "place": "SET A, before the desk",
+   "picture": "Lily's face and shoulders. His eyes have gone to her closed hand. She takes one step back and meets the desk's edge. His shadow comes over the wall behind her.",
+   "camera": "65 mm on Lily, chest up, at her own eye height, never from above; 2.6-3.6 a short drop of the lens to the fist (knuckles white), then back to her face",
+   "people": "Lily; Blake as a shadow and a voice",
+   "clips": "NEW AS_OpenLilyBackStep (5.5 s): shakes her head 1.9; one step back 2.8-3.4, the free hand finds the desk; the fist presses to her side",
+   "props": "Desk, lamp",
+   "face": "0.8 her eyes give her away: down to the hand and up. 2.0 she lies with a straight face. 3.2 fear. 4.8 fear and stubbornness together: she will not open it.",
+   "sound": "One heavy step (2.8), another (4.0); her breathing",
+   "lines": [
+    {
+     "who": "بليك",
+     "at": 0.4,
+     "ar": "ما الذي في يدِك؟",
+     "en": "What's in your hand?",
+     "how": "[OP5_B_050] almost friendly"
+    },
+    {
+     "who": "ليلي",
+     "at": 2,
+     "ar": "لا شيء.",
+     "en": "Nothing.",
+     "how": "[OP5_L_040] small, firm"
+    },
+    {
+     "who": "بليك",
+     "at": 4.1,
+     "ar": "افتحيها.",
+     "en": "Open it.",
+     "how": "[OP5_B_060] an order"
+    }
+   ]
+  },
+  {
+   "id": "N29",
+   "status": "new",
+   "seconds": 4.5,
+   "place": "SET A, the corner of the desk",
+   "picture": "Blake has her right wrist across the desk corner. He twists it, forces her forearm flat on the desk top and works a thumb under her fingers. She holds the fist shut. HARD RULE: both stand upright with the desk's corner between their bodies, an arm's length apart; he touches only her wrist and fingers; framed on the arms and from the chest up; nothing here may read as anything but a man forcing a child's hand open.",
+   "camera": "50 mm from the side at desk height: her fist and his two hands sharp in the middle, her face behind them on the left, his jaw and shoulder on the right. A small shake.",
+   "people": "Lily, Blake",
+   "clips": "NEW pair AS_OpenWrist_Blake / AS_OpenWrist_Lily (4.5 s, made together in Blender on the two real bodies, hands in contact, every finger posed; NOT from any pack fight pair): 0-0.5 his right hand takes her wrist; 0.6-1.4 turns it out, she bends at elbow and knee with the pain; 1.6 the forearm goes down on the desk; 2.0-4.2 his left thumb works under her fingers, the first finger gives; her left hand lets go of the desk's edge.",
+   "props": "Desk, papers that slide, the lamp shaking, the ashtray at the edge of the picture on her left",
+   "face": "Lily: pain, teeth shut, eyes on the fist (Strain .9, Grief .4); at 3.8 the eyes leave it and go sideways over the desk top, searching. Blake: no rage: effort, a man opening a tin; his eyes on the fist only.",
+   "sound": "Wood, sleeves, her breath, the cloth dropped; no music, only a low tone that rises",
+   "lines": [
+    {
+     "who": "ليلي",
+     "at": 0.7,
+     "ar": "اتركني!",
+     "en": "Let go of me!",
+     "how": "[OP5_L_050] pain, breaking, not a scream"
+    },
+    {
+     "who": "بليك",
+     "at": 2.3,
+     "ar": "قلتُ افتحيها!",
+     "en": "I said open it!",
+     "how": "[OP5_B_070] through his teeth"
+    }
+   ]
+  },
+  {
+   "id": "N30",
+   "status": "new",
+   "seconds": 4.5,
+   "place": "SET A, the desk top",
+   "picture": "Her free left hand gropes over the desk: paper, a pen that rolls off, then the rim of the heavy glass ashtray. The fingers close. It goes up out of the picture. One dull blow, not shown. The hands that held her let go, and Blake drops through the picture and out of it below. The ashtray falls after him. Her fist, still shut, is drawn out of the picture. No blood.",
+   "camera": "60 mm along the desk top, still; 3.1-4.5 the lens stays on the empty desk",
+   "people": "Lily (arm), Blake (falls through)",
+   "clips": "NEW AS_OpenLilyAshtray (4.5 s): the left hand feels three times, each further, 0-1.5; finds it 1.6; grips 1.9-2.2 (fingers on the rim); up 2.3-2.55; the blow 2.65 above the frame. Blake: /Game/Survival/Animations/Story/AS_KnockedDown from its blow, then a Blender tail onto his side (he must end lying for N33).",
+   "props": "NEW SM_OpenAshtray (thick pressed glass, 14 cm, Blender; two stubs WillsRoom SM_Cigarette_01), pen, papers",
+   "face": "None; at 3.4 her breath is heard, not seen",
+   "sound": "Paper, the pen on the floor, glass on wood; one dull blow; his weight on the boards; the ashtray rolls in a circle and lies still; silence; running feet",
+   "lines": []
+  },
+  {
+   "id": "N31",
+   "status": "new",
+   "seconds": 6.5,
+   "place": "SET D, the hatch room of S25 (as built) + masks on hooks by the hatch",
+   "picture": "Two masked guards with rifles by the hatch. Lily comes in fast and makes herself slow two steps before them, the fist behind her back, out of breath only as much as a messenger may be. They look at each other. On 'غاضبٌ جدًّا' they go, fast, past the lens. She stands alone in the middle and waits until the steps are gone.",
+   "camera": "40 mm from beside the hatch at her eye height: the guards' backs left and right, Lily between them",
+   "people": "Lily, two guards (Quantum 07, 31, gas masks on)",
+   "clips": "Guards: MM_Rifle_Idle_Hipfire, keyed head turn to each other 4.6, then MM_Rifle_Jog_Fwd_Start. Lily: am_Loco_Walk_Fwd_NoRM two steps, am_Stand_Idle_01, right fist behind her back; small keyed head moves.",
+   "props": "AKs, hatch and bolt of S25, hooks with SM_Gas_Mask x3",
+   "face": "Lily: she forces her face calm; the eyes too wide; on 'غاضب' she lets real fear show and uses it. 5.6 they are gone: the lie falls off, only fear is left. Guards: masks.",
+   "sound": "Her steps; filtered breathing; their voices through the masks (muffled: no lip sync); boots going away, an echo",
+   "lines": [
+    {
+     "who": "ليلي",
+     "at": 0.6,
+     "ar": "السيّد بليك يريدُكما في المكتب. الآن!",
+     "en": "Mr. Blake wants you both in the office. Now!",
+     "how": "[OP5_L_060] quick, a messenger's voice, held steady"
+    },
+    {
+     "who": "حارس",
+     "at": 3.2,
+     "ar": "ماذا هناك؟",
+     "en": "What for?",
+     "how": "[OP5_G_020] through the mask, lazy"
+    },
+    {
+     "who": "ليلي",
+     "at": 4,
+     "ar": "لا أعرف. لكنّه غاضب... غاضبٌ جدًّا.",
+     "en": "I don't know. But he's angry... very angry.",
+     "how": "[OP5_L_070] lower, as if she pitied them; the fear is true"
+    }
+   ]
+  },
+  {
+   "id": "N32",
+   "status": "new",
+   "seconds": 7,
+   "place": "SET D, the hatch room, alone",
+   "picture": "She takes a mask from its hook (0.4-1.6). She turns and looks back through the inner door, across the dark, to one lit window far off. Her left hand lifts: three fingers (2.4)... two (3.6)... and closes (4.4); the right fist still holds the drive. She pulls the mask over her face (4.6-5.8), draws the bolt (6.0) and is gone through the hatch into the black.",
+   "camera": "a) 50 mm, her profile, the lit window far and soft beyond her, 0-4.6. b) 35 mm from inside on the hatch, 4.6-7.0.",
+   "people": "Lily",
+   "clips": "NEW AS_OpenLilyMask (7 s): take 0.4-1.6, turn, count with the left hand (the fingers of AS_OpenLilyCount), mask on with both hands keeping the drive under the last two fingers, bolt, out. The mask scaled to her head (as in N12).",
+   "props": "SM_Gas_Mask (hook -> hands -> head), hatch, bolt, far lit window (glow card)",
+   "face": "2.0 she looks for him: brows up, mouth trembling. 'ثلاثة' a wet smile. 'اثنان' the smile breaks; she never says one. Then the mask hides everything.",
+   "sound": "Rubber straps, her whisper, the first loud breath inside the mask, the bolt, night wind; her theme, one fragile line that breaks on 'two'",
+   "lines": [
+    {
+     "who": "ليلي",
+     "at": 2.4,
+     "ar": "ثلاثة...",
+     "en": "Three...",
+     "how": "[OP5_L_080] a whisper to him"
+    },
+    {
+     "who": "ليلي",
+     "at": 3.6,
+     "ar": "اثنان...",
+     "en": "Two...",
+     "how": "[OP5_L_090] the whisper breaks. She never says 'one'."
+    }
+   ]
+  },
+  {
+   "id": "N33",
+   "status": "new",
+   "seconds": 5.5,
+   "place": "SET A, the office floor before the desk",
+   "picture": "Blake lies on his side, the ashtray by his face. A guard kneels and shakes his shoulder; the second stands in the door. Blake's eyes open; his hand goes to the side of his head; he pushes up on one elbow. A red lamp begins to turn outside the window.",
+   "camera": "40 mm at floor height, still: Blake's face near and across, the guard's knees and hands behind it",
+   "people": "Blake, two masked guards",
+   "clips": "Blake: held last pose of N30, NEW AS_OpenBlakeWake (3 s): eyes 1.6, hand to the temple 2.2, onto the elbow 3.0-4.6. Guard: am_Kneel2_BodyFloor_GrabHold_RHand_Look_01 baked to the Lyra skeleton (MC clips are not accepted by Quantum bodies).",
+   "props": "Ashtray on the floor, cloth, red turning light from 4.6",
+   "face": "Blake: 1.6 lost; 2.4 pain (Pain morph); 3.0 he remembers: cold anger, and under it fear of Hawke.",
+   "sound": "Boots, cloth, a groan; 4.6 the siren rises (Ambiance_Alarm_Loop), running boots outside",
+   "lines": [
+    {
+     "who": "حارس",
+     "at": 0.4,
+     "ar": "سيّدي! سيّدي!",
+     "en": "Sir! Sir!",
+     "how": "[OP5_G_030] through the mask, frightened"
+    },
+    {
+     "who": "بليك",
+     "at": 3.1,
+     "ar": "الفتاة... أمسِكوا بها!",
+     "en": "The girl... get her!",
+     "how": "[OP5_B_080] hoarse, the second half shouted"
+    }
+   ]
+  },
+  {
+   "id": "N34",
+   "status": "new",
+   "seconds": 8,
+   "place": "SET A, the office, red light passing over the walls",
+   "picture": "Hawke stands in the room, his back and one shoulder to us. Blake sits on a chair holding the cloth to his temple and tells it his way. During his own last line Hawke begins to walk slowly along the desk, his fingertips trailing on its top.",
+   "camera": "50 mm over Hawke's shoulder on Blake; from 5.4 it follows Hawke's hand along the desk (slow 40 cm move)",
+   "people": "Hawke (back, hand), Blake",
+   "clips": "Blake: NEW AS_OpenBlakeSit (seated, cloth to the head, looks up to speak, looks away). Hawke: NEW AS_OpenHawkeWalkDesk (stands 0-5.4, three slow steps, hand on the desk).",
+   "props": "Cloth, desk, lamp, the ashtray back on the desk, the globe at the far end",
+   "face": "Blake: shame under anger; he looks past Hawke and away on 'فضربَتني'. Hawke: only the back of the head; on 'تسرق؟' it tilts, a dry breath of a laugh.",
+   "sound": "The siren far through the wall, running boots; fingers on wood",
+   "lines": [
+    {
+     "who": "هوك",
+     "at": 0.3,
+     "ar": "ماذا حدث؟",
+     "en": "What happened?",
+     "how": "[OP5_H_040] calm, cold"
+    },
+    {
+     "who": "بليك",
+     "at": 1.3,
+     "ar": "رأيتُها تسرقُ من مكتبِك. دخلتُ... فضربَتني وهربَت.",
+     "en": "I saw her stealing from your office. I walked in... she hit me and ran.",
+     "how": "[OP5_B_090] short pieces, covering himself"
+    },
+    {
+     "who": "هوك",
+     "at": 5.4,
+     "ar": "تسرق؟ وماذا عندي هنا ليُسرَق؟",
+     "en": "Stealing? And what do I have in here worth stealing?",
+     "how": "[OP5_H_050] dry, amused; the last word already slower"
+    }
+   ]
+  },
+  {
+   "id": "N35",
+   "status": "new",
+   "seconds": 3.5,
+   "place": "SET A, the desk",
+   "picture": "His trailing fingers reach the globe and stop over it. The globe stands turned: the brass arrow on its base no longer points at its mark. The fingers lift off slowly.",
+   "camera": "85 mm, the framing of N23",
+   "people": "Hawke (hand)",
+   "clips": "NEW AS_OpenHawkeGlobe (the end of AS_OpenHawkeWalkDesk: the hand arrives 0.8, rests, lifts 2.6)",
+   "props": "SM_Globe_01 as N23 left it (70 degrees), arrow and mark",
+   "face": "Not seen",
+   "sound": "The siren far; his steps stop; the ball ticks on its axle; his breathing stops",
+   "lines": []
+  },
+  {
+   "id": "N36",
+   "status": "new",
+   "seconds": 6.5,
+   "place": "Inside the safe, the lens of N25",
+   "picture": "The same picture as N25, but the felt before the lens is empty, with the mark of the drive in it; and the face that comes down into the cold light is Hawke's. He looks at the empty place. Nothing moves for a whole second. Then he speaks past us.",
+   "camera": "28 mm inside the safe, exactly as N25; the safe's lower edge hides his mouth (eyes, brow and nose only: his head has no jaw bone)",
+   "people": "Hawke",
+   "clips": "am_Kneel_Safe_Open baked to his skeleton, held; small keyed head move 3.4",
+   "props": "Safe, papers, the mark in the felt",
+   "face": "0.8 he knows before he looks. 1.4-2.4 nothing moves. 2.6 the skin under the eyes tightens: a frightened man, for the length of one breath (a man who answers to someone above him). 3.4 cold again: lids half down, eyes fixed (Fury morph 0 to .7).",
+   "sound": "Inside the safe the siren is dull; the cold lamp buzzes; his voice very low",
+   "lines": [
+    {
+     "who": "هوك",
+     "at": 3.6,
+     "ar": "أعيدوها إليّ. حيّةً... أو ميتة.",
+     "en": "Bring her back to me. Alive... or dead.",
+     "how": "[OP5_H_060] very quiet; the rest before 'أو ميتة' is the threat"
+    }
+   ]
+  },
+  {
+   "id": "N37",
+   "status": "new",
+   "seconds": 7.5,
+   "place": "SET B, corridor at night, the red lamp turning",
+   "picture": "Blake with two guards, low voices, the cloth in his hand. Behind them, soft, a door stands open and a man has stopped in it. On 'جثّتَها' the focus goes to him: Eric.",
+   "camera": "65 mm: Blake near on the left, the guards' shoulders on the right, the door in the gap; focus pull 4.6-5.3",
+   "people": "Blake, two guards (one young, unmasked, seen from behind and in quarter profile: Owen, unnamed), Eric in the back",
+   "clips": "Blake: am_Stand_Conv_Talk_03_Angry at 0.6 + jaw. Guards: MM_Rifle_Idle_Hipfire; the young one's head drops at 5.8. Eric: am_Stand_Idle_01, one hand closing on the door frame at 5.0.",
+   "props": "Cloth, AKs; a gas mask on the belt of the second guard",
+   "face": "Blake: this is his own order, not Hawke's; his eyes check that Hawke does not hear; hatred, small and personal. The young guard: he does not want to have understood. Eric at 5.3: only the outline of a man who has stopped breathing.",
+   "sound": "The siren outside; the lamp's motor",
+   "lines": [
+    {
+     "who": "بليك",
+     "at": 0.3,
+     "ar": "أختُ المدرّب سرقَت من المكتب وهربَت.",
+     "en": "The trainer's sister stole from the office and ran.",
+     "how": "[OP5_B_100] low, fast"
+    },
+    {
+     "who": "بليك",
+     "at": 3,
+     "ar": "لا أريدُها حيّة. أحضِروا لي جثّتَها.",
+     "en": "I don't want her alive. Bring me her body.",
+     "how": "[OP5_B_110] lower still, almost a secret"
+    },
+    {
+     "who": "حارس",
+     "at": 5.8,
+     "ar": "إنها طفلة، سيّدي...",
+     "en": "She's a child, sir...",
+     "how": "[OP5_G_040] it slips out of him (Owen's voice)"
+    },
+    {
+     "who": "بليك",
+     "at": 7,
+     "ar": "نفّذ.",
+     "en": "Do it.",
+     "how": "[OP5_B_120] one word"
+    }
+   ]
+  },
+  {
+   "id": "N38",
+   "status": "new",
+   "seconds": 4,
+   "place": "SET B, the doorway",
+   "picture": "Eric's face, close, the red light going over it and away. He has heard all of it.",
+   "camera": "100 mm, three-quarter, still, no shake: the face does everything",
+   "people": "Eric (BP_Survivor_Eric, no mask)",
+   "clips": "am_Stand_Idle_01 at 0.6. NEW keys: FilmDread (0,.3)(0.8,.5)(1.05,1.0)(2.6,.8)(3.4,.3); FilmWeep (1.8,0)(2.6,.4)(4,.2); FilmFury (2.8,0)(3.1,.9)(4,.9); FilmSwallow (2.4,0)(3.1,1); no blink 0.8-3.0.",
+   "props": "None",
+   "face": "The most important face of the film. 0-0.8 he does not believe it: the eyes go from one speaker to the other. 0.8-1.8 fear for her: eyes wide, brows up in the middle, lips part, the breath stops. 1.9 her name. 2.4 a swallow; the wet eyes do not blink. 3.0-4.0 anger takes the face from below: jaw, nostrils, brows down; the eyes go to the guard with the mask on his belt.",
+   "sound": "The siren sinks away until only his breath is there; at 3.2 it comes back all at once",
+   "lines": [
+    {
+     "who": "إريك",
+     "at": 1.9,
+     "ar": "ليلي...",
+     "en": "Lily...",
+     "how": "[OP5_E_020] no voice, only breath"
+    }
+   ]
+  },
+  {
+   "id": "N39",
+   "status": "new",
+   "seconds": 3,
+   "place": "SET B, round the corner",
+   "picture": "A guard comes round the corner alone. Eric is behind him: the collar, one short forearm blow, and he lets the man down against the wall by the collar so he does not crash. The guard stays sitting, alive. One action, no fight.",
+   "camera": "40 mm, still, chest height; the blow goes away from the lens",
+   "people": "Eric, one guard (Quantum 31, the one with the mask on his belt)",
+   "clips": "The ready pair /Game/Survival/Animations/Story/AS_TakedownStrike + AS_TakedownStrikeVictim (1.83 s, made to fit) with a Blender pass: ONE blow instead of two, then 1.0 s of letting him down. Keys: FilmFury .9 on the blow, then FilmPain (2.2,0)(2.6,.5).",
+   "props": "AK slides on the floor; Eric leaves it (he begins the game unarmed)",
+   "face": "Eric: hard, quick; at 2.4 one look down at the boy he trained: sorry, no time. (He does not kill his students.)",
+   "sound": "One dull blow, a grunt, cloth on the wall, metal on stone",
+   "lines": []
+  },
+  {
+   "id": "N40",
+   "status": "new",
+   "seconds": 4,
+   "place": "SET B, by the floor",
+   "picture": "Eric on one knee over the guard, breathing hard. He unhooks the mask from the guard's belt and pulls it over his own face. The strap. Behind the glass, his eyes; the red lamp passes over it. He rises out of the picture.",
+   "camera": "65 mm at his height on the knee; from his hands (0-1.4) up to the visor",
+   "people": "Eric; the guard's shoulder at the edge",
+   "clips": "NEW AS_OpenEricMaskOn (4 s; start pose from am_Kneel2_BodyFloor_Grab_RHand): right hand unhooks it 0-0.8; both hands lift it to the face 1.0-1.8; strap over the head 1.8-2.6; one breath in 2.8; looks up 3.2; rises 3.6. Every finger posed. Keys: FilmResolve (1.8,0)(3.2,.8), masked from 1.8.",
+   "props": "SM_Gas_Mask: guard's belt -> hand -> Eric's head bone at 1.8",
+   "face": "Before it is on: panting, fear and anger half and half, looking toward the way out. After: only the eyes, steady; one blink, then none.",
+   "sound": "Buckle, rubber; the world goes dull; his first breath through the filter, loud; far muffled shouts",
+   "lines": []
+  },
+  {
+   "id": "S25",
+   "status": "change",
+   "seconds": 5,
+   "place": "SET D, the hatch (as built), the hatch Lily used",
+   "picture": "As built, shortened; Eric now wears the mask. a) 0-2.3 a guard's hand draws the bolt and the small door opens on the dark: a hand and a forearm only (Owen). b) 2.3-5.0 outside, the bottle on a flat stone; Eric's hand takes it and he is gone.",
+   "camera": "As built: 58 mm, then 50 mm low; a uses 1.3-3.6 of the old take, b 3.6-6.3",
+   "people": "A guard's hand, Eric (hand, masked head at the edge)",
+   "clips": "AS_OpenBolt, AS_OpenEricBottle as they are; only the cut changes",
+   "props": "As built + mask on his head bone, none on the chest",
+   "face": "Not seen",
+   "sound": "Bolt, hinge, the bottle lifted, steps; the siren behind the wall",
+   "lines": [
+    {
+     "who": "الراوي",
+     "at": 0.3,
+     "ar": "في تلك الليلة، تركَ له أحدُ الحرّاسِ بابًا مفتوحًا.",
+     "en": "That night, one of the guards left him a door open.",
+     "how": "[NAR_O3_190] kept, already recorded"
+    }
+   ]
+  },
+  {
+   "id": "N41",
+   "status": "new",
+   "seconds": 5,
+   "place": "SET D, the hatch from outside, night",
+   "picture": "Blake stands in the open hatch, lit from the side by the red lamp. Two guards with torches push out past him to run; he lifts one hand and they stop at the edge of the light. He looks out at the dark where the trainer went, speaks, and turns back inside.",
+   "camera": "50 mm from outside and a little below, still: Blake in the middle, the guards' backs and torches at the edges",
+   "people": "Blake, two masked guards",
+   "clips": "Blake: am_Stand_Idle_01 + NEW right arm up 1.6-2.1, down 4.2, turn 4.5. Guards: MM_Rifle_Jog_Fwd_Start two steps, then stop (keyed).",
+   "props": "Hatch, red lamp, torches, ash",
+   "face": "Blake in the red light: no hate for the man; he is counting costs; on 'يومًا واحدًا' almost a smile; the eyes already elsewhere: the girl.",
+   "sound": "Siren; a guard's shout through the mask; at 4.4 the siren winds down; wind",
+   "lines": [
+    {
+     "who": "حارس",
+     "at": 0.2,
+     "ar": "المدرّبُ يهرب!",
+     "en": "The trainer's getting away!",
+     "how": "[OP5_G_050] shouted through the mask, already running"
+    },
+    {
+     "who": "بليك",
+     "at": 1.8,
+     "ar": "اتركوه.",
+     "en": "Leave him.",
+     "how": "[OP5_B_130] not loud; they obey at once"
+    },
+    {
+     "who": "بليك",
+     "at": 2.9,
+     "ar": "وحدَه هناك؟ لن يعيشَ يومًا واحدًا.",
+     "en": "Alone out there? He won't last one day.",
+     "how": "[OP5_B_140] calm, sure of it"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "status": "change",
+   "seconds": 5,
+   "place": "Forest before sunrise (LANE19 re-measured; a lane of leaves and moss so the feet are seen; no poppies or white flowers; blue, dark, a cold rim light behind him)",
+   "picture": "He RUNS: a frightened strong man at full speed, masked, the bottle gripped by the neck in his left fist and pumped with the arm. Three setups: a) 0-1.8 from the side, low, dark trunks and ferns whipping past near the lens; he gains on the camera and leaves the frame behind a trunk (hidden cut). b) 1.8-2.8 a fixed lens 20 cm above the leaves: he runs over and past. c) 2.8-5.0 from behind his shoulder: a root takes his toe at 3.4, the trunk falls forward for two short quick steps, one hand almost touches the ground, he drives out of it faster. No torches behind him: nobody follows.",
+   "camera": "a) 40 mm, 3.5 m to his side, 75 cm high, travelling 6 percent slower than he is; foreground trunks and twigs 0.8-1.5 m from the lens at uneven gaps of 0.25-0.4 s. b) 28 mm, fixed. c) 28 mm, 1.5 m behind at shoulder height. Jolts tied to foot contacts (cinelib jolts=[(t,deg)]): 0.2 deg in a, one of 0.8 in b, 0.4 in c. Motion blur: test motion_blur_amount 0.5 in the grade; if the game recording stays sharp, record rec=120 and blend to 30 fps with ffmpeg.",
+   "people": "Eric (masked, bottle)",
+   "clips": "NEW AS_OpenRunFear replaces AS_OpenRunTired. Base: the captured am_Loco_Run_Fwd as exported on Eric (Assets_Source/Anim/OpenRest/poses_Eric_Run.json, openlib.py), retimed from 18.5 to 17 frames a stride at 30 fps by lengthening the FLIGHT, not the stance: 600 cm/s, 212 steps a minute, 3.4 m a stride, each foot down about 0.15 s. Never raise the play rate. Blender layer: whole-body lean 12-15 degrees from the ankles, knee to near hip height, heel close to the seat, hips turn 8-10 degrees against the shoulders, bob 6-8 cm; elbows about 90 degrees, hands from hip to chin (65-80 cm fore-aft; arm drive modelled on am_Loco_RunFast_01), right hand half open, every finger posed; no two strides alike (step length +/-8 percent, one shoulder higher). NEW AS_OpenRunStumble for c: the root speed keyed down to about 420 and back to 600 (runs() in opening_v2_forest.py must take a keyed distance curve, not one SPEED). Foot slide under 15 cm/s, measured in Blender. Try in parallel on one contact sheet: Motifect run_panic_Anim / stumble_recover_Anim retargeted; take arms or head from them only if clean.",
+   "props": "Bottle in hand_l, SM_Gas_Mask on the head bone",
+   "face": "Masked; the body tells it",
+   "sound": "Fast hard uneven footfalls on leaves and twigs, cloth, the water in the bottle, a loud rasp in the filter: one torn in-breath every 3-5 steps, one that catches after the stumble. Cut to the new step times (opening_v2_sound.json cues sit on the old 0.367 s step). No narrator.",
+   "lines": []
+  },
+  {
+   "id": "S20",
+   "status": "change",
+   "seconds": 2.9,
+   "place": "Forest (LANE20 re-measured)",
+   "picture": "His eyes behind the glass, running at us. A quick look back over the right shoulder (0.6 s: eyes first, then head, then shoulder; the legs never slow, the near arm opens for balance): nobody. The head snaps forward. The glass fogs more with each breath: the filter is dying.",
+   "camera": "75 mm, 4.5 m ahead at chest height, going back at his speed; the long lens packs the trunks close behind his head; a soft light from the lens's side so the eyes read through the visor; jolts 0.2 deg",
+   "people": "Eric (masked)",
+   "clips": "NEW AS_OpenRunFearBack: the same run; 1.2-1.8 the look back, two steps drift left, he catches himself. Keys, masked=True: FilmEffort .8; FilmDread (0,.6)(1.2,.6)(1.45,1)(2.0,.9)(2.9,.5); FilmGazeX to the look-back side 0.15 s before the head; no blink 1.2-1.9. Remove filmface= from opening_v2_forest_runs.txt or it overwrites the keys every tick.",
+   "props": "Mask, fog card inside the glass 0.1 to 0.6, bottle",
+   "face": "0-1.2 fear and effort: eyes wide, brows tight. 1.5 searching: for her, not for them. 2.0-2.9 nobody at all: the eyes do not ease; the breath fails.",
+   "sound": "The filter rattles; one breath that brings nothing",
+   "lines": []
+  },
+  {
+   "id": "S21",
+   "status": "change",
+   "seconds": 6.5,
+   "place": "Forest, at E (as built)",
+   "picture": "He stops, bends, hands on his thighs. The filter gives nothing any more. He tears the mask off, it falls into the leaves, and he holds his breath with his eyes shut, waiting to die. Then he must breathe. He breathes. Nothing happens. The eyes open.",
+   "camera": "50 mm, the slow push of today; from 2.8 his bare face fills the picture; first grey light",
+   "people": "Eric",
+   "clips": "NEW AS_OpenRunBreak (the last strides slow into the stop, joined before the cut) + NEW AS_OpenStopMask (6.5 s, built from AS_OpenStopBreath): stops 0-1.0; two breaths that bring nothing 1.0-2.2; the right hand pulls the mask up and off and lets it fall 2.3-2.9; holds his breath, cords in the neck 2.9-4.5; the breath breaks in 4.6; out, slowly 5.4; eyes open, he straightens a little 6.0. Ends as the present S21 ends: the bottle in the left hand. Keys: FilmEffort (0,.9)(3.5,.45)(6.5,.2); FilmDread (2.9,1.0)(4.5,1.0)(5.2,.3); lids shut 3.0-5.9; FilmWeep (5.4,0)(6.3,.45).",
+   "props": "Mask: head bone -> hand_r at 2.4 -> falls 2.9 -> lies in the leaves. Bottle.",
+   "face": "THE bare face at last: sweat, the marks of the rubber. 2.9-4.5 terror: eyes shut tight, lips pressed white, brows up. 4.6 the gasp, mouth open. 5.4 he does not understand. 6.0 the eyes open: wonder, wet; he looks at the air as if it could be seen.",
+   "sound": "The rattle; rubber torn off; silence, only the forest; then one great breath in; far, the first birds of the film",
+   "lines": [
+    {
+     "who": "الراوي",
+     "at": 1,
+     "ar": "يظنُّ أنه بلغَ آخرَ أنفاسِه.",
+     "en": "He thinks he's down to his last breath.",
+     "how": "[NAR_O3_220] kept, already recorded"
+    }
+   ]
+  },
+  {
+   "id": "N16",
+   "status": "change",
+   "seconds": 9.5,
+   "place": "Forest, at E, first light (as built)",
+   "picture": "As now: wide, he stands alone and small among the tall trees, the bottle in his hand, no mask on his face, breathing; at 4.4 he looks down at the bottle and his hands. NEW: the dead mask lies in the leaves by his boot.",
+   "camera": "As now: 28 mm, still",
+   "people": "Eric",
+   "clips": "AS_OpenStandAlone unchanged. Keys: FilmTired .5; FilmPain (4.4,0)(6.2,.5).",
+   "props": "Bottle + gas mask on the ground",
+   "face": "Too small to read: the shoulders carry it, they come down slowly from 1.0 to 3.5",
+   "sound": "As now: forest, first birds; narrator NAR_O4_215 unchanged",
+   "lines": []
+  },
+  {
+   "id": "N42",
+   "status": "new",
+   "seconds": 5,
+   "place": "SET ROAD: a cracked road between dead fields, grey dawn, ash in the air",
+   "picture": "Lily, masked, small, walks toward us on the empty road. She stops and opens her fist: the flash drive on her palm. She closes it again. Far behind her two headlights rise over a hill and her shadow grows long before her. She begins to turn. Cut.",
+   "camera": "85 mm at her height, still; focus on the palm at 1.8, on the headlights at 3.6",
+   "people": "Lily (masked, plain covered clothes)",
+   "clips": "NEW AS_OpenLilyRoad (5 s): slow walk 0-1.2 (female walk at 0.8), stops, the hand up and open 1.8, shut 3.2, the head starts round 4.4",
+   "props": "SM_OpenFlashDrive, SM_Gas_Mask, one road slab, the grey-air card of S22, two far lamps (the truck is never seen, the Harvesters never named)",
+   "face": "Masked",
+   "sound": "Wind, her breath in the mask, a far diesel coming nearer; her theme, one held note",
+   "lines": [
+    {
+     "who": "الراوي",
+     "at": 0.4,
+     "ar": "وليلي وحدَها على الطريق... وفي يدِها ما لا يعرفُه.",
+     "en": "And Lily is alone on the road... with something in her hand he knows nothing about.",
+     "how": "[NAR_O5_222] calm, quiet"
+    }
+   ]
+  },
+  {
+   "id": "N17",
+   "status": "change",
+   "seconds": 6.5,
+   "place": "Forest, at E (as built)",
+   "picture": "Nearer: he lifts his head and looks slowly round at the trees; the look ends back the way he came, and stays there.",
+   "camera": "As now: 85 mm, slow push",
+   "people": "Eric",
+   "clips": "AS_OpenLookTrees, the last look held (cut at 6.5). Keys: FilmPain (0,.5)(2.4,.3); FilmWeep (1.2,0)(2.4,.4)(3.6,.1); FilmResolve (2.6,0)(4.0,.6)(6.5,.9); one blink at 2.6 and none after.",
+   "props": "Bottle",
+   "face": "0-2.4 the head comes up, empty with tiredness, eyes red; he looks for her: brows up in the middle. 2.6 one blink. 3.0 on 'وحتى ذلكَ اليوم' the lips press, the chin lifts. 4.0-6.5 decided: brow level, jaw set, the eyes do not move any more.",
+   "sound": "As now; the music leaves the last second alone",
+   "lines": [
+    {
+     "who": "الراوي",
+     "at": 2.2,
+     "ar": "وحتى ذلكَ اليوم... عليه أن يعيش.",
+     "en": "Until that day... he has to stay alive.",
+     "how": "[NAR_O5_225] replaces NAR_O4_225; calm, a rest after the first word"
+    }
+   ]
+  },
+  {
+   "id": "S21B",
+   "status": "keep",
+   "seconds": 1.8,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  },
+  {
+   "id": "TITLE",
+   "status": "keep",
+   "seconds": 5.5,
+   "place": "-",
+   "picture": "-",
+   "camera": "-",
+   "people": "-",
+   "clips": "-",
+   "props": "-",
+   "face": "-",
+   "sound": "-",
+   "lines": []
+  }
+ ],
+ "canon_changes": [
+  {
+   "file": "Tools/Story/script/3_story_a.txt (line 34) + mirrors: Content/Story/Dialogue.tsv:278, Content/Story/Dialogue_en.tsv:278, Tools/Story/english/lines_en.txt:184, Tools/Cinematics/opening_tables.py:47 (ROWS), Tools/Cinematics/opening_v2_lines.txt:36 and :75, Docs/Story/Opening_v3_Final.md:71 and :217",
+   "id": "NAR_O4_175",
+   "old": "ثمّ باعَها هوك لأصحابِ مزرعة، مقابلَ الطعام.",
+   "new_ar": "(يُحذف. مكانه المشاهد N18-N41، وسطر الراوي الجديد NAR_O5_170 في N21:) أيّامًا، ظلّت تنظّفُ مكتبَه... وتبحث.",
+   "new_en": "(Removed. The played scenes N18-N41 take its place, with the new narrator line NAR_O5_170 in N21:) For days she cleaned his office... and searched."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt (line 36) + the same mirrors (Dialogue.tsv, Dialogue_en.tsv, lines_en.txt, opening_tables.py ROWS, opening_v2_lines.txt)",
+   "id": "NAR_O4_200",
+   "old": "ولحقَ به الرجالُ الذين درّبَهم.",
+   "new_ar": "(يُحذف. بليك يوقف الحرّاس في N41، وS19 بلا راوٍ.)",
+   "new_en": "(Removed. Blake stops the guards in N41; S19 has no narrator.)"
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt (line 39) + the same mirrors",
+   "id": "NAR_O4_225 -> NAR_O5_225 (N17)",
+   "old": "سيُعيدُ ليلي. لكن عليه أوّلًا أن يعيش.",
+   "new_ar": "وحتى ذلكَ اليوم... عليه أن يعيش.",
+   "new_en": "Until that day... he has to stay alive."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt + mirrors (new rows)",
+   "id": "NAR_O5_222 (new, N42)",
+   "old": "-",
+   "new_ar": "وليلي وحدَها على الطريق... وفي يدِها ما لا يعرفُه.",
+   "new_en": "And Lily is alone on the road... with something in her hand he knows nothing about."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt + mirrors; Tools/Voice/voices.txt (new speakers بليك, حارس), Tools/Voice/acting.txt (feeling tags + full tashkeel)",
+   "id": "OP5_* (33 new spoken film lines: Hawke 6, Blake 14, Lily 9, guards 5... see the shots; Eric 2)",
+   "old": "-",
+   "new_ar": "كلّ أسطر الحوار في اللقطات N18-N41 كما هي مكتوبة في جدول اللقطات (OP5_H_010-060، OP5_B_010-140، OP5_L_010-090، OP5_G_010-050، OP5_E_010-020).",
+   "new_en": "All spoken lines of shots N18-N41 exactly as written in the shot list."
+  },
+  {
+   "file": "Tools/Story/script/1_eric.txt:7 + Tools/Story/msa/1_eric.txt:4, Content/Story/Dialogue.tsv:4, Content/Story/Dialogue_en.tsv:4, Tools/Story/english/lines_en.txt:3",
+   "id": "NAR_ERIC_030",
+   "old": "بعدها آواه هوك في القلعة، هو وأخته ليلي. وحين باع هوك ليلي للحصّادين... هرب.",
+   "new_ar": "بعدها آواه هوك في القلعة، هو وأخته ليلي. وفي ليلةٍ واحدة هربَت ليلي، وأمروا بقتلِها... فهربَ خلفَها.",
+   "new_en": "After that, Hawke took him in at the Citadel, him and his sister Lily. Then one night Lily ran, and they ordered her killed... so he ran after her."
+  },
+  {
+   "file": "Tools/Story/script/1_eric.txt:9",
+   "id": "SC_ERIC_P1 (scene note)",
+   "old": "الفجر. إريك واقفٌ بين الأشجار: هرب من رجال هوك في الليل وأضاعهم في الظلام.",
+   "new_ar": "الفجر. إريك واقفٌ بين الأشجار: هرب من القلعة في الليل خلف أخته، وأضاع أثرها. يظنّ أن رجال هوك خلفه (لم يسمع بليك يوقفهم). القناع الميت عند قدمه.",
+   "new_en": "Dawn. Eric among the trees: he fled the Citadel in the night after his sister and lost her trail. He believes Hawke's men are behind him (he never heard Blake stop them). The dead mask lies at his foot. ERIC_P_012 'I lost them in the dark' stays as it is."
+  },
+  {
+   "file": "Tools/Story/script/1_eric.txt:227 + mirrors (Dialogue.tsv, Dialogue_en.tsv, lines_en.txt, msa)",
+   "id": "ERIC_P_066",
+   "old": "وليلي... سأعيدها. هذه المرة لن أتأخر.",
+   "new_ar": "وليلي... سأجدُها. هذه المرة لن أتأخر.",
+   "new_en": "And Lily... I'll find her. This time I won't be late."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt:124 + Tools/Story/msa/3_story_a_1.txt:44, Content/Story/Dialogue.tsv:342, Content/Story/Dialogue_en.tsv:342, Tools/Story/english/lines_en.txt:236",
+   "id": "C01_N_060",
+   "old": "من القلعة. آواني هوك مع أختي ليلي. صرتُ أدرّب حراسه. ثم... باع ليلي للحصّادين. فهربت.",
+   "new_ar": "من القلعة. آواني هوك مع أختي ليلي. صرتُ أدرّب حراسه. ثم هربَت ليلي... وأمروا بقتلِها. لا أعرف لماذا. فخرجتُ خلفَها.",
+   "new_en": "From the Citadel. Hawke took me in, with my sister Lily. I trained his guards. Then Lily ran... and they gave the order to kill her. I don't know why. So I went after her."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt:125 + mirrors",
+   "id": "C01_N_065",
+   "old": "في المزرعة أربعة أبراج حراسة وسياجٌ كهربائي. الرجل الواحد يموت قبل أن يصل إلى السياج. أحتاج إلى أناس... ولا أعرف أحدًا هنا.",
+   "new_ar": "أضعتُ أثرَها في الرماد. لا أعرف أين هي، ولا إن كانت حيّة. وحدي لن أجدَها. أحتاج إلى أناس... ولا أعرف أحدًا هنا.",
+   "new_en": "I lost her trail in the ash. I don't know where she is, or if she's alive. I won't find her alone. I need people... and I don't know anyone here."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt:126 + mirrors",
+   "id": "C01_N_070",
+   "old": "...ستعيدها.",
+   "new_ar": "...ستجدُها.",
+   "new_en": "...You'll find her."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt:296 + mirrors",
+   "id": "HUNT_1_050",
+   "old": "أختي الصغيرة في المزرعة أيضًا. على القائمة نفسها مع ليلي.",
+   "new_ar": "لأنهم أرادوا جثّةَ طفلة. ولي أختٌ صغيرة... في مزرعة الحصّادين. زرتُها قبل أيام، فرأيتُ ليلي هناك. حيّة. ولم أخبر هوك.",
+   "new_en": "Because they wanted a child's body. And I have a little sister... at the Harvesters' farm. I went to see her a few days ago, and Lily was there. Alive. I didn't tell Hawke."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt (new, after HUNT_1_050) + mirrors",
+   "id": "HUNT_1_052 (new, Eric)",
+   "old": "-",
+   "new_ar": "...حيّة.",
+   "new_en": "...Alive."
+  },
+  {
+   "file": "Tools/Story/script/3_story_a.txt (new, after HUNT_1_052) + mirrors",
+   "id": "HUNT_1_053 (new, Owen; carries the facts of the old C01_N_065)",
+   "old": "-",
+   "new_ar": "لا تذهب وحدك. أربعة أبراج حراسة، وسياجٌ كهربائي. الرجل الواحد يموت قبل أن يصل إلى السياج.",
+   "new_en": "Don't go alone. Four guard towers and an electric fence. One man dies before he reaches the fence."
+  },
+  {
+   "file": "Tools/Story/script/3_story_b.txt (new, after HUNT_2_040, line 10) + mirrors",
+   "id": "HUNT_2_042 (new, Lily)",
+   "old": "-",
+   "new_ar": "هربتُ... فوجدني الحصّادون على الطريق. كنتُ أختنق.",
+   "new_en": "I ran... and the Harvesters found me on the road. I was choking."
+  },
+  {
+   "file": "Tools/Story/script/3_story_b.txt (new, before HUNT_2_090) + mirrors",
+   "id": "HUNT_2_084 / 086 / 088 (new: Lily, Eric, Lily)",
+   "old": "-",
+   "new_ar": "إريك، اسمعني. أخذتُ من هوك فلاشة. تفتحُ قفلَ الأبراج. كنتُ سأعطيها لك... ولم يتركونا لحظة. / ...لهذا أرادوا قتلَكِ. / خبّأتُها هنا. لن يجدوها. حين أخرج... نأخذُها معنا.",
+   "new_en": "Eric, listen. I took a flash drive from Hawke. It opens the lock on the towers. I was going to give it to you... they never left us a moment. / ...That's why they wanted you dead. / I hid it here. They won't find it. When I get out... we take it with us."
+  },
+  {
+   "file": "Tools/Story/script/3_story_b.txt:247 + mirrors",
+   "id": "ERIC_4_150",
+   "old": "إن خرجتُ، سيعرف. وليلي... منذ خرجت من المزرعة وهوك يبحث عنها. لا أستطيع أن أحميكم من الخارج.",
+   "new_ar": "إن خرجتُ، سيعرف. وليلي... منذ ليلةِ هروبِها وهوك يبحث عنها. والآن يعرف أنها معكم. لا أستطيع أن أحميكم من الخارج.",
+   "new_en": "If I leave, he'll know. And Lily... Hawke has been hunting her since the night she ran. Now he knows she's with you. I can't protect you from outside."
+  },
+  {
+   "file": "Tools/Story/script/3_story_b.txt:263 + mirrors",
+   "id": "HUNT_4_040",
+   "old": "ليلي... حرّة؟",
+   "new_ar": "ليلي عندك إذن. ومعها شيءٌ لي.",
+   "new_en": "So Lily is with you. And she has something of mine."
+  },
+  {
+   "file": "Docs/Story/00_Story_Bible.md",
+   "id": "line 109 (timeline: the night before the game)",
+   "old": "هوك يبيع ليلي للحصّادين. وبنفس الليلة أوين يترك الباب مفتوح فيهرب إريك من القلعة، والحرّاس اللي درّبهم يطاردونه. دانيال يبقى حارس عند هوك.",
+   "new_ar": "ليلي (كانت تنظّف مكتب هوك) تسمع هوك ومساعده بليك يتكلّمان عن فلاشة تفتح قفل الأبراج المطفأة، وتبحث عنها أيامًا، وتجدها في خزنة سرّية تفتحها الكرة الأرضية على المكتب. يمسكها بليك ويلوي يدها ليفتح قبضتها، فتضربه بمنفضة وتهرب بكمامة من الباب الصغير. هوك: حيّة أو ميتة. بليك للحرّاس: أريد جثّتها. إريك يسمع الأمر ولا يعرف ماذا سرقت، فيُسقط حارسًا ويأخذ كمامته، وأوين يفتح له الباب الصغير ويترك قنينة ماء. بليك يوقف الحرّاس: لن يعيش يومًا واحدًا. عند الفجر يجد الحصّادون ليلي على الطريق ويأخذونها إلى المزرعة، وهوك لا يعرف. دانيال يبقى حارسًا عند هوك.",
+   "new_en": "Lily, who cleaned Hawke's office, overhears Hawke and his assistant Blake speak of a flash drive that opens the lock on the dead towers, searches for days, and finds it in a secret safe opened by the desk globe. Blake catches her and twists her hand to open her fist; she strikes him with an ashtray and flees in a mask through the hatch. Hawke: alive or dead. Blake to the guards: her body. Eric hears the order, not what she stole; he drops a guard, takes his mask, and Owen opens him the hatch and leaves a bottle of water. Blake stops the guards: he won't last a day. At dawn the Harvesters find Lily on the road and take her to the farm; Hawke does not know. Daniel stays on as Hawke's guard."
+  },
+  {
+   "file": "Docs/Story/00_Story_Bible.md",
+   "id": "lines 164-166 (Eric: after the ash / why not from day one / wants)",
+   "old": "هوك باع ليلي، فهرب. / ليش ما يروح لليلي من أول يوم؟ أربع أبراج وسياج كهربا (يقولها بالسطح، ف2). يحتاج ناس. وبالفصل 8 يعرف قاعدة غريس. / يريد: يرجّع ليلي",
+   "new_ar": "هربت ليلي وأمروا بقتلها، فهرب خلفها ولا يعرف لماذا. / لماذا لا يذهب إلى ليلي من أول يوم؟ لأنه لا يعرف أين هي: أضاع أثرها في الرماد، وكمامته ماتت في الغابة. أوين يخبره في الفصل 3 أنها في مزرعة الحصّادين، ومعه خبر الأبراج الأربعة والسياج. في الفصل 8 يعرف قاعدة غريس، ويعرف بأمر الفلاشة. / يريد: يجد ليلي ثم يُخرجها",
+   "new_en": "Lily ran and they ordered her death; he ran after her without knowing why. / Why not go to her from day one? He does not know where she is: he lost her trail in the ash and his mask died in the forest. Owen tells him in chapter 3 that she is at the Harvesters' farm, with the four towers and the fence. In chapter 8 he learns Grace's rule, and about the flash drive. / Wants: to find Lily, then free her."
+  },
+  {
+   "file": "Docs/Story/18_Eric_and_Mia.md",
+   "id": "lines 43-45 (section 2, Eric)",
+   "old": "هوك باع ليلي للحصّادين، فهرب، والحراس اللي درّبهم يطاردونه. / ليش ما يروح لليلي من أول يوم؟ المزرعة بيها أربع أبراج وسياج كهربا (يقولها بالسطح، ف2). / يريد: يرجّع ليلي",
+   "new_ar": "سرقت ليلي فلاشة هوك وهربت، وأمر بليك بقتلها، فهرب إريك خلفها بكمامة حارس ولا يعرف ماذا سرقت. بليك أوقف الحراس: لن يعيش يومًا. / لا يذهب إليها من أول يوم لأنه لا يعرف أين هي حتى يخبره أوين في الفصل 3 (المزرعة، أربعة أبراج، سياج كهربائي)؛ وعلى السطح في الفصل 2 يقول: أضعتُ أثرها. / يريد: يجد ليلي ويُخرجها",
+   "new_en": "Lily stole Hawke's flash drive and ran; Blake ordered her killed; Eric ran after her in a guard's mask without knowing what she stole. Blake stopped the guards. / He does not go to her at once because he does not know where she is until Owen tells him in chapter 3; on the roof in chapter 2 he says: I lost her trail. / Wants: to find Lily and get her out."
+  },
+  {
+   "file": "Docs/Story/14_Names.md",
+   "id": "villains' table, new row after Hawke (line 65)",
+   "old": "-",
+   "new_ar": "بليك | Blake | `blake` | مساعد هوك ويده اليمنى، من أمن هورايزن القديم؛ ضربته ليلي ليلة هروبها",
+   "new_en": "Blake | Hawke's assistant and right hand, from the old Horizon security; Lily struck him the night she ran (name to be approved by the owner)"
+  },
+  {
+   "file": "Docs/Story/Opening_v3_Final.md",
+   "id": "header length, story points 11-14 (lines 22-25), 'what stays secret', cut table rows S22-N17, narrator text and table, section on canon (lines 243-247)",
+   "old": "12. ثم باعها هوك لأصحاب مزرعة مقابل الطعام، ورفعت لأخيها من الشاحنة ثلاثة أصابع ثم إصبعين. 13. في الليلة نفسها ترك له أحد الحرّاس بابًا مفتوحًا وقنينة ماء، فهرب من الرجال الذين درّبهم حتى أضاعهم في الغابة. 14. ... سيعيد ليلي",
+   "new_ar": "12. سمعت ليلي أن فلاشةً صغيرة تفتح قفل الأبراج المطفأة، فبحثت عنها أيامًا في مكتب هوك كي تعطيها لأخيها، ولم يتركوهما وحدهما لحظة. وجدتها في خزنة تفتحها الكرة الأرضية، فأمسكها مساعد هوك، فضربته وهربت بكمامة. 13. سمع إريك أنهم يريدون جثّتها، فأخذ كمامة حارس وخرج خلفها من بابٍ فتحه له أحد الحرّاس. تركوه: لن يعيش يومًا واحدًا. 14. في الغابة ماتت كمامته فنزعها، والهواء نظيف. ليلي وحدها على الطريق وفي يدها ما لا يعرفه. وحتى ذلك اليوم عليه أن يعيش. الطول 6:44.1. يبقى سرًّا أيضًا: ما الذي في الفلاشة، ومن وضع القفل.",
+   "new_en": "Points 12-14, the cut table, the narrator table and the canon section rewritten to this cut: N14, S24, N15 out; N18-N42 in; 404.1 s. CUT in Tools/Cinematics/opening_v2_lib.py and ROWS in opening_tables.py are the places to edit; opening_v2_sound.json and opening_v2_music.json get rows for the new shots."
+  },
+  {
+   "file": "Docs/Playtest/Panel/Dossier.md:11 and Docs/Plans/Single_Player_words.md:116 (EricBio text; the key is no longer in Source)",
+   "id": "brief text / EricBio",
+   "old": "sister Lily, 16, was sold for food by the man who sheltered them (Hawke). / ...until Hawke sold her. Now the men he trained hunt him. / ...حتى باعها هوك",
+   "new_ar": "جندي سابق ومهندس الأبراج. بعد الرماد درّب حرّاس هوك كي تتنفّس أخته الصغيرة، حتى هربت ليلي بشيءٍ سرقته من هوك وأُمر بقتلها. خرج خلفها، وهو الآن وحده.",
+   "new_en": "A former soldier and the towers' engineer. After the ash he trained Hawke's guards to keep his little sister breathing, until Lily fled with something stolen from Hawke and her death was ordered. He went after her, and now he is alone. (The Dossier is the panel's dated brief: change it only if the panel is run again.)"
+  },
+  {
+   "file": "Docs/Story/Opening_v3_Eric_Engineer.md (lines 16, 46, 81, 153), Docs/Story/Opening_v3_Fable.md, Tools/Cinematics/opening_v4_script.json (lines 3, 584, 601, 693, 748), Docs/Playtest/Panel/Panel_Results.json",
+   "id": "superseded drafts and dated reports that say 'Hawke sold Lily'",
+   "old": "ثمّ باعَ هوك ليلي. / Then Hawke sold Lily.",
+   "new_ar": "(لا تُغيَّر: وثائق قديمة ومؤرَّخة. يكفي سطر في رأس كلٍّ منها: «حلّ محلّه قطع 25-12: ليلي لم تُبَع، سرقت الفلاشة وهربت».)",
+   "new_en": "(Not rewritten: superseded or dated. One header line in each: 'Replaced by the cut of 12-25: Lily was not sold; she stole the drive and fled.')"
+  },
+  {
+   "file": "Content/Story/Quests.txt",
+   "id": "lines 700, 841, 863 (checked: no change needed) + first journal goal (proposal)",
+   "old": "وإريك إلى المزرعة وحده — ليلي ما زالت هناك",
+   "new_ar": "(تبقى كما هي. اقتراح: أول هدف في الدفتر بعد الفيلم «جِد ليلي».)",
+   "new_en": "(Stay as they are; nothing in Quests.txt says she was sold. Proposal: the first journal goal after the film becomes 'Find Lily'.)"
+  }
+ ],
+ "open_points": [
+  "Nothing was changed on disk and nothing was run: this is the plan only (read-only task). Lengths of spoken lines are estimates (about 2.3 words a second); the film has 0.9 s of room before 6:45. Tightest shots: N19 (four lines in 10.5 s), N37 (7.5 s), N34 (8 s). Measure the recordings before the cut is fixed; if the owner allows 7:00, give the extra seconds to N25, N29-N30, N36, N38 and S21 as rests.",
+  "The assistant's name: Blake / بليك is a proposal and needs the owner's yes (second choice Kessler / كيسلر; both unused in the project). His body SK_Security_UE5 was chosen by name only: look at it, confirm the Blink morph, make Pain and Fury morphs, check he is not a visible passer-by in S06.",
+  "Hard limit, repeated with this cut: Lily is 16. The office scene is about the closed fist only: suspicion, 'open it', the wrist twisted over the desk corner, the ashtray. No pack fight pair may be used for N29 (they are adult beatings and their framing would break the limit): the pair is made by hand in Blender with the desk corner between the bodies. Her clothes stay the present plain jacket, jumper and trousers plus an apron.",
+  "Owner decides what the drive is beside the network key of chapters 11-14 (main chip with Hawke, spare on Mia's wrist). Proposal: the drive does NOT open the Heart. It breaks Hawke's remote shutdown lock on the tower stations, so a tower restarted by hand can no longer be switched off from far away (as was done to Walter's tower). The two halves of the key stay necessary for the whole network. The film never says who put the lock on. Walter needs one line in chapter 1 saying a hand-started tower lives only until Hawke shuts it again, because the player starts D4 by hand while Hawke says in the film that only the drive opens the lock.",
+  "Where the drive goes: N42 shows it still in her fist at dawn. Proposal (HUNT_2_084-088): she hid it at the farm before they searched her; Eric gets it when she is freed in chapter 11. Chapters 11, 12 and 14 were not rewritten here; HUNT_4_040 and ERIC_4_150 are adjusted so Hawke hunts her for the drive.",
+  "New canon consequence: Eric does not know where Lily is until Owen tells him in chapter 3 (HUNT_1_050-053). Everything in stage one and chapters 1-2 that has Eric speak of 'the farm' before that must be checked when the lines are edited; in the script files I found only C01_N_065. The planned stage-one additions (hunters' truck, Walter's whisper, the dream at step 84) should carry 'I do not know where she is', not 'the farm'.",
+  "Hawke and the farm: Hawke must not know Lily is with the Harvesters (Grace trades with him; he would take her). Owen knows and keeps silent. Blake leaves Eric to die, yet Hawke's hunters come in chapter 3: NAR_HUNT1_010 ('Hawke never forgets one who runs') covers it, but one guard line 'Hawke heard the trainer is alive' would close it. HUNT_1_070a ('tell Hawke I died') still fits.",
+  "The young guard who says 'she is a child, sir' in N37 is meant to be Owen (same voice as his chapter 3 lines), and his hand draws the bolt in S25; he is never named in the film. If the owner dislikes this, the line goes to any guard.",
+  "Masks at the gate are my addition: the owner ordered the mask only in the house (S22). Ash falls in N10, S16B and N11 too, right after the film says who breathes it dies, so all four are masked here. The cost is his bare face in N11; the eyes carry it through the clear visor, and S16P, N13, N22, N38, S21 and N17 give the open face. If the owner wants the bare face at the gate, N10/S16B/N11 stay as they are and the ash must then not yet fall there.",
+  "Not verified (no Unreal started): whether the visor of SM_Gas_Mask is clear enough to read Eric's eyes and whether his MetaHuman hair fits under the rim (test one still from the front and one from the side first: it decides N11, S22, S20, N40); whether SM_Globe_01's ball is a separate piece; whether SM_Safe_01 has a door of its own; how am_Kneel_Safe_Open, the takedown pair and AS_KnockedDown sit on Lily, Hawke and Blake. Quantum bodies (Hawke, guards) do not accept MC Core / Loot clips: bake those to the Lyra skeleton. No ashtray and no flash drive mesh exist: both are small Blender props.",
+  "Eric's face needs code before any of his shots is filmed again: the keyed feelings FilmDread/Pain/Weep/Fury/Tired/Tender/Resolve, FilmLid, FilmGaze, FilmSwallow, bFilmMasked in SurvivalCharacter.h/.cpp (GetFaceCurves at :6283-6348), ClearFilmFace() in EndCinematic, V.feel() in opening_v2_lib.py, the GameOverride LOD setting in opening_v2_queue.py, and filmface= removed from opening_v2_forest_runs.txt. The curve numbers are untested: do the 7x3 contact sheet first; if a float track does not take on the spawnable, bake the curves into a per-shot copy of the body clip. His two spoken lines (N22, N38) need FA_ lip clips started by sequence time.",
+  "Lily, Blake and Hawke faces: Lily has only Blink/BlinkHalf; N18-N32 need Fear, Grief and Strain morphs on SK_Lily_UE5 (generalise Tools/Face/pain_make.py and pain_import.py; read the curves outside the Lids branch in SurvivalBlinking.cpp). Hawke (Quantum 59, no jaw) is framed back, hand or eyes only in all four of his shots; N36 needs a Fury/Fear morph on SKM_Character_59, which is also Hawke in the game: back it up and check him there.",
+  "The run: LANE19 and LANE20 were cleared only for the old distances (17.75 m and 10.3 m); at 600 cm/s S19 needs about 30 m in three pieces and S20 about 17 m, each to be measured against trees, slope and the axe stump. runs() moves him at one constant SPEED: the stumble needs a keyed distance curve shared with the camera. Why the recorded forest shots have no motion blur is not proven (rec= time dilation suspected). Show the owner 3-4 seconds of S19a and S20 before building the rest.",
+  "The mask on the ground: N16 shows the dead mask by his boot, so the game's first picture should have a spent mask lying at the start place (a good first thing to look at); whether the player can pick it up is open. The bottle is still Owen's (S25, with its recorded line NAR_O3_190).",
+  "Voice work: narrator loses NAR_O4_175 and NAR_O4_200, NAR_O4_225 becomes NAR_O5_225, and NAR_O5_170 and NAR_O5_222 are new (all O4/O5 narrator lines are not yet recorded; O3_190 and O3_220 are). 36 new spoken film lines: Hawke 6, Blake 14, Lily 9, guards 5, Eric 2; Hawke has a voice in voices.txt, Blake and the guard need one each, Lily needs her fear takes. Later chapters: 9 lines replaced and 7 new (HUNT_1_052/053, HUNT_2_042/084/086/088) plus the English table and the exported Content/Story/Dialogue*.tsv.",
+  "Music by feeling for the new block (rows to add in opening_v2_music.json): N18-N22 a low held unease; N23-N26 thin, rising, stops dead on the footsteps; N27-N30 no music, only room sound and a rising low tone until the blow; N31-N32 her fragile theme that breaks on 'two'; N33-N38 the alarm and a low pulse; N39-S20 drive; S21 silence, then the first warm note with his breath; N42 her theme, one held note; N17 as now."
+ ]
+}
