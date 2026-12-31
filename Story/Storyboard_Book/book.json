@@ -1,0 +1,2262 @@
+{
+ "_help": "The one source of the book. To change a picture: set pic.src (project-relative or absolute) and pic.crop [x0,y0,x1,y1] as parts of the picture, then run build_book.py. pic null = pencil drawing with the same id in drawings.py. full.side = the side of the page the words stand on.",
+ "title": "النَّفَس الثاني",
+ "title_en": "Second Breath",
+ "kind": "كتاب الستوري بورد",
+ "cover_line": "القصة كلها، من أول سعلة إلى آخر نهاية",
+ "cover_warn": "تنبيه: هنا كل الأسرار والنهايات",
+ "cover_pic": {
+  "src": "Docs/Steam/Screenshots/01_poisoned_city.png",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "lift": 1.05
+ },
+ "when": {
+  "title": "متى؟",
+  "items": [
+   {
+    "t": "قبل 7 سنين",
+    "h": "المرض الأول",
+    "b": "مرض في الهواء، ولا أحد يعرف من أين جاء. هرب أهل هارلو كلهم في يوم واحد."
+   },
+   {
+    "t": "قبل 6 سنين",
+    "h": "الأبراج",
+    "b": "ستة عشر برجًا عملاقًا تنظّف الهواء. نام الناس أربع سنين والنوافذ مفتوحة."
+   },
+   {
+    "t": "قبل سنتين",
+    "h": "يوم الرماد",
+    "b": "رماد قاتل يصعد خلف المدينة، والأبراج تنطفئ كلها في أسوأ لحظة.",
+    "hot": true
+   },
+   {
+    "t": "الآن",
+    "h": "الغابة",
+    "b": "إريك يهرب من القلعة ويبدأ من الصفر. هنا تبدأ اللعبة."
+   }
+  ],
+  "two_title": "خطران، لا خطر واحد",
+  "two": [
+   {
+    "h": "المرض الأول",
+    "b": "من يتنفّسه لا يموت بل يتغيّر، وعضّته تُعدي."
+   },
+   {
+    "h": "الرماديون",
+    "b": "من يتنفّس الرماد يموت ثم يقوم. عضّته تجرح ولا تُعدي؛ الرماد وحده يحوّل."
+   }
+  ]
+ },
+ "where": {
+  "title": "أين؟",
+  "items": [
+   {
+    "art": "place:city",
+    "h": "هارلو",
+    "b": "مدينة أمريكية على نهر كبير وبحر. حولها ستة عشر برجًا."
+   },
+   {
+    "art": "place:citadel",
+    "h": "القلعة",
+    "b": "حصن هوك، الرجل الذي في يده الأبراج."
+   },
+   {
+    "art": "place:forest",
+    "h": "الغابة",
+    "b": "هنا يجد إريك كوخًا متروكًا ويصلحه بيديه."
+   },
+   {
+    "art": "place:haven",
+    "h": "الملاذ",
+    "b": "ساحة ميتة قرب البحر: ميا ووالتر وهايلي."
+   },
+   {
+    "art": "place:farm",
+    "h": "مزرعة الحصّادين",
+    "b": "أربعة أبراج حراسة وسياج كهربائي."
+   },
+   {
+    "art": "place:lab",
+    "h": "مختبر هورايزن",
+    "b": "هنا وُلد الرماد. وفيه «القلب»، غرفة تحكم الأبراج."
+   }
+  ],
+  "read": "اقرأ الإطارات من اليمين إلى اليسار. الصور من فيلم اللعبة ومن داخلها، وهي ما زالت قيد الصنع. الرسوم بالقلم لمشاهد لم تُصوَّر بعد."
+ },
+ "cast_title": "الناس",
+ "cast": [
+  {
+   "name": "إريك (34)",
+   "who": "جندي ومهندس حواسيب، كتب البرنامج الذي يدير الأبراج. هادئ، يفعل كل شيء بيديه، ويحمل ذنبًا منذ يوم الرماد.",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_eric.png",
+    "crop": [
+     0.2,
+     0,
+     0.85,
+     0.65
+    ],
+    "quality": "good",
+    "note": "Copy of rec N17 Rec_00376. Calm face, dark red leather jacket, forest. No stubble, bow or scar visible."
+   },
+   "pos": 54,
+   "want": "Sturdy man of 34, short hair, stubble, calm tired eyes, worn military jacket, a scar across his left palm, crossbow on his back."
+  },
+  {
+   "name": "ميا (31)",
+   "who": "ممرضة أطفال، تخيط الجرح وتضحك في الوقت نفسه. على معصمها خيط أحمر «للحظ»، وفي حقيبتها دفتر لا يقرؤه أحد.",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_mia.png",
+    "crop": [
+     0.14,
+     0.14,
+     0.86,
+     0.86
+    ],
+    "quality": "good",
+    "note": "Copy of a game picture of the rescue scene (House_62). Face and shoulders in the wood; the crop removes the black film bars. Serious look, not a smile; red thread and notebook not visible."
+   },
+   "pos": 54,
+   "want": "Woman of 31, dark hair tied back, quick warm smile, practical worn clothes, first-aid bag, a red thread on her wrist, a thick notebook."
+  },
+  {
+   "name": "لِلي (16)",
+   "who": "أخت إريك الصغيرة. ذكية وشجاعة، تعدّ «ثلاثة... اثنان...» قبل كل صورة ولا تقول «واحد».",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_lily.jpeg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "quality": "good",
+    "note": "Copy of final N28_0033. Head and shoulders, blonde hair, black leather jacket, warm lamp light. No camera in her hands."
+   },
+   "pos": 52,
+   "want": "Girl of 16, head-and-shoulders portrait, fair skin, blonde hair, leather jacket, an old camera in her hands, bright determined eyes."
+  },
+  {
+   "name": "دانيال (28)",
+   "who": "أخوهما الأوسط. لا يكلّم إريك منذ يوم الرماد.",
+   "pic": null,
+   "pos": 50,
+   "want": "Man of 28 resembling Eric but leaner, guard jacket, guarded angry look that hides a joker's smile."
+  },
+  {
+   "name": "هوك",
+   "who": "الرجل الذي في يده الأبراج: من يدفع له يدور برجه. سيّد القلعة.",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_hawke.jpeg",
+    "crop": [
+     0.15,
+     0.1,
+     0.95,
+     0.9
+    ],
+    "quality": "good",
+    "note": "Copy of final N36_0039. Hawke as the film shows him: leaning toward the empty safe, grey head-cloth, scarf and dark jacket. This is NOT the thin man in a loose suit of the text: the text and the model disagree, so correct the description or keep it neutral."
+   },
+   "pos": 47,
+   "want": "Thin middle-aged man in a suit slightly too big for him, standing on a high walkway, tired watchful face, a globe on his desk."
+  },
+  {
+   "name": "بليك",
+   "who": "مساعد هوك ويده اليمنى. قاسٍ، ويخفي عن سيّده أخطاءه.",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_blake.jpeg",
+    "crop": [
+     0.05,
+     0.02,
+     0.6,
+     0.57
+    ],
+    "quality": "good",
+    "note": "Copy of final N34_0048. Blake in cap and security uniform after the blow, a hand to his head. No blood."
+   },
+   "pos": 60,
+   "want": "Broad heavy man one step behind Hawke, cropped hair, cold eyes, guard uniform."
+  },
+  {
+   "name": "والتر",
+   "who": "معلّم تاريخ عجوز لم يترك ساحته حين رحل الجميع. هو من كتب «الملاذ» على الحائط بالطباشير.",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_walter.png",
+    "crop": [
+     0.25,
+     0.25,
+     0.72,
+     0.72
+    ],
+    "quality": "good",
+    "note": "Copy of PlayTest walter4_12_t29. Old man in flat cap, coat and jumper. Keep this crop exactly: debug text is above it and a subtitle below it. No grey beard, rifle or chalk visible."
+   },
+   "pos": 54,
+   "want": "Old man with a grey beard, teacher's cardigan under a coat, an old rifle he holds badly, chalk dust on his fingers, kind ironic eyes."
+  },
+  {
+   "name": "هايلي",
+   "who": "طفلة يتيمة في الملاذ، ترسم كل ما تراه وتقول الحقيقة قبل الكبار.",
+   "pic": {
+    "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/cast_hailey.png",
+    "crop": [
+     0.3,
+     0.31,
+     0.72,
+     0.73
+    ],
+    "quality": "usable",
+    "note": "Copy of PlayTest jasun_03_t5. The red-haired child sitting in the grass, looking down. Keep this crop exactly: a subtitle is just below it. She looks older than 7 and has no crayons. Better picture to take: Hailey in Haven's square, face up, drawing in her hands, no HUD."
+   },
+   "pos": 50,
+   "want": "Girl of about 7, messy hair, oversized sweater, crayons and a drawing in her hands."
+  },
+  {
+   "name": "لويس",
+   "who": "زميل إريك في غرفة التحكم. كان يجلس إلى يمينه ويشرب قهوته.",
+   "pic": null,
+   "pos": 50,
+   "want": "Friendly man in a control-room uniform with a name badge, coffee cup in hand, lit by green screens."
+  },
+  {
+   "name": "أوين",
+   "who": "حارس شاب درّبه إريك في القلعة، وقلبه ليس مع أوامرها.",
+   "pic": null,
+   "pos": 50,
+   "want": "Young guard of about 20, too young for his rifle, honest nervous face, Citadel gear."
+  },
+  {
+   "name": "الرقيب راي",
+   "who": "قائد إريك القديم في الكتيبة 41. يعدّ الأسماء قبل النوم.",
+   "pic": null,
+   "pos": 50,
+   "want": "Heavy sergeant in his fifties, grey cropped hair, worn army fatigues, a tin cup, eyes that do not sleep well."
+  },
+  {
+   "name": "لورا",
+   "who": "صوت امرأة متعبة في الراديو، تعرف عن الأبراج أكثر من الجميع.",
+   "pic": null,
+   "pos": 50,
+   "want": "An old radio with a glowing dial in the dark; only the faint silhouette of a woman in a lab coat behind glass."
+  }
+ ],
+ "parts": [
+  {
+   "id": "P0",
+   "title": "فيلم البداية: من أول سعلة إلى الغابة",
+   "intro": "سبع سنوات في تسع دقائق: كيف مرضت مدينة هارلو ثم تنفّست ثم اختنقت، ولماذا يركض رجل وحده في الليل.",
+   "panels": [
+    {
+     "id": "P0-01",
+     "text": "هارلو قبل سبع سنوات، بيت دافئ في صباح عادي. الأم تعطي الأب قائمة البقالة، وابنتهما تلعب بدبّها على السجّادة.",
+     "speaker": "الأم",
+     "line": "هذه قائمةُ البقالة. هل تُحضرُها من البقّال؟",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-01.jpg",
+      "crop": [
+       0.1,
+       0.128,
+       0.844,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-02",
+     "text": "تقف الطفلة أمام أبيها ودبّها في يدها: تريد أن تذهب معه. يمسح على شعرها ويبتسم.",
+     "speaker": "البنت",
+     "line": "بابا، سآتي معك! أريدُ آيس كريم.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-02.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-03",
+     "text": "عند بسطة البقّال زبون شاحب يسعل فوق البرتقال، بلا يد أمام فمه. لا ينتبه أحد.",
+     "speaker": "الأب",
+     "line": "برتقال... طماطم... جزر.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-03.jpg",
+      "crop": [
+       0.18,
+       0.128,
+       0.924,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-04",
+     "text": "يأخذ الأب البرتقالة نفسها، ثم يفرك عينه بيده. حركة صغيرة، ولا أحد يعرف أنها البداية.",
+     "speaker": "بلا كلام",
+     "line": "قطراتٌ صغيرة على قشرة برتقالة.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-04.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-05",
+     "text": "في المقهى المجاور تأكل الطفلة الآيس كريم. تختفي ابتسامة أبيها ويسعل في قبضته، ثم ينهض مبتعدًا عنها.",
+     "speaker": "البنت",
+     "line": "بابا؟",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-05.jpg",
+      "crop": [
+       0.12,
+       0.128,
+       0.864,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-06",
+     "text": "يقع الأب في الطريق، فتسحب نادلة المقهى الطفلة بعيدًا. ثم ينهض... وليس هو.",
+     "speaker": "الراوي",
+     "line": "بدأَ بسُعالِ رجلٍ واحد... ثمّ صارَ في الهواء. مَن أصابَه لا يموت... بل يتغيّر.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-06.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-07",
+     "text": "عضّة هذا المرض الأول تُعدي. وقبل الغروب كان كل من في المدينة يهرب، حتى من أقرب الناس إليه.",
+     "speaker": "الراوي",
+     "line": "قبلَ الغروب كانت هارلو كلُّها تركض.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-07.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     },
+     "big": true,
+     "full": {
+      "side": "right",
+      "pos": 45
+     }
+    },
+    {
+     "id": "P0-08",
+     "text": "سنة كاملة خلف نوافذ مغلقة بالنايلون والألواح. لكن الحياة لم تتوقف: ممرّضة شابّة تضمّد ذراع طفل على ضوء مصباح صغير.",
+     "speaker": "الراوي",
+     "line": "سنة كاملة، عاشَ الناسُ خلفَ النوافذِ المغلقة.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-08.jpg",
+      "crop": [
+       0,
+       0.128,
+       0.744,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     }
+    },
+    {
+     "id": "P0-09",
+     "text": "وفي غرفة جلوس صارت صفًّا تكتب معلّمة رقم اليوم على لوح صغير، ويرفع ولد يده.",
+     "speaker": "الراوي",
+     "line": "وفي الداخل... ظلّت الحياةُ تتنفّس.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-09.jpg",
+      "crop": [
+       0.04,
+       0.128,
+       0.784,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     }
+    },
+    {
+     "id": "P0-10",
+     "text": "وفي المساء يرقص الجيران ببطء على ضوء الشموع: رجل وحبيبته، رأسها على كتفه.",
+     "speaker": "الراوي",
+     "line": "وأرادَ كلُّ إنسانٍ أن تستمرّ... بطريقتِه.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-10.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     }
+    },
+    {
+     "id": "P0-11",
+     "text": "ثم بُنيت ستّ عشرة محطّة عملاقة تسحب الهواء وتعيده نظيفًا، فنزع الناس الكمامات.",
+     "speaker": "الراوي",
+     "line": "ثمّ بنَوا أبراجًا، تسحبُ الهواءَ وتُعيدُه نظيفًا.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-11.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-12",
+     "text": "هذا إريك، جندي ومهندس حاسوب: كتب البرنامج الذي يدير الأبراج ويسهر عليها ليلًا.",
+     "speaker": "الراوي",
+     "line": "ستّةَ عشرَ ضوءًا أخضر... ما دامت مضاءة، فالمدينةُ تتنفّس.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-12.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.15
+     }
+    },
+    {
+     "id": "P0-13",
+     "text": "ولإريك بيت أزرق: أم تنتظره على كرسيّها الأحمر، وأخته لِلي التي تعدّ قبل كل صورة ولا تقول «واحد» أبدًا.",
+     "speaker": "لِلي",
+     "line": "ثلاثة... اثنان...",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-13.jpg",
+      "crop": [
+       0.05,
+       0.128,
+       0.794,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-14",
+     "text": "في صباح «يوم الرماد» نادته لِلي ألّا يتأخّر. وعند الظهر صعد خلف المدينة عمود رماد قاتل.",
+     "speaker": "الراوي",
+     "line": "عندَ الظهر، صعدَ خلفَ المدينةِ رمادٌ قاتل، لا يعرفُ أحدٌ من أين. ولا يوقفُه إلا الأبراج.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-14.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-15",
+     "text": "تنطفئ الأبراج أمامه واحدًا بعد آخر. يكتب مفتاحه ليعيدها فيُرفض، ثم يُرفض مرة ثانية.",
+     "speaker": "إريك",
+     "line": "لا... لا، لا.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-15.jpg",
+      "crop": [
+       0.1,
+       0.128,
+       0.844,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-16",
+     "text": "يفتح خزانة الكهرباء ويسحب القوابس بيديه، بلا فائدة. وعلى الشاشة سطر واحد: أمر إطفاء، والمفتاح مقبول.",
+     "speaker": "الراوي",
+     "line": "لم يكن عطلًا... كان أمرًا من أحد.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-16.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.2
+     }
+    },
+    {
+     "id": "P0-17",
+     "text": "غطّى الرماد هارلو. هذه المرة من تنفّسه مات ثم قام: الرماديون. عضّتهم تجرح ولا تُعدي؛ الرماد وحده يحوّل.",
+     "speaker": "الراوي",
+     "line": "مَن تنفّسَ الرمادَ مات... ثمّ قامَ بلا روح. فأسمَيناهم الرماديين.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-17.jpg",
+      "crop": [
+       0.15,
+       0.128,
+       0.894,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     },
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 20
+     }
+    },
+    {
+     "id": "P0-18",
+     "text": "جاء إريكَ أمرٌ بالجهاز، وقالوا له إن خلف البوابة لا أحد حيّ. صدّقهم، وسحب السلسلة الصدئة فجرحت كفّه، والدقّ على الحديد من الداخل.",
+     "speaker": "صوت بالجهاز",
+     "line": "البوابة الجنوبية. أغلِقوها. لا يخرج أحد.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-18.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     },
+     "big": true,
+     "full": {
+      "side": "right",
+      "pos": 40
+     }
+    },
+    {
+     "id": "P0-19",
+     "text": "كان خلف البوابة ناس من هارلو. قلّ الدقّ... ثم سكتوا. يظنّ إريك إلى اليوم أنه قتلهم.",
+     "speaker": "الراوي",
+     "line": "ومنذُ ذلك اليوم، يسمعُه كلَّ ليلة.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-19.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-20",
+     "text": "حين وصل إلى البيت كانت أمه قد ماتت. الكرسي الأحمر فارغ، وباب البيت مفتوح على الظلام.",
+     "speaker": "الراوي",
+     "line": "وحين وصلَ إلى البيت، كانت أمُّه قد ماتت.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-20.jpg",
+      "crop": [
+       0.1,
+       0.128,
+       0.844,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-21",
+     "text": "لكن لِلي نجت. مشى بها في مدينة رمادية يبحث لها عن هواء نظيف.",
+     "speaker": "الراوي",
+     "line": "لكنّ لِلي نجَت. فسارا معًا، يبحثان عن هواءٍ نظيف.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-21.jpg",
+      "crop": [
+       0.1,
+       0.128,
+       0.844,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-22",
+     "text": "عادت بعض الأبراج تدور، لكن حيث تحكم العصابات فقط. من يدفع لهوك يدور برجه، ويعيش الناس تحته بشروط عصابته.",
+     "speaker": "الجابي",
+     "line": "لقد دفعوا. شغِّلوا برجَهم.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-22.jpg",
+      "crop": [
+       0.15,
+       0.128,
+       0.894,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-23",
+     "text": "آوى هوك إريك ولِلي في قلعته، والثمن أن يدرّب إريك حرّاسه. ولا يتركونه وحده مع أخته أبدًا.",
+     "speaker": "الراوي",
+     "line": "سنتين، فعلَ ما يكرهُه، كي تتنفّسَ لِلي.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-23.jpg",
+      "crop": [
+       0.1,
+       0.128,
+       0.844,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.2
+     }
+    },
+    {
+     "id": "P0-24",
+     "text": "تمسح لِلي أرض الممرّ، فتسمع هوك يقول لمساعده بليك إن فلاشة صغيرة تشغّل كل الأبراج المطفأة.",
+     "speaker": "هوك",
+     "line": "وما دامت معي... الكلُّ يَدفع.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-24.jpg",
+      "crop": [
+       0.256,
+       0.128,
+       1.0,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.2
+     }
+    },
+    {
+     "id": "P0-25",
+     "text": "تبحث أيامًا وهي تنظّف. ثم تدور الكرة الأرضية تحت خرقتها فتسمع تروسًا: الكرة تفتح خزنة سرّية، والفلاشة فيها.",
+     "speaker": "لِلي",
+     "line": "...وجدتُها.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-25.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P0-26",
+     "text": "يدخل بليك ويرى قبضتها المغلقة، فيلوي معصمها ليفتحها. تضربه بمنفضة زجاج وتهرب.",
+     "speaker": "لِلي",
+     "line": "اتركْ يدي!",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-26.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.2
+     }
+    },
+    {
+     "id": "P0-27",
+     "text": "تأخذ كمامة من غرفة الحرس وتخرج راكضة من الباب الرئيسي إلى الليل، والحرّاس وراءها.",
+     "speaker": "بليك",
+     "line": "الفتاة... أمسِكوا بها!",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-27.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.35
+     }
+    },
+    {
+     "id": "P0-28",
+     "text": "يجد هوك الخزنة فارغة. يكذب عليه بليك في ما سُرق، ثم يأمر الحرّاس سرًّا ألّا تعود لِلي حيّة. يعترض حارس شاب: «إنها طفلة».",
+     "speaker": "هوك",
+     "line": "أعيدوها إليّ. حيّة... أو ميّتة.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-28.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     }
+    },
+    {
+     "id": "P0-29",
+     "text": "خلف حافّة الجدار يسمع إريك كل شيء، ولا يعرف ماذا أخذت أخته.",
+     "speaker": "بليك",
+     "line": "لا أريدُها حيّة. أحضِروا لي جثّتَها.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-29.jpg",
+      "crop": [
+       0.15,
+       0.128,
+       0.894,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.5
+     }
+    },
+    {
+     "id": "P0-30",
+     "text": "يُسقط إريك حارسه ويأخذ كمامته، وقنينة ماء عن الرفّ، ويخرج من الباب المفتوح. يوقف بليك الحرّاس عن مطاردته.",
+     "speaker": "بليك",
+     "line": "اتركوه. وحدَه؟ لن يعيشَ يومًا واحدًا.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-30.jpg",
+      "crop": [
+       0.2,
+       0.128,
+       0.944,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     }
+    },
+    {
+     "id": "P0-31",
+     "text": "ركض الليل كله حتى الغابة. من التعب نزع كمامته ليتنفّس، ثم تجمّد: نسي أن الهواء يقتل. لكنه هنا نظيف.",
+     "speaker": "الراوي",
+     "line": "الهواءُ هنا نظيف، ولا يعرفُ لماذا.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-31.jpg",
+      "crop": [
+       0.05,
+       0.128,
+       0.794,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     },
+     "big": true,
+     "full": {
+      "side": "right",
+      "pos": 30
+     }
+    },
+    {
+     "id": "P0-32",
+     "text": "في الفجر نفسه كانت لِلي وحدها على طريق فارغ. تفتح كفّها: الفلاشة ما زالت معها.",
+     "speaker": "الراوي",
+     "line": "ولِلي وحدَها على الطريق... وفي يدِها سرٌّ لا يعرفُه أخوها.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-32.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026.",
+      "lift": 1.1
+     },
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 20
+     }
+    },
+    {
+     "id": "P0-33",
+     "text": "تلتفت لِلي إلى المدينة التي بقي فيها أخوها. وفي مكان آخر ينظر إريك نحو أول الضوء، والعدسة ترتفع حتى يصير نقطة في الغابة.",
+     "speaker": "الراوي",
+     "line": "تُرى... هل يلتقيانِ من جديد؟ وماذا تُخبّئُ لهما الأيّام؟",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-33.jpg",
+      "crop": [
+       0.13,
+       0.128,
+       0.874,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     },
+     "big": true,
+     "full": {
+      "side": "right",
+      "pos": 50
+     }
+    },
+    {
+     "id": "P0-34",
+     "text": "أضاع أثرها. لا يملك إلا قنينة ماء وصورة أمه. لكن لا أحد يلحقه، والهواء نظيف. عليه أولًا أن يعيش.",
+     "speaker": "إريك",
+     "line": "لن يعثروا عليَّ هنا أبدًا. مكانٌ آمن... حسنًا. من هنا سأبدأ.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p0/P0-34.jpg",
+      "crop": [
+       0.1,
+       0.128,
+       0.844,
+       0.872
+      ],
+      "quality": "good",
+      "note": "Final film of 29 Dec 2026."
+     },
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 50
+     }
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "title": "المرحلة الأولى: رجل وحده في الغابة",
+   "intro": "هذا هو الجزء المجاني من اللعبة: كوخ متروك، وأدوات حقيقية، ورجل يفعل كل شيء بيديه، حتى أول إنسان يلتقيه.",
+   "panels": [
+    {
+     "id": "P1-01",
+     "text": "إريك وحده في غابة لا يعرفها. لا سلاح ولا أدوات: قنينة ماء، وصورة أمه التي التقطتها لِلي.",
+     "speaker": "إريك",
+     "line": "سأجدكِ يا لِلي. لكن عليّ أولًا أن أعيش.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-01.png",
+      "crop": [
+       0.12,
+       0.02,
+       0.98,
+       0.88
+      ],
+      "quality": "good",
+      "note": "Eric from behind, alone at the edge of the forest in low morning sun, empty hands (game shot, HUD cropped away). The photo of his mother and the bottle are not visible."
+     },
+     "want": "Morning in a dense green forest. Eric standing alone, the small photo of his mother on the red chair in his hand, water bottle at his belt, empty hands otherwise. Sun shafts through high trees."
+    },
+    {
+     "id": "P1-H1",
+     "text": "بين الأشجار يجد كوخًا متروكًا. الباب مقفل بسلسلة وقفل، وبجانب المخزن كومة حطب وفأس مغروس في حطبة.",
+     "speaker": "إريك",
+     "line": "ما زال مقفلًا. غريب، طلبتُ بلطف.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/hut.png",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-H2",
+     "text": "يأخذ الفأس ويضرب السلسلة. ثلاث ضربات في اللحظة الصحيحة، فتنكسر ويقع القفل.",
+     "speaker": "إريك",
+     "line": "هاه! مهندسٌ محترم... يفتحُ الأبوابَ بالفأس.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/chain.png",
+      "crop": [
+       0.2,
+       0.2,
+       0.8,
+       0.8
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-H3",
+     "text": "أول ما يأخذه حقيبة ظهر على كرسي. يجمع فيها أدوات حقيقية: ثقابًا وسكينًا ومنشارًا وفانوسًا وضمادات.",
+     "speaker": "إريك",
+     "line": "مريحة. حقيبتي في الجيش كانت أثقلَ مني.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/pack.png",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-H4",
+     "text": "وعلى الجدار قوس مستعرض معه عشرة أسهم فقط. ما يطلقه يبقى حيث وقع، وعليه أن يذهب ويسترجعه.",
+     "speaker": "إريك",
+     "line": "قوس. لا ضجيج... ولا أعذار.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/crossbow.png",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-H5",
+     "text": "في المخزن يجد صاحب الكوخ، ميتًا وهو جالس. يحفر له قبرًا بالمجرفة ويدفنه: في هذه اللعبة لا شيء يختفي وحده.",
+     "speaker": "إريك",
+     "line": "في الجيش كنا نحفرُ لنعيش. هذه الحفرة مختلفة.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/dig.png",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-H6",
+     "text": "قبل الليل يجمع حلقة حجارة وحطبًا، ويشعلها بعود ثقاب واحد.",
+     "speaker": "إريك",
+     "line": "عودٌ واحد. رجاءً... لا تُحرجني.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/fire.png",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-H7",
+     "text": "يصيب غزالًا فيهرب جريحًا. يتبع دمه على العشب حتى يجده. الليلة لن ينام جائعًا.",
+     "speaker": "إريك",
+     "line": "الدمُ أكثرُ هنا. أنا قريب.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/blood.png",
+      "crop": [
+       0.2,
+       0.36,
+       0.84,
+       1
+      ],
+      "quality": "good",
+      "note": "Picture of the game, 29 Dec 2026."
+     }
+    },
+    {
+     "id": "P1-04",
+     "text": "في أول ليلة، عند حافة ضوء النار، تقف هيئة رمادية تنظر إليه ولا تقترب. الرماديون يخافون النار.",
+     "speaker": "إريك",
+     "line": "لا يجيب... ولا يقترب من النار. إذن ابقَ حيث أنت، وأنا أُبقيها مشتعلة.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-04.png",
+      "crop": [
+       0.15,
+       0.22,
+       0.9,
+       0.97
+      ],
+      "quality": "good",
+      "note": "Exactly the moment: Eric's back at his small fire, and a still figure watching from the dark tree line. No HUD."
+     },
+     "want": "Night. Eric half-risen by his campfire, hand on the axe. At the far edge of the firelight between two trunks, a motionless grey human silhouette watching. Deep darkness around, orange glow in the middle."
+    },
+    {
+     "id": "P1-06",
+     "text": "ثم يصل رمادي إلى المخيم في وضح النهار. يتبع إريك أثره فيجد شاحنة صيادين مهجورة: خريطة للغابة، وعلب طعام، وبطانية.",
+     "speaker": "إريك",
+     "line": "جلده رمادي. مات واقفًا، وما زال يمشي.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-06.png",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "good",
+      "note": "Eric walks up to the hunters' abandoned pickup among the trees, daylight, no HUD. The map, tins and blanket are not visible."
+     },
+     "want": "Abandoned hunters' pickup truck overgrown among trees, a small camp beside it. Eric spreads a hand-drawn map on the lid of a box; tins and a folded blanket inside. Dappled daylight, trodden grass leading back into the wood."
+    },
+    {
+     "id": "P1-07",
+     "text": "يفهم أن غيره سيأتي، فيبني سياجًا حول المكان كله، وبوابة.",
+     "speaker": "إريك",
+     "line": "بوابة... هذه المرة أنا من يفتحها، وأنا من يغلقها.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-07.png",
+      "crop": [
+       0.14,
+       0.33,
+       0.72,
+       0.91
+      ],
+      "quality": "usable",
+      "note": "The new wooden fence with its closed gate, seen from inside, HUD cropped away. Eric is not in the frame. Better: photograph in the game Eric with his left hand flat on the gate, late afternoon, house behind."
+     },
+     "want": "A ring of wooden fence around the house in the clearing, late afternoon. Eric stands still with his scarred left hand flat on the new wooden gate. Long shadows."
+    },
+    {
+     "id": "P1-08",
+     "text": "في ليلةٍ وهو نائم يكسر الرماديون السياج الخشبي. يقاتلهم بقوسه وفأسه حتى الفجر.",
+     "speaker": "إريك",
+     "line": "جاؤوا من حيث لا ضوء.",
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 35
+     },
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-08.png",
+      "crop": [
+       0,
+       0.135,
+       0.73,
+       0.865
+      ],
+      "quality": "good",
+      "note": "From the real night-attack scene: Greys beating on the wooden fence in moonlight. No gore. Some motion blur on the arms. The fence is not yet broken and Eric is not in the frame."
+     },
+     "want": "Night inside the fence. Broken planks at the back, grey figures pushing through the gap; Eric in the house doorway drawing his bow, a dying fire lighting the yard. Moonlight and embers, no gore."
+    },
+    {
+     "id": "P1-09",
+     "text": "بين القتلى وجه يعرفه: لويس، زميله في غرفة التحكم. مات يوم الرماد، وظلّ يمشي سنتين.",
+     "speaker": "إريك",
+     "line": "كان يجلس إلى يميني. يشرب قهوتي، ويقسم أنه لم يلمسها.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-09.png",
+      "crop": [
+       0.08,
+       0.135,
+       0.81,
+       0.865
+      ],
+      "quality": "good",
+      "note": "From the real scene: at dawn Eric kneels by the fence over Louis, whose control-room badge shows on his chest. The light is orange sunrise, not cold mist. Louis's grey face is partly visible, no blood."
+     },
+     "want": "Grey dawn by the broken fence. Eric kneels over a fallen Grey in a faded control-room uniform (face turned away), turning a name badge to the light. Cold light, mist."
+    },
+    {
+     "id": "P1-10",
+     "text": "يدفنه خارج السياج، ويقرأ ورقة كانت معه من سجلّ ذلك اليوم: مفتاح لويس رُفض أيضًا. لم يكن الخطأ خطأ إريك؛ أحدٌ أطفأ الأبراج عمدًا.",
+     "speaker": "إريك",
+     "line": "مفتاحك أيضًا يا لويس... إذن لم أكن وحدي.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-10.png",
+      "crop": [
+       0.1,
+       0.135,
+       0.83,
+       0.865
+      ],
+      "quality": "good",
+      "note": "From the real scene: Eric stands at Louis's stone grave outside the fence in morning light. The log page is not in his hand."
+     },
+     "want": "Outside the fence, a fresh grave of stones with the name badge hung on the head stone. Eric standing beside it folding a torn log page with times written on it (12:00, 14:06, 14:10). Morning light through trees."
+    },
+    {
+     "id": "P1-11",
+     "text": "يستعدّ لليلة التالية: مشاعل، وحبل من علب فارغة يرنّ إن لمسوه، وحجر وطين فوق خشب السياج، ونار في موقد الكوخ.",
+     "speaker": "إريك",
+     "line": "أحتاج إلى ضوءٍ يخافونه، وحجرٍ لا يكسرونه.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-11.png",
+      "crop": [
+       0.13,
+       0.13,
+       0.9,
+       0.9
+      ],
+      "quality": "good",
+      "note": "Eric in front of the fence section he has just faced with stone and mud, bare wood still beside it; HUD cropped away. No torches or tin cans in the frame."
+     },
+     "want": "Daytime work scene: the fence now faced with stones and mud, torches on posts by the gate, a rope of empty tin cans strung along the fence. Eric weighing a stone in his palm."
+    },
+    {
+     "id": "P1-12",
+     "text": "عند الغروب يعودون... والحجر يصمد. وفي الليل تأتي ذئاب على رائحة الشواء، فيعلق أولها بحبل العلب ويردّها بسهامه.",
+     "speaker": "إريك",
+     "line": "ذهبوا. والجدار ما زال واقفًا. هذه المرة كنت مستعدًا.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-12.png",
+      "crop": [
+       0.13,
+       0.135,
+       0.86,
+       0.865
+      ],
+      "quality": "good",
+      "note": "From the real scene: the first wolf caught in the rope of tin cans at night, eyes on us. Eric and the stone wall are not in the frame.",
+      "lift": 1.2
+     },
+     "want": "Night, torches burning on the stone-clad fence. A wolf tangled in the rope of tin cans at the gate, two more wolves' eyes in the dark beyond; Eric at the hearth-lit doorway with bow raised."
+    },
+    {
+     "id": "P1-13",
+     "text": "تلك الليلة يحلم بلِلي الصغيرة تعدّ قبل صورة عند البحيرة. يستيقظ وعنده بيت وسياج وماء ونار، وليست هي عنده: لن يجدها ولن يحميها وحده.",
+     "speaker": "إريك",
+     "line": "بيتٌ، وسياجٌ، وماءٌ، ونار. كل شيء... إلا هي.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-13.png",
+      "crop": [
+       0.12,
+       0.135,
+       0.85,
+       0.865
+      ],
+      "quality": "good",
+      "note": "Eric alone by the hearth inside his house, looking down into the fire: fits 'he has everything except her'. It is taken from the start of the wolves scene, so it does not show him waking, the photo, or the dream at the lake."
+     },
+     "want": "Close on Eric's face waking by the indoor hearth, warm faded colours, soft glow and film grain as in a memory; the photo of his mother in his hand. Through the door, the fenced yard in early light."
+    },
+    {
+     "id": "P1-14",
+     "text": "يصعد التلّ ليلًا، وبعيدًا في الشرق يرى ضوءًا صغيرًا ثابتًا. أحدٌ علّقه هناك بيده.",
+     "speaker": "إريك",
+     "line": "لستُ الأخير.",
+     "big": true,
+     "full": {
+      "side": "right",
+      "pos": 55
+     },
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-14.png",
+      "crop": [
+       0.2,
+       0.135,
+       0.93,
+       0.865
+      ],
+      "quality": "good",
+      "note": "From the real hill scene: Eric's back, starry night, and the distant warm light above the trees. No tower shape is visible."
+     },
+     "want": "Wide night view from a hilltop: Eric's back in the foreground, dark forest and plains below, and far to the east one tiny steady warm light under the black shape of a dead tower. Stars, deep blue."
+    },
+    {
+     "id": "P1-15",
+     "text": "في الصباح، في طريقه إلى الضوء، يسمع صرخة امرأة. رمادي يمسك بها، وآخر يدفع إريك على صخرة فتُجرح ذراعه.",
+     "speaker": "ميا",
+     "line": "لا أستطيع... لا أستطيع أن أمسكه أكثر!",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-15.png",
+      "crop": [
+       0.32,
+       0.135,
+       0.8,
+       0.615
+      ],
+      "quality": "good",
+      "note": "From the real rescue scene: Mia holds the Grey off with both arms, both faces visible. She is still standing, a moment before she falls. Keep this tight crop (768x432 px): it stays on faces and arms. Eric at the rock is not shown."
+     },
+     "want": "Small opening deep in the wood, morning light, trodden grass. Mia (31, dark hair tied back, worn jacket) on her back holding a Grey off with both trembling arms; Eric thrown against a rock, holding his left arm to his chest."
+    },
+    {
+     "id": "P1-16",
+     "text": "يتخلّص إريك من الأول، ثم سهم واحد يُسقط الثاني عنها. يمدّ لها يده السليمة، ويتعارفان.",
+     "speaker": "ميا",
+     "line": "أنا ميا.",
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 30,
+      "fade": [
+       420,
+       800
+      ]
+     },
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-16.png",
+      "crop": [
+       0.15,
+       0.135,
+       0.88,
+       0.865
+      ],
+      "quality": "good",
+      "note": "Exactly the moment: Eric, bow on his back, gives Mia his good hand to lift her. The fallen Grey is only a dark shape in the grass."
+     },
+     "want": "Same opening. Eric standing at Mia's feet, breathing hard, bow lowered, offering his good right hand; she reaches up for it. The fallen Grey is only a shape at the frame edge. Sun breaking through leaves onto the two of them."
+    },
+    {
+     "id": "P1-17",
+     "text": "ميا ممرضة: تدلّه كيف يربط ذراعه، وتطمئنّ أنه جرح صخرة لا عضّة. والضوء؟ هي من تعلّقه كل ليلة في مكان اسمه الملاذ.",
+     "speaker": "ميا",
+     "line": "أعلّقه كل ليلة. ويقول والتر إن أحدًا لن يراه.",
+     "pic": {
+      "src": "C:/Users/moham/AppData/Local/Temp/claude/s/180049309790/scratchpad/bookframes/p0/P1-17b.png",
+      "crop": [
+       0.1,
+       0.08,
+       0.86,
+       0.84
+      ],
+      "quality": "usable",
+      "note": "The right moment: Eric binds his forearm and Mia guides him, both looking at the arm, no HUD. The original was very dark, so this file is a brightened copy; shadows stay heavy and it reads as evening. Better: photograph the binding step again in the game in morning light with the HUD off.",
+      "lift": 1.45
+     },
+     "want": "Eric on one knee pulling a strip of cloth tight around his forearm with his teeth, Mia kneeling at his left holding the end with two fingers. Calm forest light. Around her wrist an old red thread."
+    },
+    {
+     "id": "P1-18",
+     "text": "في الطريق يظهر برج مطفأ فوق الملاذ. يخبرها إريك أنه كان في غرفة التحكم يوم انطفأت الأبراج كلها.",
+     "speaker": "ميا",
+     "line": "...إذن وصلتَ متأخرًا سنتين يا إريك. لكنك وصلت.",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-18.png",
+      "crop": [
+       0.14,
+       0.135,
+       0.72,
+       0.715
+      ],
+      "quality": "usable",
+      "note": "Mia points out the way to the Haven and Eric looks along it, his hurt arm held to his chest (end of the rescue scene). They are still in the forest: no plain, no walking, no tower. Should be photographed in the game: Eric and Mia from behind, side by side on the open plain near the Haven at midday, with the NEW giant air station dark on the horizon. No honest picture of that exists."
+     },
+     "want": "Open plain under a wide sky after the last trees. Eric and Mia walking side by side, his bound arm held to his chest; ahead near the coast a giant dead purifier tower with dark lamps. Midday light."
+    },
+    {
+     "id": "P1-19",
+     "text": "الملاذ ساحة ميتة يسكنها رجل عجوز وطفلة. العجوز والتر يرفع بندقية قديمة، ثم يُنزلها حين يعرف أن الغريب أنقذ ميا؛ لكن سترة إريك العسكرية لا تطمئنه. هنا ينتهي الجزء المجاني.",
+     "speaker": "والتر",
+     "line": "ميا... من أين له هذه السترة؟",
+     "pic": {
+      "src": "Saved/StoryboardFrames/p1/P1-19.png",
+      "crop": [
+       0.24,
+       0.115,
+       0.87,
+       0.745
+      ],
+      "quality": "usable",
+      "note": "Walter aims his old gun at Eric in the Haven square; subtitle and red engine text cropped away. It is a photo of 29 November from the older version of this meeting: Mia and Hailey are missing, the old square is shown, and Walter wears a cap and dark coat. Should be photographed in the game: the present arrival at the Haven, Walter lowering the gun, Mia between the two men, Hailey behind the wall."
+     },
+     "want": "Entrance of a ruined coastal village square. Old Walter (grey beard, teacher's cardigan) lowering an old rifle; Mia between him and Eric with a hand raised; a small girl (Hailey) peeking from behind a wall with chalk writing on it. Cold fire pit, dead tower behind. Afternoon."
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "الفصلان 1 و2: نَفَس الملاذ، ونار المساء",
+   "intro": "ثلاثة غرباء يعيدون الحياة إلى ساحة ميتة، وعلى سطحٍ في الليل يكتشف إريك من تكون ميا.",
+   "panels": [
+    {
+     "id": "P2-01",
+     "text": "عند حفرة النار الباردة تخيط ميا جرح إريك وهي تمازحه. على معصمها خيط أحمر قديم تلفّه دائمًا «للحظ».",
+     "speaker": "ميا",
+     "line": "رجلٌ لا يعرف الكذب. ...حاول ألّا تُصاب هذا الأسبوع.",
+     "pic": {
+      "src": "Saved/C01Photos/Mia_closeup.png",
+      "crop": [
+       0.32,
+       0.27,
+       0.745,
+       0.695
+      ],
+      "quality": "usable",
+      "note": "The real stitching scene (C01) in the game: Mia kneels, head bent over her work, Eric sits on a stone and watches her. Clean, no HUD. Not in the picture: Hailey, the fire pit, the needle and the red thread. The crop cuts above the hands because they are not touching yet in this frame. Small source (1280x720, about 544 px wide after the crop), so keep it to a small panel. The PlayTest c01a-e frames of the same scene all have a subtitle box over the bodies. To photograph for a better one: the same scene around t=30 s with subtitles off, close on her hands and face, Hailey beside her, the cold fire pit in front."
+     },
+     "want": "Midday in the dead square. Eric seated on a stone by a cold fire pit, forearm out; Mia stitching it with calm hands and half a smile, red thread on her wrist. Hailey (about 7) watching, holding Mia's sleeve."
+    },
+    {
+     "id": "P2-02",
+     "text": "يشعل إريك النار، ويبني مع ميا أول مأوى في الساحة، ويعلّمها كيف تمسك المطرقة.",
+     "speaker": "إريك",
+     "line": "خذي. لا — من الطرف الآخر.",
+     "pic": null,
+     "want": "Half-built wooden shelter beside a now-burning fire pit. Eric handing Mia a hammer, she holding it the wrong way round, both almost smiling; Hailey jumping near the fire; Walter knocking on a new wall. Warm late light.",
+     "to_shoot": "Nothing exists. The only picture of Eric building with Mia near him has a big HUD and red placement ghosts. Photograph: Haven square, late warm light, half-built wooden shelter beside a burning fire pit; Eric handing Mia a hammer she holds the wrong way round, Hailey near the fire, Walter at a wall."
+    },
+    {
+     "id": "P2-03",
+     "text": "برج الملاذ اشتغل ثلاثة أيام بعد الرماد ثم انطفأ، ومحطته اليوم مليئة بالرماديين. يعطي والتر إريك مسدسه: أول سلاح ناري يحمله في اللعبة.",
+     "speaker": "والتر",
+     "line": "أعِد ميا. والمسدس لك.",
+     "pic": null,
+     "want": "At the heavy gate of the purifier station at the tower's foot. Walter offering an old pistol grip-first to Eric; Mia tying her hair back beside them. Wind from the sea, grey haze approaching from the north.",
+     "to_shoot": "Nothing exists of the pistol being handed over. PlayTest/walter* frames show Walter and Eric at their FIRST meeting (long gun, handshake), with subtitles and the old tower behind, so they would be false here. Photograph: the gate of the giant air station at Haven, Walter offering the old pistol grip-first to Eric, Mia tying her hair beside them, grey haze from the north."
+    },
+    {
+     "id": "P2-04",
+     "text": "في المحطة يرفع إريك الباب الحديدي وتزحف ميا من تحته. ينزع كابل الشبكة كي لا يطفئ البرجَ أحدٌ من بعيد، ثم يشغّله من لوحةٍ كتب هو برنامجها: يضيء أخضر، ويعود الهواء.",
+     "speaker": "والتر",
+     "line": "جئتَ غريبًا. لم تعد كذلك.",
+     "big": true,
+     "full": {
+      "side": "right",
+      "pos": 60
+     },
+     "pic": {
+      "src": "Saved/PlantPhotos/giant/night.png",
+      "crop": [
+       0,
+       0.155,
+       1,
+       0.55
+      ],
+      "quality": "usable",
+      "note": "The NEW giant air station at night with green light strips burning between its fans: the tower alive again. It is a Blender render of the model, not a game shot; no people, no square, no green glow on faces, and quite dark. Only 760 px wide, which is weak for a big panel. The crop removes the plain grey ground and block buildings of the test scene. To photograph for the real panel: the giant station standing in Haven at evening, lit green, fans turning; from low behind Walter, Hailey, Eric and Mia looking up.",
+      "lift": 1.3
+     },
+     "want": "Evening. The giant tower over the square lighting green floor by floor, fans starting to turn, ash haze thinning. Below, tiny, Walter holding Hailey's hand and Eric's; Mia beside them looking up. Green glow on their faces."
+    },
+    {
+     "id": "P2-05",
+     "text": "رأى الناس البرج الأخضر من التلال فجاؤوا. يبنون مستوصفًا لميا، وحول الحساء يقول والتر إن المكان صار أخيرًا يستحق اسمه.",
+     "speaker": "والتر",
+     "line": "كتبتُ الاسم على الحائط قبل أن يستحقّه المكان. الليلة... يستحقّه.",
+     "pic": null,
+     "want": "Night around the fire: a dozen newcomers with bowls, Walter standing with a raised cup, Hailey shouting. Behind them a small clinic with a sign showing a heart and a heartbeat line, and a wall with a chalk word. Firelight and green tower glow.",
+     "to_shoot": "Nothing exists. Photograph: Haven square at night, fire pit lit, about twelve townspeople with bowls, Walter standing with a raised cup, Hailey, the small clinic behind with the heart-and-heartbeat sign, green light from the giant station."
+    },
+    {
+     "id": "P2-06",
+     "text": "يرقص إريك وميا لأول مرة، وكلاهما لا يعرف الرقص. تخبره أن أطفالًا كانت ترعاهم سمّوها «صَني»، لأنها تفتح الستائر كل صباح.",
+     "speaker": "ميا",
+     "line": "وأنا لم أرقص منذ سنتين. سنتعلم معًا. قم.",
+     "pic": null,
+     "want": "By the fire, an old radio playing on a crate. Mia holding out her hand, Eric rising awkwardly; villagers clapping in the background. Warm light, both shy, a full step apart.",
+     "to_shoot": "Nothing exists. The menu scene (Eric and Mia hugging by a fire) is a different, later mood and has menu text over it. Photograph: by the fire at night, old radio on a crate, Mia holding out her hand, Eric rising awkwardly, a full step apart, villagers clapping behind."
+    },
+    {
+     "id": "P2-07",
+     "text": "ثم يخرج من الراديو صوت امرأة لا تقول من هي: الأبراج هي الدواء، وأحدٌ أطفأها. إن دارت الستة عشر كلها تنفّس الجميع، ولها غرفة تحكم واحدة اسمها «القلب» تحتاج إلى مفتاح.",
+     "speaker": "صوت في الراديو",
+     "line": "كل برجٍ تشعلونه يُضعف الرماد.",
+     "pic": null,
+     "want": "Close on the old radio glowing in the dark, faces of Eric, Mia and Walter leaning toward it lit by its dial and the fire. Mia's fingers, without her noticing, winding the red thread on her wrist.",
+     "to_shoot": "Nothing exists. Photograph: close on the old radio with its lit dial at night by the fire; faces of Eric, Mia and Walter leaning in, Mia's fingers on the red thread on her wrist."
+    },
+    {
+     "id": "P2-08",
+     "text": "على السطح يحكي لها عن القلعة ولِلي. ثم يسألها أين كانت يوم الرماد، وجوابها يجمّده: كانت خلف البوابة التي أغلقها. ويسكت.",
+     "speaker": "ميا",
+     "line": "ممرضةٌ في مستشفى هارلو. الطابق الثاني، الأطفال. ...أغلقوا علينا البوابة الجنوبية.",
+     "big": true,
+     "full": {
+      "shift": -40
+     },
+     "pic": null,
+     "want": "Night on the clinic's flat roof under stars. Mia sitting at the edge looking at the sky; Eric a little apart, frozen, his right hand rubbing the scar on his left palm. Far on the horizon the dark block of a hospital. Green tower light from the side.",
+     "to_shoot": "Nothing honest exists; no picture of the night talk on the roof. The KissPhotos folder is grey models of a later roof scene. Photograph: flat clinic roof under stars, Mia seated at the edge looking at the sky, Eric apart and frozen, right hand on his left palm, hospital block on the horizon, green side light."
+    },
+    {
+     "id": "P2-09",
+     "text": "ميا لا تعرف. نجت يومها من باب خلفي، وعاشت سنتين مختبئة في محطة ميتة، وكل ليلة كتبت رسالة كره إلى من أغلق البوابة: 731 رسالة.",
+     "speaker": "ميا (في دفترها)",
+     "line": "اليوم المئة. علّمتُ نفسي كيف أُصلح فلترًا. إن رأيتك، فسأخنقك به.",
+     "pic": {
+      "src": "Saved/SpotPhotos/F_boil/Snap_27.png",
+      "crop": [
+       0.14,
+       0.145,
+       0.72,
+       0.72
+      ],
+      "quality": "usable",
+      "note": "Mia seen from behind in the dead station where she hid for two years, lamp light on the wall and children's drawings before her. It shows what the text tells (the two hidden years, the last of the 731 letters is spoken in this very scene), not the 'want' of her in the clinic with the notebook. The crop removes the red debug line above and the subtitle below; keep exactly these edges. If the prologue about Mia uses this same frame, do not repeat it: Snap_24.png in the same folder, crop [0.36,0.14,0.93,0.71], is another frame of the scene (her profile in the lamp light, darker, bare lower back at the corner, so weaker). To photograph: Mia by a lantern with the open notebook full of handwriting on her knees, Eric's silhouette through the doorway."
+     },
+     "want": "Mia alone by a lantern in the clinic, a thick worn notebook open on her knees, pages dense with handwriting, each starting with the same heading line. Through the doorway Eric's silhouette still awake on the roof stairs. Dim warm light."
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "الفصل 3: رجل واحد يكفي",
+   "intro": "ماضي إريك يلحق به: رفاق الكتيبة، ورجال هوك، وأول خبر عن لِلي.",
+   "panels": [
+    {
+     "id": "P3-01",
+     "text": "ثلاثة صيادين من الملاذ لم يعودوا. يجدهم إريك وميا عند جنود يأخذون ضريبة على الطريق، وقائدهم غرادي رفيقه القديم في الكتيبة. ميا تسمع كلمة «البوابة» وتسأل، فيؤجّل الجواب.",
+     "speaker": "غرادي",
+     "line": "الجميع ظنّك ميتًا. راي قال إنك هربت بعد البوابة.",
+     "pic": null,
+     "want": "Old roadside fuel station near the forest, afternoon. Grady in worn army gear jumping off a small truck, staring at Eric; three hunters behind, one sitting with a bandaged thigh as Mia kneels to him with her aid bag; she is looking up at Eric.",
+     "to_shoot": "Nothing exists. Photograph: roadside fuel station near the forest, afternoon; Grady in worn army gear jumping off a small truck, facing Eric; three hunters behind, one sitting with a bandaged thigh, Mia kneeling with her aid bag and looking up at Eric."
+    },
+    {
+     "id": "P3-02",
+     "text": "في الصباح سهم مكسور بريشة سوداء على بوابة الملاذ: هوك يعرف مكانه. أربعة حرّاس درّبهم إريك بيده ينتظرونه في الضواحي.",
+     "speaker": "إريك",
+     "line": "ريشة سوداء. هذا توقيع هوك.",
+     "pic": null,
+     "want": "Morning at Haven's wooden gate. Hank the gatekeeper holding out a broken arrow with a black feather; Eric turning it in his fingers; Mia arriving behind them. Clear cold light.",
+     "to_shoot": "Nothing exists. Saved/Preview/fence_gate.png is Eric's own fence in the forest, not Haven's gate, and has no people. Photograph: Haven's gate in cold morning light, Hank holding out a broken arrow with a black feather, Eric turning it in his fingers, Mia arriving behind."
+    },
+    {
+     "id": "P3-03",
+     "text": "يواجههم ولا يقتل تلاميذه: يعدّ كما تعدّ لِلي، ويطلق على الساق.",
+     "speaker": "إريك",
+     "line": "كان تلميذًا جيدًا. سيعرج شهرًا، ويعيش.",
+     "pic": null,
+     "want": "Ruined suburban street at dusk. Eric behind a wrecked car aiming an old rifle low; down the street a young guard in Citadel gear dropping to one knee holding his shin. Mia's silhouette on a rooftop behind with a radio. No blood.",
+     "to_shoot": "Nothing exists. The guards1/guards2 test pictures are gang guards firing in a daylight camp, without Eric. Photograph: ruined suburban street at dusk, Eric behind a wrecked car aiming a rifle low, a young Citadel guard down on one knee holding his shin, Mia with a radio on a roof. No blood."
+    },
+    {
+     "id": "P3-04",
+     "text": "آخرهم أوين، الحارس الشاب الذي قال ليلة الهروب «إنها طفلة». يستسلم ويخبره أن أخته في مزرعة عصابة اسمها الحصّادون، وهناك رأى لِلي. حول المزرعة أربعة أبراج حراسة وسياج كهربائي.",
+     "speaker": "أوين",
+     "line": "زرتُها قبل أيام. ورأيتُ لِلي هناك. لم أخبر هوك. ...إنها حيّة.",
+     "pic": null,
+     "want": "Rooftop of a low building at dusk. Owen (about 20) with raised hands looking Eric in the eyes; Eric's rifle sinking. Far behind them, fields and four small watchtowers on the horizon. Orange sky.",
+     "to_shoot": "Nothing exists of Owen's surrender. Photograph: low rooftop at dusk, Owen (about 20) with raised hands looking at Eric, Eric's rifle sinking, fields and four small watchtowers on the horizon, orange sky."
+    },
+    {
+     "id": "P3-05",
+     "text": "اختيار اللاعب: يعيد أوين إلى القلعة عينًا له عند هوك، أم يطرده؟ في الحالين يعيش أوين. (تذكّروا هذا الاختيار عند النهاية.)",
+     "speaker": "إريك",
+     "line": "عُد إلى القلعة. قل لهوك إنني مِتّ. وكن عيني في الداخل.",
+     "pic": null,
+     "want": "Same rooftop, two-way composition: Owen at the top of a ladder looking back; Eric standing with the rifle lowered; Mia watching Eric from the side. In the far distance the walled Citadel with its lights. Last light.",
+     "to_shoot": "Nothing exists. Photograph on the same rooftop as P3-04, last light: Owen at the top of the ladder looking back, Eric with the rifle lowered, Mia watching Eric from the side, the walled Citadel's lights far off."
+    },
+    {
+     "id": "P3-06",
+     "text": "في طريق العودة يمرّان ببيت أزرق: بيت إريك. الكرسي الأحمر ما زال في الحديقة؛ تضحك ميا من لونه ثم تجلس عليه، ويضحك إريك أول ضحكة حقيقية.",
+     "speaker": "ميا",
+     "line": "إن أصلحته، فادعُني. أريد أن أجلس على الكرسي القبيح مرةً أخرى.",
+     "pic": null,
+     "want": "Overgrown garden of the small blue house, golden evening. Mia sitting on the dusty red armchair by the front door, wrapped in an old blue shirt of his; Eric standing with a hand on the broken door, laughing. Dust in the light.",
+     "to_shoot": "Nothing honest exists. PlayTest/c15a-c show Mia on a red chair with Eric, but that is the epilogue: he kneels beside her on a red deck, sad, subtitles over the picture; it belongs to the ending. Photograph: overgrown garden of the small blue house in golden evening, Mia on the red chair by the front door laughing, Eric standing with a hand on the broken door, laughing."
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "الفصلان 4 و5: الحمّى، ودفتر المريض صفر",
+   "intro": "مرضُ الأطفال يقود ميا إلى دفتر قديم، والدفتر يقودها إلى المكان الوحيد الذي لا يريد إريك أن يعود إليه.",
+   "panels": [
+    {
+     "id": "P4-01",
+     "text": "خمسة أطفال في الملاذ يسعلون رمادًا، وهايلي بينهم. لا طبيب، ميا فقط؛ والدواء نبتة زرقاء اسمها «دمعة الذئب» تنبت في غابة هواؤها ميت.",
+     "speaker": "والتر",
+     "line": "هنا، واليوم، أنتِ الطبيبة.",
+     "pic": null,
+     "want": "Inside the small clinic, two beds with coughing children, Hailey flushed with fever. Walter placing a key in Mia's hand at the door; Nora the herbalist grinding leaves in a mortar. Daylight through a window.",
+     "to_shoot": "No picture with the people exists. The only clinic picture is an EMPTY room: Saved/PlayTest/clinic_Cam_0.png (hospital bed, drip stand, wooden cot, clean, no HUD). It could serve as a plain place picture if the book must have something, but it does not show the moment. Photograph: the same room with two coughing children in bed, Hailey feverish, Walter putting a key in Mia's hand at the door, Nora grinding leaves."
+    },
+    {
+     "id": "P4-02",
+     "text": "في الغابة السوداء ليلًا يجدان النبتة المتوهّجة... ويجدهما ذئب كبّره الرماد. يصرخ إريك ليجرّه نحوه، فيعضّ يده، وميا تطلق النار على الذئب من فوق صخرة.",
+     "speaker": "إريك",
+     "line": "تعال! تعال إليّ، لا إليها!",
+     "pic": null,
+     "want": "Dark pine forest in ashy haze, both in filter masks. Glowing blue flowers at the foot of a rock; Mia on top of the rock with a stone raised; below, Eric facing a huge ash-grey wolf, arm up to guard. Moonlight and blue glow.",
+     "to_shoot": "Nothing exists. The wolf pictures in Saved/AnimPhotos/wolf are grey model sheets. Photograph: dark pine forest at night in ash haze, both in masks, glowing blue flowers at the foot of a rock, Mia on the rock with a raised stone, Eric below facing a huge ash-grey wolf with his arm up."
+    },
+    {
+     "id": "P4-03",
+     "text": "عند النار تخيط جرحه للمرة الثانية. يبدأ بالاعتراف... ثم يتراجع.",
+     "speaker": "إريك",
+     "line": "ميا... في يوم الرماد...",
+     "pic": null,
+     "want": "Small campfire at night. Mia stitching Eric's hand, needle just sterilised in the flame, her face close and focused; Eric looking at her, about to speak. Their shoulders almost touching.",
+     "to_shoot": "Nothing exists; the daylight stitching scene belongs to P2-01 and must not be repeated. Photograph: small campfire at night, Mia stitching Eric's hand, close on her focused face, Eric looking at her about to speak."
+    },
+    {
+     "id": "P4-04",
+     "text": "يخفّ سعال الأطفال. في الصباح ترسم هايلي ميا وإريك يدًا بيد: كان جالسًا عند الباب طوال الليل يحرس. «نحن لسنا...» تبدأ ميا، فتقاطعها الطفلة بكلمة.",
+     "speaker": "هايلي",
+     "line": "بعد.",
+     "pic": null,
+     "want": "Morning in the clinic. Hailey holding up a child's crayon drawing of two figures holding hands; Mia blushing; behind them Eric asleep sitting on a chair by the door, rifle across his knees. Soft sunlight.",
+     "to_shoot": "Nothing exists. Photograph: clinic in soft morning sun, Hailey holding up a crayon drawing of two figures hand in hand, Mia shy, Eric asleep on a chair by the door behind them with the rifle across his knees."
+    },
+    {
+     "id": "P4-05",
+     "text": "مع ميا دفتر رجل مات بين يديها يوم الرماد: شون، فنّي في مختبر هورايزن. نصفه رموز، وفي كل صفحة اسم واحد.",
+     "speaker": "ميا",
+     "line": "وفي كل صفحةٍ اسمٌ واحد: د. لورا هادلي.",
+     "pic": null,
+     "want": "Close on a worn technician's notebook open in Mia's hands: columns of codes, one name repeated in the margin. Nora leaning in to smell the pages. Clinic table, afternoon light.",
+     "to_shoot": "Nothing exists. Mia and the woman at the blackboard in the fnap frames are the school ending with Laura, not this scene. Photograph: close on the worn technician's notebook open in Mia's hands on the clinic table, columns of codes, the same name repeated in the margin, Nora leaning in."
+    },
+    {
+     "id": "P4-06",
+     "text": "مفتاح الرموز كتيّب أزرق في عيادة الشركة قرب المختبر، حيث أسوأ هواء في المدينة. تبحث ميا بين الملفات، وإريك يُلهي شيئًا ضخمًا يسمّونه «الثور».",
+     "speaker": "ميا",
+     "line": "لا تمت قبل أن أجده!",
+     "pic": {
+      "src": "Saved/PlayTest/giant3_Cam_2.png",
+      "crop": [
+       0.42,
+       0.42,
+       0.98,
+       0.98
+      ],
+      "quality": "usable",
+      "note": "OLD MODEL (3 m tall, replaced 2026-12-26: the Bull is one of the tank crew, a man of about 2 m with an ash crust): take this picture again when the new body is in. A huge grey giant in thick ash haze on a road, clean game picture with no HUD. It shows only the second half of the panel (the monster called 'the Bull'); neither Mia nor Eric is in it, and the place is a street with houses, not the company clinic yard. I took it to be the giant used for the Bull but found no line in the project files that confirms it is the same model. It is dark, so it may need a little brightening. To photograph: company clinic near the lab, Mia in a mask at open file drawers with the blue booklet, and through the broken window Eric running with the giant behind him.",
+      "lift": 1.15
+     },
+     "want": "Abandoned company clinic in thick grey ash haze. Mia in a mask pulling open file drawers, a blue booklet just visible; through a broken window, Eric running across the yard chased by a huge hunched grey shape. Dim, dusty light."
+    },
+    {
+     "id": "P4-07",
+     "text": "تسجيل قديم للورا يشرح الدفتر: دم شون يقاوم الرماد، وقد يكون العلاج. وتتذكر ميا: سحبت من دمه أربعة أنابيب ونسيتها في المستشفى... خلف البوابة الجنوبية.",
+     "speaker": "ميا",
+     "line": "يجب أن أعود إلى المستشفى.",
+     "big": true,
+     "full": {
+      "fit": true
+     },
+     "pic": null,
+     "want": "Mia rising slowly from the floor with the notebook and a small cassette player, fear and decision on her face. Behind her Eric has turned away so she cannot see his face, his hand on his scar. Far through the window, the hospital block.",
+     "to_shoot": "Nothing exists. Photograph: clinic interior, Mia rising from the floor with the notebook and a small cassette player, fear and decision on her face; behind her Eric turned away, hand on his scar; the hospital block far through the window."
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "title": "الفصلان 6 و7: الكتيبة الضائعة، والندبة",
+   "intro": "إريك يعرف من أين جاء الأمر، وميا تعرف من نفّذه.",
+   "panels": [
+    {
+     "id": "P5-01",
+     "text": "في الغابة معسكر: ثلاثون جنديًّا من كتيبة إريك القديمة. قائدهم الرقيب راي لا يغفر له رحيله، ويُدخله حلقة القتال ليثبت نفسه.",
+     "speaker": "راي",
+     "line": "إن كان ما زال إريك، فسيخرج منها واقفًا.",
+     "pic": null,
+     "want": "Military camp among trees, tents and a purifier tower with green lamps behind. A ring of soldiers around a dirt circle; Eric stepping in, rolling his sleeves; Sergeant Ray (heavy, grey-cropped hair) with his back turned. Mia at the edge with her aid bag, arms crossed.",
+     "to_shoot": "Nothing exists. The guards1/guards2 pictures are a gang camp with a gang flag, not the battalion, and Eric is not there. Photograph: army tents among trees with the giant station's green lamps behind, a ring of soldiers around a dirt circle, Eric stepping in, Sergeant Ray with his back turned, Mia at the edge with her aid bag and arms crossed."
+    },
+    {
+     "id": "P5-02",
+     "text": "بعد القتال يقول راي ما عرفه متأخرًا: أمر البوابة لم يأتِ من الجيش. جاء من هوك، بحجّة أن في المستشفى مصدر العدوى؛ و342 إنسانًا كانوا في القائمة.",
+     "speaker": "راي",
+     "line": "جاء الأمر من روي هوك. رئيس أمن شركة هورايزن. ليس من الجيش.",
+     "pic": null,
+     "want": "Inside a tent at night, a lamp over a table with a city map marked with an X. Ray pouring two cups, finger on the X; Eric with a bruised cheek sitting opposite, frozen.",
+     "to_shoot": "Nothing exists. Film shot N19 is a lamp-lit desk with a map, but the man is Citadel staff, not Ray, so it would mislead. Photograph: inside a tent at night, lamp over a city map marked with an X, Ray pouring two cups with a finger on the X, Eric opposite, frozen."
+    },
+    {
+     "id": "P5-03",
+     "text": "ويفهم إريك لماذا هواء غابته نظيف: الكتيبة تشغّل برجها وتدفع لهوك، وهوك يطفئه بزرّ متى شاء. ومن يأتي ليأخذ الحصة؟ أخوه دانيال.",
+     "speaker": "راي",
+     "line": "سألته عنك مرةً. قال: ليس لي أخ.",
+     "pic": null,
+     "want": "Same tent, close on Eric's face taking the blow of the words. Through the open flap behind him, the camp's green-lit tower above the dark forest.",
+     "to_shoot": "Nothing honest exists; the close pictures of Eric's face are from the control room, the Citadel, or have subtitles. Photograph: same tent, close on Eric's face in lamp light, the open flap behind him showing the camp's green-lit giant station above the dark forest."
+    },
+    {
+     "id": "P5-04",
+     "text": "يتحالفان: ميا تداوي جرحى المعسكر، والكتيبة توقف ضريبة الطريق. وراي يرى ما لم يعترف به إريك لنفسه.",
+     "speaker": "راي",
+     "line": "وتحبها. ولم تخبرها.",
+     "pic": null,
+     "want": "Ray and Eric shaking hands at the tent entrance. In the background, by lantern light, Mia bandaging a soldier, laughing at something. Eric's eyes are on her.",
+     "to_shoot": "Nothing exists. The handshake in PlayTest/walter4 is with Walter, not Ray. Photograph: tent entrance at night, Ray and Eric shaking hands, Mia behind by lantern light bandaging a soldier and laughing, Eric's eyes on her."
+    },
+    {
+     "id": "P5-05",
+     "text": "لكن في خيمة الجرحى جندي محموم اسمه ميسن يهذي أمام ميا: كان يمسك الضوء عند البوابة الجنوبية، والعريف إريك هو من سحب السلسلة.",
+     "speaker": "ميسن",
+     "line": "كان يبكي... وهو يغلقها...",
+     "pic": {
+      "src": "Saved/OpeningRender/final/LS_OPEN2_S16B_0079.jpeg",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "usable",
+      "note": "Film shot S16B, full quality: Eric's hand pulling the rusty chain of the gate. It is the memory the feverish soldier speaks of ('the corporal who pulled the chain'), NOT the tent, Mason or Mia, so it only works read as a flashback. The opening chapter will probably use this shot too: if it takes frame 0079 or a near-identical one, give this panel no picture. It would serve P5-06 (the scar from the chain) equally well, but use it for only one of the two. To photograph: sick tent with one lamp, the young soldier on a cot with eyes half shut, Mia frozen with a wet cloth, Eric coming far off outside the flap.",
+      "lift": 1.15
+     },
+     "want": "Sick tent, one lamp. A feverish young soldier on a cot, eyes half shut, lips moving; Mia frozen with a wet cloth in her hand, a drip bottle fallen at her feet. Outside the flap, far off, Eric walking toward the tent."
+    },
+    {
+     "id": "P5-06",
+     "text": "تواجهه. يعترف: هو من أغلقها، وعرف من أول ليلة على السطح أنها كانت في الداخل، وسكت. كان عندها ثلاثة وعشرون طفلًا.",
+     "speaker": "ميا",
+     "line": "الندبة. من السلسلة. صحيح؟",
+     "big": true,
+     "full": {
+      "shift": -45
+     },
+     "pic": null,
+     "want": "Edge of Haven by the wood pile, grey afternoon. Eric with an axe stopped mid-work, his scarred left hand open and not hidden; Mia two steps away, very still, looking at the hand. Empty space between them.",
+     "to_shoot": "This big panel has no picture of the confrontation. Photograph: edge of Haven by the wood pile, grey afternoon, Eric with the axe stopped, his scarred left hand open, Mia two steps away looking at the hand, empty space between them. Until then the only honest stand-in is the chain shot given to P5-05: move it here if this panel matters more."
+    },
+    {
+     "id": "P5-07",
+     "text": "تبدأ بأسماء الأطفال: سارة، سبع سنين... وينكسر صوتها. تصفعه، ثم تمشي.",
+     "speaker": "ميا",
+     "line": "كتبتُ سبعمئةٍ وواحدًا وثلاثين رسالةً إلى من أغلق البوابة... واتضح أنه كان يجلس بجانبي على السطح.",
+     "pic": null,
+     "want": "Mia walking away toward the clinic, back to us, fists closed. Eric left alone sitting on a log, head down, rubbing his palm. The green tower above them, long cold shadows.",
+     "to_shoot": "Nothing exists. Photograph: Haven in cold light with long shadows, Mia walking away toward the clinic with her back to us and closed fists, Eric alone on a log, head down, rubbing his palm, the green giant station above."
+    }
+   ]
+  },
+  {
+   "id": "P6",
+   "title": "الفصل 8: طريقان",
+   "intro": "لأول مرة يمضي كلٌّ منهما وحده: هو إلى أخته، وهي إلى الباب الذي أغلقه.",
+   "panels": [
+    {
+     "id": "P6-01",
+     "text": "يتسلّل إريك ليلًا إلى مزرعة الحصّادين، ومن شقّ في خشب الإسطبل يهمس باسم أخته.",
+     "speaker": "لِلي",
+     "line": "...إريك؟",
+     "pic": null,
+     "want": "Night at a farm stable wall. Eric crouched outside in shadow, face at a crack between planks; through the crack one eye and blonde hair of Lily lit by a lantern inside. A watchtower and wire fence in the background.",
+     "to_shoot": "Nothing exists. Photograph at the Harvesters' farm barn (make_ch8_farm.ps1, barn near x -151946, y -72773), night: Eric crouched at the barn's plank wall seen from the side, face at a crack with warm lantern light coming through it, Lily's eye and blonde hair behind it. A lookout tower and the wire fence behind. Saved/PlayTest/s_farm_Cam_* only shows a tree and an old small tower, so not usable."
+    },
+    {
+     "id": "P6-02",
+     "text": "لِلي بخير، وتخبره بسرّها: أخذت من هوك فلاشة تفتح قفل الأبراج وخبّأتها هنا. الآن يفهم لماذا أرادوا قتلها.",
+     "speaker": "لِلي",
+     "line": "أخذتُ من هوك فلاشة. تفتحُ قفلَ الأبراج. كنتُ سأعطيك إيّاها... لكنهم لم يتركونا لحظة.",
+     "pic": null,
+     "want": "Inside the stable: Lily in a plain work dress and her leather jacket kneeling on straw at the wall, whispering through the crack, eyes bright (face and shoulders). Other workers asleep, dull-faced, in the dim background.",
+     "to_shoot": "No picture of Lily at the farm. Photograph the barn's inner side at night: Lily kneeling on straw at the wall, black leather jacket over a plain dress, face and shoulders only, whispering to the crack, one warm lantern; two sleeping workers out of focus behind. The film stills of Lily (N13, N18, N20, N28) are the Citadel, a different place and moment, so I did not use them."
+    },
+    {
+     "id": "P6-03",
+     "text": "لكنها ترفض الهرب الليلة: قاعدة المزرعة أن تدفع فتاة أخرى الثمن عن كل من تهرب. يعدها بثلاثة أيام، ولأول مرة يكمل العدّ؛ ففي عائلتهم لا يُقال «واحد» إلا لوعد.",
+     "speaker": "لِلي",
+     "line": "لا تأتِ وحدك مرةً أخرى. أحضر جيشًا. أحضر الجميع.",
+     "pic": null,
+     "want": "Close on the crack in the planks: Lily's fingers holding Eric's fingers through it, three of his fingers raised. Lantern light inside, blue night outside.",
+     "to_shoot": "Photograph a close shot of the barn planks: Lily's fingers through the crack holding Eric's hand, three of his fingers raised; warm light on her side, blue night on his. Hands only."
+    },
+    {
+     "id": "P6-04",
+     "text": "وميا تعود وحدها إلى المستشفى من الباب الخلفي. على زجاج جناح الأطفال بصمة يد صغيرة: سارة. وتجد في معطف زميلتها مفتاح البوابة الجنوبية؛ لكن البوابة ثقيلة، تحتاج إلى من يرفعها.",
+     "speaker": "ميا",
+     "line": "...أحتاج إليه.",
+     "pic": null,
+     "want": "Dusty hospital corridor, ash light through tall windows. Mia in a mask, alone, her hand hovering beside a small child's handprint on a glass partition; in her other hand a key on a name tag. Children's sun drawings on the wall.",
+     "to_shoot": "Photograph the children's ward corridor of Harlow hospital (make_ch8.ps1): the glass pane with the small handprint, Mia in a mask alone, her hand hovering beside it, the gate key with its name tag in the other hand, children's drawings on the wall. The existing Saved/PlayTest iso_Cam and laura*_Cam rooms are other places with unfinished figures."
+    },
+    {
+     "id": "P6-05",
+     "text": "في الليل يتكلم إريك في الراديو ويقول كل شيء: الأمر، والقائمة، واسمها فيها، وخوفه أن يخسرها. صمت طويل... ثم صوتها.",
+     "speaker": "ميا",
+     "line": "وجدتُ مفتاح البوابة. ...تعال.",
+     "big": true,
+     "full": {
+      "fit": true
+     },
+     "pic": null,
+     "want": "Split image, night. Left: Eric sitting on a hill above the farm lights, radio at his mouth, eyes closed. Right: Mia sitting on the hospital floor under the handprint window, radio pressed to her chest, silent tears. Same moonlight on both.",
+     "to_shoot": "Two photographs to join side by side, same moonlight. Left: Eric sitting on the hill above the farm lights at night, radio at his mouth, eyes closed. Right: Mia on the hospital corridor floor under the handprint glass, radio held to her chest, face in tears."
+    }
+   ]
+  },
+  {
+   "id": "P7",
+   "title": "الفصل 9: بوابة الجنوب، ثم «النداء»",
+   "intro": "البوابة التي بدأت بها القصة تُفتح، وخلفها الشيء الذي قد يشفي الجميع.",
+   "panels": [
+    {
+     "id": "P7-01",
+     "text": "يقفان أمام البوابة الجنوبية، في الجهة نفسها هذه المرة. تضع يدها على السلسلة بجانب يده، على الصدأ نفسه الذي جرحه.",
+     "speaker": "إريك",
+     "line": "أنا أغلقتها. وأنا أفتحها.",
+     "big": true,
+     "full": {
+      "shift": -60
+     },
+     "pic": null,
+     "want": "The tall iron south gate of the hospital, two years of rust and ash. Eric and Mia from behind, both in masks, two hands side by side on the same rusty chain. Low morning light behind them throwing their shadows onto the gate.",
+     "to_shoot": "Photograph the south gate of Harlow hospital (make_ch9.ps1, story prop southgate, front face y about -267400), low morning light: Eric and Mia from behind, in masks, both hands on the same rusty chain. The film's gate shots (N10, S16B) are the day he closed it, alone, so not this moment. PlayTest gateA/gateB/gate_Cam show other gates."
+    },
+    {
+     "id": "P7-02",
+     "text": "تنفتح، ويخرج الرماديون الذين كانوا يومًا أهل هارلو. يقاتلان ظهرًا إلى ظهر.",
+     "speaker": "ميا",
+     "line": "دعهم يخرجون. لنمنحهم الراحة التي لم ينالوها.",
+     "pic": null,
+     "want": "Hospital entrance hall in grey haze. Eric and Mia back to back, he with the pistol, she with a short tool; grey figures in old hospital clothes approaching as shapes from the corridors. No gore.",
+     "to_shoot": "Photograph the entrance hall behind the south gate (make_ch9.ps1) in grey haze: Eric with the pistol and Mia with a short tool, back to back, four or five Greys as dim shapes coming from the stairwell door. No blood."
+    },
+    {
+     "id": "P7-03",
+     "text": "في غرفة العيّنات العلبة ما زالت مختومة: أربعة أنابيب من دم شون. ثم تأخذه إلى الجناح، وتسمّي الأسرّة واحدًا واحدًا.",
+     "speaker": "إريك",
+     "line": "سأتذكرها. سأتذكرهم جميعًا.",
+     "pic": null,
+     "want": "Children's ward, rows of small empty beds with name cards, dust and soft light from windows. Mia holding a sealed metal sample box to her chest; Eric reading the card on bed 13. Quiet, respectful, no bodies.",
+     "to_shoot": "Photograph the children's ward (make_ch8.ps1): two rows of small empty beds with name cards, soft light. Mia holding the sealed metal sample box to her chest, Eric reading the card on bed 13."
+    },
+    {
+     "id": "P7-04",
+     "text": "يحملها منهكةً إلى الخارج، إلى الشمس التي كانت سارة تحبها. ما زالت غاضبة... لكنها لا تريده أن يُفلتها.",
+     "speaker": "ميا",
+     "line": "كانت سارة تحب أن تقول: الشمس لا تدخل المستشفى. يجب أن نخرج نحن إليها.",
+     "pic": null,
+     "want": "Eric carrying Mia in his arms out through the open south gate into bright sunlight, her head on his chest, eyes closed, the sample box held tight. The dark hospital behind, the open gate framing them.",
+     "to_shoot": "Photograph at the open south gate in full sun: Eric coming out carrying Mia, her head on his chest, eyes closed, the sample box held tight, the dark hall behind. Frame from the chest up or from far away. No carrying pose of the two was found in the existing pictures."
+    },
+    {
+     "id": "P7-05",
+     "text": "من ذلك الدم تصنع ميا أول مصل، فيُشفى الأطفال الخمسة. ثم تنادي في الراديو المرأة التي اسمها في دفتر شون.",
+     "speaker": "ميا",
+     "line": "إن كنتِ لورا هادلي... فعندي دفتر شون آبوت. وعندي دمه.",
+     "pic": null,
+     "want": "Night in Haven's radio corner. Mia at an old transmitter gripping the microphone, the notebook and one small vial on the table. Through the door, Hailey and other children asleep, healthy. Lamp light.",
+     "to_shoot": "Photograph Haven's radio corner at night: Mia at the transmitter gripping the microphone, Sean's notebook and one small vial on the table, lamp light, Hailey and other children asleep through the door. Docs/Story/group_house_test/radio.png has only the empty old room, without Mia."
+    },
+    {
+     "id": "P7-06",
+     "text": "ولورا تجيب، حيّة: هي نفسها صوت الراديو، والعالمة التي صنعت دواء الأبراج. لا تقول أين هي، فهوك يسمع؛ تطلب منهم أن يشغّلوا الأبراج برجًا برجًا حتى يصلوا إليها.",
+     "speaker": "لورا",
+     "line": "ميا... شكرًا لأنكِ بقيتِ مع شون. لم يكن وحده.",
+     "pic": null,
+     "want": "Mia wiping her eyes at the silent radio; Eric in the doorway behind her. She holds out her hand toward him without turning. Warm lamp, green tower glow in the window.",
+     "to_shoot": "Photograph the same radio corner just after: Mia wiping her eyes at the silent radio, holding her hand back toward Eric in the doorway without turning, green tower light in the window. Must differ from the P7-05 picture."
+    }
+   ]
+  },
+  {
+   "id": "P8",
+   "title": "الفصل 10: ضوء الأطفال",
+   "intro": "الملاذ يكبر ويضحك... وهوك يردّ.",
+   "panels": [
+    {
+     "id": "P8-01",
+     "text": "في صالة مدرسة مقفلة ستة أطفال تحميهم أكبرهم: زوي، عشر سنين، صنعت لهم فلتر هواء من قطع صيدلية. يصلحه إريك، وتفحصهم ميا. «من هؤلاء؟» يسألها طفل، فتجيب:",
+     "speaker": "زوي",
+     "line": "...أصدقاء.",
+     "pic": null,
+     "want": "Old school gym lit by one weak lamp, blankets and toys on the floor. Zoe (10) twisting her hair, standing guard in front of five smaller children; Mia kneeling to check a small boy's throat; Eric crouched at a whistling home-made filter box.",
+     "to_shoot": "The only pictures of this gym (Saved/SpotPhotos/gym_in_lit.png and gym_in2_lit.png) are set checks: children standing stiff with arms out, black shadows, an ambulance in the middle, no Eric, no Mia. Photograph the gym lit by one weak lamp: Zoe (10) standing in front of five smaller children, Mia kneeling to check a small boy's throat, Eric crouched at the home-made filter box, blankets and toys on the floor."
+    },
+    {
+     "id": "P8-02",
+     "text": "قبل أن ينقلوهم إلى الملاذ يهجم الرماديون على المدرسة. يسدّ إريك الدرج وحده، وبعدها تسأله ميا لماذا: «لأنهم أطفالكِ».",
+     "speaker": "إريك",
+     "line": "التي تداويهم كل ليلة... هي الأم يا صَني.",
+     "pic": {
+      "src": "Saved/SpotPhotos/P_c10b/Snap_5.png",
+      "crop": [
+       0.206,
+       0.054,
+       0.96,
+       0.805
+      ],
+      "quality": "usable",
+      "note": "The real game scene of this moment: Eric's face as Mia answers his 'because they are your children', outside the school among the ruined blocks. The crop removes the subtitle and black bars; checked. Mia is not in frame and there is no bandage, and it is a street, not the school corridor. Better later: Eric sitting on a school step, Mia tying a bandage on his arm, children's faces behind them."
+     },
+     "want": "School corridor after the fight, quiet. Eric sitting on a step, Mia tying a bandage hard on his arm and looking at him, surprised. Behind them, children's faces peeking from a cart. Dusty daylight."
+    },
+    {
+     "id": "P8-03",
+     "text": "عشاء في الملاذ: سبعة أبراج صارت خضراء، نصف الطريق تقريبًا. يشرب والتر نخب «العاشقَين».",
+     "speaker": "ميا",
+     "line": "لسنا عاشقَين! ...ليس بعد.",
+     "pic": null,
+     "want": "Long table in the group house, a big pot, cups of water raised, children and villagers laughing. Mia sitting down fast, red-faced; Eric red-faced beside her; Walter grinning with his cup up. Warm lamps.",
+     "to_shoot": "Photograph the Group House dining hall (make_hq.ps1, dining table) in warm lamp light: long table, big pot, cups raised, children and villagers laughing, Walter standing with his cup up, Mia and Eric side by side looking embarrassed. Docs/Story/group_house_test/dining.png shows the old empty room, so not usable."
+    },
+    {
+     "id": "P8-04",
+     "text": "في الليلة نفسها تهجم سيارات القلعة. يحمي أهل الملاذ برجهم وأطفالهم، لكن رجال هوك يخطفون والتر.",
+     "speaker": "حارس من القلعة",
+     "line": "أمسكنا المعلم! انسحبوا!",
+     "pic": null,
+     "want": "Night attack on Haven: headlights of armed trucks on the hill, villagers at the stone gate, the green tower above. In the middle distance two guards pulling old Walter toward a truck; Mia shouting his name; Eric running.",
+     "to_shoot": "Photograph Haven's gate at night with the raid switched on (make_ch10.ps1, props raidcars, raiders): headlights of three Citadel cars, villagers at the gate, two guards pulling Walter toward a car, Mia shouting, Eric running. Show the new giant station behind, not the old small tower. Steam shot 04_night_horde is Greys on a road, a different event."
+    },
+    {
+     "id": "P8-05",
+     "text": "ويترك هوك ورقة. أيّ مفتاح يقصد؟ يد ميا، دون أن تنتبه، على خيطها الأحمر.",
+     "speaker": "ورقة هوك",
+     "line": "المعلم ضيفي. لا برجَ يدور بلا ثمن. أحضروا لي المفتاح. — ر. هوك",
+     "pic": null,
+     "want": "Dawn after the attack. Close on a note pinned to the gate in Mia's hand; her other hand resting on the red thread at her wrist. Eric beside her, jaw set, looking toward the far Citadel.",
+     "to_shoot": "Photograph Haven's gate at dawn: close on the note in Mia's hand, her other hand on the red thread at her wrist, Eric beside her looking toward the far Citadel."
+    }
+   ]
+  },
+  {
+   "id": "P9",
+   "title": "الفصل 11: الحصاد",
+   "intro": "الوعد للِلي، ثم الحقيقة كلها: من أطفأ الأبراج، ولماذا أُغلقت البوابة، وأين كان المفتاح الضائع.",
+   "panels": [
+    {
+     "id": "P9-01",
+     "text": "اليوم الثالث. إريك سيقطع كهرباء السياج، وميا ستضع ترياقًا في خزّان الماء: فالأم غريس، زعيمة المزرعة، تسقي عمّالها ماءً مخدِّرًا. ومعهما كل من حمل سلاحًا من أصدقائهما.",
+     "speaker": "ميا",
+     "line": "إن حدث شيء، فتعال إليّ. كما في المستشفى.",
+     "pic": null,
+     "want": "Pre-dawn on a ridge above a fenced farm with four watchtowers and a dead tree in the yard. Eric and Mia crouched over a sketch map on the ground; behind them a line of Haven people and soldiers waiting quietly. Blue light.",
+     "to_shoot": "Photograph the hill north of the Harvesters' farm before dawn (make_ch11.ps1, place 1): Eric and Mia crouched over a sketch map on the ground, a line of Haven people waiting behind them, the fenced farm with its four lookout towers below."
+    },
+    {
+     "id": "P9-02",
+     "text": "الأم غريس تؤمن أن الرماد نزل ليغسل الأرض. تربط لِلي إلى الشجرة الميتة وفي يدها شعلة، فتطلب لِلي من أخيها أن يعدّ... ويطلق عند «اثنان»، قبل أن تتوقّع غريس.",
+     "speaker": "إريك",
+     "line": "في عائلتنا، الواحد لا يأتي أبدًا.",
+     "big": true,
+     "full": {
+      "fit": true
+     },
+     "pic": null,
+     "want": "Farm yard at first light. Mother Grace, a smiling older woman in plain work clothes, holding a torch near a dead tree where Lily stands tied at the wrists, calm, looking at her brother. Eric aiming a rifle, steady; Mia emerging behind Grace from a water tank.",
+     "to_shoot": "Photograph the farm yard at first light (make_ch11.ps1): Mother Grace with the burning torch by the dead tree, Lily standing tied by the wrists, fully dressed, calm, looking at her brother; Eric aiming a rifle in the foreground; Mia behind Grace at the water tank. Wide shot. The TiedTree pictures in Saved/AnimPhotos are bare grey animation tests."
+    },
+    {
+     "id": "P9-03",
+     "text": "«أحضرتَ جيشًا» تقول لِلي باكية ضاحكة. «أحضرتُ أهلًا» يجيب. ثم تضع في كفّه الشيء الذي هربت من أجله.",
+     "speaker": "لِلي",
+     "line": "انتظر. هذه لك. من أجلها هربتُ.",
+     "pic": null,
+     "want": "Under the dead tree, ropes on the ground. Lily placing a small cloth-wrapped object into Eric's open palm; Mia beside them smiling; behind, farm workers waking and looking around. Sunrise.",
+     "to_shoot": "Photograph under the dead tree at sunrise: Lily putting the small cloth-wrapped drive into Eric's open palm, Mia smiling beside them, cut ropes on the ground, workers looking around behind."
+    },
+    {
+     "id": "P9-04",
+     "text": "رسالة من داخل القلعة: دانيال يريد أن يراه. يناديه إريك «داني»، فيضربه أخوه: انتظره يومين بجانب أمهما وهي تموت. ثم يسمع أين كان، وينهار غضبه.",
+     "speaker": "دانيال",
+     "line": "لا تنادني هكذا. ذلك الطفل مات في يوم الرماد.",
+     "pic": null,
+     "want": "Top-floor flat in a ruined building, grey window light over the city. Daniel (28, Citadel guard jacket) turning from the window with a clenched fist; Eric standing with hands down, not defending himself.",
+     "to_shoot": "Photograph Daniel's abandoned flat in the B2 downtown block (make_ch11.ps1, place 2): Daniel in a Citadel guard jacket turning from the grey window with a clenched fist, Eric standing with his hands down. No finished picture of Daniel was found in the folders searched."
+    },
+    {
+     "id": "P9-05",
+     "text": "دانيال رأى هوك يطفئ برج قرية تأخرت في الدفع. يعطي أخاه خريطة الحراسات، ويعده بفتح بوابة القلعة الشمالية ليلة الهجوم، ويدلّه على مكتب قديم في هورايزن يزوره هوك وحده كل شهر.",
+     "speaker": "دانيال",
+     "line": "عندها ستكون مدينًا لي. مثل أيام المدرسة.",
+     "pic": null,
+     "want": "Same flat. The two brothers sitting on a worn sofa, Daniel pressing a folded hand-drawn map into Eric's hand, a first small smile on his face. Through the window, a far glass tower.",
+     "to_shoot": "Photograph the same flat: the brothers sitting on the worn sofa, Daniel pressing a folded hand-drawn map into Eric's hand with a first small smile, a far glass tower in the window."
+    },
+    {
+     "id": "P9-06",
+     "text": "هوك يطلب لقاءً على الجسر ويعرض صفقة: يريد «الشريحة الاحتياطية»، نصف مفتاح ضاع يوم الرماد. ويلمّح إلى أن سايلس آرچر، مدير هورايزن الذي يظنه الجميع ميتًا، ما زال حيًّا. ويرفض إريك.",
+     "speaker": "هوك",
+     "line": "أنا أطفأتُ الأبراج في يوم الرماد لأنه أمرني.",
+     "pic": null,
+     "want": "A long river bridge in grey daylight. Hawke in his too-big suit and Eric facing each other mid-bridge, two guards far behind Hawke; Hawke looking at the river, tired. On a far hill, a tiny glint: Mia covering Eric.",
+     "to_shoot": "Photograph the north bridge (make_ch11.ps1, place 3, C3, x about -150200, flag c11_bridge) in grey daylight: Hawke in his too-big suit facing Eric in the middle, Hawke looking at the river, two guards far behind him. The only existing frame (Saved/PlayTest/sweep__Snap_53.png) is almost black."
+    },
+    {
+     "id": "P9-07",
+     "text": "في المكتب القديم حقيبة فيها مسجّل. صوت سايلس يوم الرماد: أطفئ الأبراج كلها. ثم أمر ثانٍ: أغلق مستشفى هارلو، ففيه رجل «دمه مشكلة».",
+     "speaker": "سايلس",
+     "line": "إذن ستكون مأساة. والمآسي تُنسى. البوابة الجنوبية أولًا.",
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 25
+     },
+     "pic": {
+      "src": "Saved/PlayTest/sweep__Snap_57.png",
+      "crop": [
+       0.205,
+       0.106,
+       0.89,
+       0.787
+      ],
+      "quality": "usable",
+      "note": "The real game scene: Eric in Hawke's old office, in his mask, listening to Silas's recording at the very line about Harlow hospital and the man whose blood is a problem. The crop removes the window title, engine warnings and subtitle; checked. The room behind him is a bare wall and a door; the briefcase, recorder, city view and Mia are not in frame. This is a big panel, so better later: the office on the 20th floor with grey windows, the open briefcase with the recorder on the desk, Eric over it, Mia beside him with a hand over her mouth."
+     },
+     "want": "Dusty executive office on the 20th floor of a glass tower, ash-grey city beyond the windows. An open empty briefcase on the desk with a small recorder playing; Eric standing over it, Mia beside him with a hand over her mouth, the red thread on her wrist."
+    },
+    {
+     "id": "P9-08",
+     "text": "تفهم ميا: لم يُغلق المستشفى على العدوى، بل على العلاج. يقول إريك: «هذا لا يغيّر أنني أغلقتها». فتجيبه أن سايلس هو من اختار ما خلف الباب، لا هو.",
+     "speaker": "ميا",
+     "line": "يغيّر أنك لستَ هو.",
+     "pic": null,
+     "want": "Close two-shot at the desk. Mia holding Eric's scarred left hand in both of hers, looking up at him; his head lowered. Cold window light, the recorder silent between them.",
+     "to_shoot": "Photograph at the desk in Hawke's old office: close two-shot, faces and hands, Mia holding Eric's scarred left hand in both of hers and looking up at him, his head lowered, cold window light, the silent recorder between them. Saved/SchoolPhotos hand pictures are bare grey models of another scene."
+    },
+    {
+     "id": "P9-09",
+     "text": "ثم تفكّ الخيط الأحمر الذي ربطته لورا على معصمها صباح يوم الرماد «للحظ». في العقدة شريحة صغيرة: النصف الضائع من المفتاح كان معها سنتين.",
+     "speaker": "ميا",
+     "line": "سنتان وأنا أحمل الشيء الذي يعيد كل شيء... ولم أعرف.",
+     "pic": null,
+     "want": "Extreme close on Mia's open palm: the untied red thread and, in its knot, a tiny metal chip catching the light. Eric's hand closing gently around hers. Tears on her face out of focus above.",
+     "to_shoot": "Photograph an extreme close-up of Mia's open palm: the untied red thread with the tiny metal chip in its knot, Eric's hand closing around hers, her face out of focus above. No picture of the thread or chip was found."
+    },
+    {
+     "id": "P9-10",
+     "text": "النصف الآخر عند هوك في القلعة، ولاقتحامها يحتاجون إلى رجال أكثر. في قرية جبلية يحبس زعيم عصابة اسمه زاك أهلها في أقفاص؛ يقاتله إريك أمام الجميع، ويغلبه، ولا يقتله.",
+     "speaker": "إريك",
+     "line": "أغلقتُ بابًا على أناسٍ مرة. ولن أكررها.",
+     "pic": null,
+     "want": "Mountain village square, a circle drawn in the dirt, villagers and wooden cages around. One-eyed Zach on his back; Eric above him throwing his knife aside. Mia in the background opening a cage door. Cold high light.",
+     "to_shoot": "Photograph the mountain village square in cold daylight: a circle drawn in the dirt, villagers and wooden cages around, one-eyed Zach on his back, Eric standing over him throwing his knife aside, Mia opening a cage door behind. No blood. The existing village frame (sweep__Snap_59.png) is a distant foggy field of tiny figures with no fight in it."
+    },
+    {
+     "id": "P9-11",
+     "text": "يدور برج الجبل لأهله، وفي الليل تولّد ميا أول طفل يولد في الهواء النظيف. تحت المطر تمسك يد إريك، بلا سبب هذه المرة.",
+     "speaker": "ميا",
+     "line": "...أول طفلٍ يولد في الهواء النظيف.",
+     "pic": null,
+     "want": "Small mountain clinic at night, rain on the window, green tower light outside. Mia holding a swaddled newborn, one tear on her cheek, the mother resting behind; Eric in the doorway with a lantern, looking at Mia.",
+     "to_shoot": "Photograph the highland village clinic (make_ch11.ps1, place 5) at night: Mia holding a swaddled newborn, a tear on her cheek, the mother resting behind, Eric in the doorway with a lantern, rain and green tower light in the window. Saved/PlayTest/clinic_Cam_0.png shows a clinic room with a bed and a cradle but no people, so it does not show the moment."
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "title": "الفصل 12: سقوط القلعة",
+   "intro": "ليلة واحدة للكلام الذي تأخّر، ويوم واحد لإسقاط الرجل الذي في يده الأبراج.",
+   "panels": [
+    {
+     "id": "P10-01",
+     "text": "الليلة قبل الهجوم يجتمع جنود راي وأهل الملاذ وصيادو الجبل. فلاشة لِلي كسرت قفل هوك، فلن يطفئ أبراجهم من بعيد بعد اليوم؛ وإريك، الذي لا يحب الكلام، يقف أمام الجميع.",
+     "speaker": "إريك",
+     "line": "لن نغلق بابًا على أحدٍ بعد اليوم.",
+     "pic": null,
+     "want": "Night camp outside Haven, many small fires. Eric standing awkwardly before a crowd of soldiers, villagers and mountain hunters; Ray and Lily in the front row; Mia at the side watching him. Green towers on the horizon.",
+     "to_shoot": "Nothing exists: the only camp pictures (Docs/Steam/Screenshots/02 and 08) show one lone figure by torches, no crowd. PHOTOGRAPH: Ray's camp outside Haven at night, many small fires; Eric standing before Ray's soldiers, villagers and hunters, Ray and Lily in front, Mia to the side, a giant air station lit green on the horizon."
+    },
+    {
+     "id": "P10-02",
+     "text": "على السطح تفتح ميا دفترها عند آخر صفحة: أول مرة تكتب اسمه. ثم أول قبلة.",
+     "speaker": "ميا (من دفترها)",
+     "line": "إلى إريك. لا أكرهك. وهذه هي المشكلة.",
+     "big": true,
+     "pic": null,
+     "want": "The clinic roof at night under stars. Mia and Eric sitting close, the closed notebook on her knees, his trembling hand on her cheek, foreheads almost touching. Tender and modest. Camp fires below, green tower light.",
+     "to_shoot": "The roof kiss scene is in the game (LS_C12_RoofUp, LS_C12_RoofKiss), but the only colour frame, Saved/PlayTest/sweep__Snap_3.png, has Eric's gas mask through the kiss, burnt-out light on Mia, and a subtitle. Saved/KissPhotos are bald grey test models. PHOTOGRAPH: LS_C12_RoofUp/RoofKiss again on the roof at Ray's camp, masks off, soft lantern light, no subtitles; the moment just before the kiss, heads and shoulders, foreheads almost touching, notebook closed."
+    },
+    {
+     "id": "P10-03",
+     "text": "(ذكرى) يوم الرماد كما يتذكره إريك: السلسلة في يده، وامرأة تصرخ خلف الزجاج. كان صوت ميا، ولم يكن يعرفها.",
+     "speaker": "ميا",
+     "line": "افتحوا! عندنا أطفال هنا! افتحوا!",
+     "pic": {
+      "src": "Saved/OpeningRender/final/LS_OPEN2_S16B_0150.jpeg",
+      "crop": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "quality": "usable",
+      "note": "S16B: his hand closes after the chain has cut it. The voice behind the glass is not shown.",
+      "tint": "memory"
+     },
+     "want": "Memory style: faded warm colours, blur and grain. Close on Eric's face in a mask at the bars, eyes shut; behind dirty glass in the background only the blurred shape of a woman's raised hand."
+    },
+    {
+     "id": "P10-04",
+     "text": "الهجوم. إريك عند البوابة الشمالية تحت النار والبوابة لا تنفتح، وميا تتسلّل من السور الجنوبي إلى الزنازين. «اصبر. عُدّ» تقول له في الراديو... وعند «اثنان» يفتحها دانيال.",
+     "speaker": "دانيال",
+     "line": "هل تأخرت؟",
+     "pic": null,
+     "want": "The Citadel's north gate of containers and wire at dawn, smoke and tracer light. The heavy gate sliding open; Daniel in the gap with a bruised, smiling face; Eric and Ray's soldiers rushing in from cover.",
+     "to_shoot": "No picture of the attack. Saved/PlayTest/gateA and gateB show Eric alone at gates with the full HUD, no Daniel and no fight. PHOTOGRAPH: the Citadel's north gate at dawn with smoke; the gate half open, Daniel in the gap smiling with a bruised face, Eric and Ray's soldiers running in."
+    },
+    {
+     "id": "P10-05",
+     "text": "ميا تُخرج والتر من زنزانته، وتسقط القلعة. الإخوة الثلاثة معًا لأول مرة منذ يوم الرماد.",
+     "speaker": "والتر",
+     "line": "تأخرتم. وأنا جائع.",
+     "pic": null,
+     "want": "Citadel yard after the fight, morning sun through smoke. Lily holding Daniel's face in her hands, Eric's hand on his brother's shoulder. Behind them Mia leading Walter out of a shed-like cell block, handing him bread.",
+     "to_shoot": "No honest picture. Saved/PlayTest/sweep__Snap_14 to 23 show Mia in the old underground cells with an infected man, not Walter; the underground was removed from the game. PHOTOGRAPH: Citadel yard in morning light: Lily with Daniel, Eric's hand on his brother's shoulder, Mia leading Walter out of the cell block behind them."
+    },
+    {
+     "id": "P10-06",
+     "text": "ثم رصاصة تصيب دانيال. لن ينقذه إلا مصل كامل لا يُصنع إلا في مختبر هورايزن. وهوك ذهب إلى هناك ومعه نصف المفتاح؛ إن أخذ القلب استطاع أن يطفئ كل الأبراج إلى الأبد.",
+     "speaker": "دانيال",
+     "line": "...الآن... صرتَ مدينًا لي...",
+     "pic": null,
+     "want": "Daniel lying on the ground with his head on Lily's knees, Mia's hands pressing a folded cloth to his side (no blood shown), Eric kneeling and gripping his hand. Walter pointing north toward a far red-lit tower over the industrial zone.",
+     "to_shoot": "Nothing exists of Daniel wounded. PHOTOGRAPH: Citadel yard, Daniel lying with his head on Lily's knees, Mia pressing a folded cloth to his side (no blood), Eric kneeling and holding his hand, Walter pointing north."
+    },
+    {
+     "id": "P10-07",
+     "text": "ميا تريد أن تبقى مع الجريح، وإريك يرفض أن يذهب من دونها. فيبقى والتر ولِلي مع دانيال.",
+     "speaker": "إريك",
+     "line": "لن أذهب إلى هناك من دونكِ. أغلقتُ بابًا مرةً وأنتِ خلفه. ولن أكررها.",
+     "pic": null,
+     "want": "Eric and Mia standing, facing each other over the wounded Daniel; Walter kneeling to take over the pressure on the wound, Lily nodding at them to go. Behind, the open Citadel gate and the road north.",
+     "to_shoot": "Nothing exists. PHOTOGRAPH: same yard as P10-06: Eric and Mia standing face to face over Daniel, Walter kneeling with his hands on the cloth, Lily looking up at them, the open gate and the road behind."
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "title": "الفصل 13: داخل هورايزن",
+   "intro": "المكان الذي وُلد فيه الرماد، والرجل الذي صنعه.",
+   "panels": [
+    {
+     "id": "P11-01",
+     "text": "خمسة عشر برجًا صارت خضراء، وبقي الأخير: برج المختبر. خلف أبوابه المصفّحة مصنع وهواء ميت؛ يعبران مدخلًا مظلمًا ويدها في يده.",
+     "speaker": "ميا",
+     "line": "إريك. يدي.",
+     "pic": null,
+     "want": "Vast dark industrial hall of tanks and pipes, a red-lit tower base beyond armoured doors. Eric and Mia in masks crossing a dim airlock, holding hands, one torch beam ahead.",
+     "to_shoot": "No picture of Eric and Mia inside Horizon. Saved/PlayTest/laura3_Cam_1 shows Eric alone in a test room. PHOTOGRAPH: the airlock (sector 5) or the factory hall of the C1 lab: Eric and Mia in masks, hand in hand, one torch beam, tanks and pipes, red light ahead."
+    },
+    {
+     "id": "P11-02",
+     "text": "خلف زجاج غرفة العزل امرأة أخذ الرماد ذراعها وكتفها: لورا، محاصرة هنا منذ سنتين. تعرف ميا فورًا: كانت تحضر لها عيّنات شون، وهي من ربطت الخيط على معصمها وقالت: «للحظ».",
+     "speaker": "لورا",
+     "line": "كذبتُ عليكِ ذلك الصباح. ...لكن ربما لم يكن كذبًا تمامًا.",
+     "pic": null,
+     "want": "Isolation room with a thick glass wall. Dr Laura Hadley, a very thin, tired woman of about 55 in a lab coat, her left arm in a sling and crusted with dry ash up to the shoulder, dated pen lines climbing her neck, her face alive, smiling faintly; Mia's hand flat on the glass, the red thread retied on her wrist; Eric behind.",
+     "to_shoot": "Every Laura picture found (Saved/PlayTest/laura1 to laura8, sweep__Snap_33) shows a plain grey statue figure in an empty green room, unfinished look. PHOTOGRAPH: once the new Laura model is in (left arm, shoulder and neck only; the face alive): Laura behind the isolation glass in her lab coat, Mia's hand flat on the glass with the red thread on her wrist, Eric behind."
+    },
+    {
+     "id": "P11-03",
+     "text": "وتقول لورا من أين جاء الرماد: سلاح صنعه سايلس واسمه «المرحلة الثانية»، تعلّم فكرته من عيّنات المرض القديم، وانفجر هنا ظهر يوم الرماد. والأبراج كانت ستوقفه، فأمر بإطفائها.",
+     "speaker": "لورا",
+     "line": "هوك رجلٌ صغيرٌ خائف يلبس بدلةً كبيرة.",
+     "pic": null,
+     "want": "Laura stepping out of the opened isolation door, leaning on the frame, pointing to a wall diagram of sixteen towers linked to one centre. Eric and Mia listening. Cold lab light, sealed sample cabinets behind.",
+     "to_shoot": "Same problem: only the grey statue of Laura exists. PHOTOGRAPH: Laura standing in the open isolation door, pointing to a wall plan of sixteen towers, Eric and Mia listening, cold lab light."
+    },
+    {
+     "id": "P11-04",
+     "text": "سايلس حقن نفسه بسلاحه: يتنفّس الرماد ويأمر الرماديين الضخام. يريد المفتاح كاملًا ليرشّ السلاح من الأبراج الستة عشر كلها، ثم يبيعه لمن يدفع.",
+     "speaker": "لورا",
+     "line": "ستة عشر برجًا ترشّ السلاح بدل الدواء.",
+     "pic": null,
+     "want": "The Heart: a round control chamber behind armoured doors, a central column of screens. Silas Archer, refined, well dressed, ash-pale, breathing out a thin grey mist, hand extended politely; behind him in shadow three big, heavy men of about two metres, crusted with ash over torn work suits.",
+     "to_shoot": "No picture of Silas as a person exists; Saved/AnimPhotos/Silas* are stick-figure animation tests, and Saved/PlayTest/heart_Cam_0 and _1 show an unfinished empty room. PHOTOGRAPH: the Heart: Silas well dressed and ash-pale, hand extended, thin grey mist, three of the tank crew (big men about 2 m tall, ash crust, torn work suits) in shadow behind him."
+    },
+    {
+     "id": "P11-05",
+     "text": "على أرض القلب هوك جريحًا. يرمي نصفه من المفتاح إلى إريك: سايلس كذب عليه من البداية.",
+     "speaker": "هوك",
+     "line": "لأنني أطفأتُ الأبراج... وكان عليّ أن أعرف من صوته.",
+     "pic": null,
+     "want": "Low angle on the chamber floor: Hawke propped on one elbow, suit torn, tossing a small chip; Eric catching it. Silas watching with a sigh in the background. Red emergency light.",
+     "to_shoot": "Nothing exists of Hawke wounded. Film shots of Hawke (N36) are in his office, a different moment. PHOTOGRAPH: floor of the Heart, low camera: Hawke on one elbow in a torn suit throwing the small chip to Eric, Silas behind, red light."
+    },
+    {
+     "id": "P11-06",
+     "text": "يطلق سايلس بوق الوردية فيدخل الضخام. تسقط ميا، فيترك إريك الشريحة تقع من يده ويركض إليها.",
+     "speaker": "إريك",
+     "line": "الشريحة يمكن استعادتها. أنتِ لا.",
+     "big": true,
+     "full": {
+      "shift": -50
+     },
+     "pic": null,
+     "want": "Mid-battle in the Heart. Mia down behind a pillar, laughing through pain; Eric lifting her with both arms; the chip lying on the floor in the open; one of the tank crew, a big man crusted with ash, looming in haze; Laura at a raised console shouting. Red and grey light, no gore.",
+     "to_shoot": "Nothing exists. PHOTOGRAPH: battle in the Heart: Mia down behind a pillar, Eric lifting her with both arms, the chip on the floor in front, one of the tank crew (about 2 m, ash crust) in the haze; no gore. This is a big panel, so it is a priority to shoot."
+    },
+    {
+     "id": "P11-07",
+     "text": "تُدخل لورا الرمز الأخير الذي لا يعرفه غيرها: اسم شون وتاريخ ميلاده. ويسقط سايلس.",
+     "speaker": "سايلس",
+     "line": "...كنتُ أريد... فقط... أن أكون... مهمًا.",
+     "pic": null,
+     "want": "The chamber quiet, haze settling. Silas sitting against the column, fading, looking small; Laura standing over him, sad not angry. Eric and Mia behind, supporting each other; the two chips together on the console.",
+     "to_shoot": "Nothing exists. PHOTOGRAPH: the Heart after the fight: Silas sitting against the column, small and fading, Laura standing over him, Eric and Mia behind holding each other up."
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "title": "الفصلان 14 و15: الاختيار، والبيت",
+   "intro": "المفتاح كاملٌ في أيديهم، والسؤال الذي أجاب عنه هوك يوم الرماد يعود... والجواب هذه المرة للّاعب.",
+   "panels": [
+    {
+     "id": "P12-01",
+     "text": "الاختيار الأخير للّاعب. الأول: فتح الشبكة للجميع؛ تدور الأبراج الستة عشر إلى الأبد، ولا يملك أحد زرّ إطفائها.",
+     "speaker": "لورا",
+     "line": "لن يستطيع أحد — لا أنتم، ولا هوك، ولا أي أحد — أن يطفئها مرةً أخرى.",
+     "pic": null,
+     "want": "The Heart's central console: one screen with sixteen tower marks, fifteen green and one red; the two chips seated in their slots. Laura's ash-grey hand resting beside two large switches; Eric and Mia facing the console.",
+     "to_shoot": "Nothing exists. The red ACCESS DENIED laptop in the film (N08) is another moment and must not stand in here. PHOTOGRAPH: the Heart's console: screen with sixteen tower marks (fifteen green, one red), both chips in their slots, Laura's ash hand by two switches, Eric and Mia in front."
+    },
+    {
+     "id": "P12-02",
+     "text": "لكن لمحو التحكم وحرق مخزون السلاح يجب أن يبقى أحدٌ في الغرفة ليشعل الحريق بيده، ولورا تريد أن تكون هي. الثاني: يحتفظون بالمفتاح، فتدور الأبراج بأمرهم هم.",
+     "speaker": "لورا",
+     "line": "يا ابنتي... أنا ميتةٌ منذ سنتين. دعيني أموت وأنا أُصلح شيئًا.",
+     "pic": null,
+     "want": "Laura holding Mia's face gently with her healthy hand, Mia crying; Eric a step back, looking from the console to the two women. Hawke lying wounded by the wall behind them, watching.",
+     "to_shoot": "Nothing exists; needs the finished Laura model. PHOTOGRAPH: the Heart: Laura holding Mia's face with her healthy hand, Mia crying, Eric one step back, Hawke lying by the wall."
+    },
+    {
+     "id": "P12-03",
+     "text": "النهاية أ (فتحوا الشبكة): تبقى لورا. من خلف الباب المصفّح تدلّ ميا على ملاحظاتها لصنع المصل، وتصفّر لحنًا كان شون يصفّره.",
+     "speaker": "لورا",
+     "line": "تنفّسوا. معي. واحد... اثنان...",
+     "pic": null,
+     "want": "The closed armoured door from outside, a warm orange glow growing at its edges. Eric holding Mia tight in front of it, a radio in her hand. Quiet, no flames shown directly.",
+     "to_shoot": "Nothing exists. PHOTOGRAPH: outside the closed armoured door, warm orange light at its edges, Eric holding Mia, a radio in her hand."
+    },
+    {
+     "id": "P12-04",
+     "text": "مع الشروق يخضرّ البرج الأخير، برج المختبر. تدور الأبراج الستة عشر كلها معًا، من الشمال إلى الجنوب، وينسحب الرماد عن هارلو.",
+     "speaker": "الراوي",
+     "line": "وانسحب الرماد عن هارلو مثل ضباب الصباح.",
+     "big": true,
+     "pic": null,
+     "want": "Wide sunrise over the whole city and coast: sixteen giant towers lit green with turning fans, the grey haze rolling away like morning fog, first clear blue sky. Tiny people on roofs taking off their masks.",
+     "to_shoot": "No sunrise picture with the giant stations. Docs/Steam/Screenshots/09_purifier_day.png and film shot S16 use the old towers; Saved/PlantPhotos/giant/film_front.png is one unlit giant station in Blender with block houses on bare ground, a model test, not Harlow. PHOTOGRAPH: high above Harlow at sunrise, several giant stations lit green with fans turning, grey haze withdrawing, clear sky. This is a big panel, so it is a priority to shoot."
+    },
+    {
+     "id": "P12-05",
+     "text": "البيت: يحمل إريك الكرسي الأحمر إلى سطح البيت الأزرق. دانيال استيقظ بعد المصل، وإريك يضع في يد ميا مفتاح البيت ويقول إن الكرسي يتّسع لاثنين؛ «لا يتّسع» تضحك، فيجيب: «سنتعلم معًا».",
+     "speaker": "إريك",
+     "line": "هذه المرة لم أغلق الباب.",
+     "big": true,
+     "full": {
+      "side": "left",
+      "pos": 0,
+      "fade": [
+       470,
+       760
+      ]
+     },
+     "pic": {
+      "src": "Saved/PlayTest/c15c_01_t0.png",
+      "crop": [
+       0.18,
+       0.14,
+       0.78,
+       0.74
+      ],
+      "quality": "good",
+      "note": "Chapter 15 scene in the game: golden light, Eric on the red-planked flat roof with the red folding chair he has just carried up, Mia facing him. The crop removes the window bar, debug text and subtitle (cut line is just above the subtitle, do not extend it down); the chair's feet are cut slightly. It shows the arrival with the chair, not the two sitting on it. Alternative with close faces: c15c_19_t48.png, crop [0.16, 0.115, 0.785, 0.74] (heads bowed, no chair visible). Better later: a clean photo of both sitting on the chair, from the front."
+     },
+     "want": "Flat roof of the blue house at sunrise, green tower in the distance. Eric and Mia squeezed together on the ugly red armchair, her head on his shoulder, an old house key in her hand. Golden light, clean air."
+    },
+    {
+     "id": "P12-06",
+     "text": "في مدرسة الملاذ يكتب والتر درس التاريخ: «دخل غريبان قرية...». الأطفال يعرفون القصة، ويشيرون إلى الخلف حيث يجلس الجندي الذي يعدّ والممرضة التي تخيط.",
+     "speaker": "والتر",
+     "line": "التاريخ ليس حروبًا فقط يا روبي. أحيانًا يكون أناسًا يتعلمون أن يثقوا ببعضهم.",
+     "pic": {
+      "src": "Saved/PlayTest/c15s2_20_t50.png",
+      "crop": [
+       0.2,
+       0.115,
+       0.825,
+       0.74
+      ],
+      "quality": "usable",
+      "note": "Chapter 15 school scene in the game: open-air class in Haven with blackboard, desk and benches, Eric and Mia seen from behind, one child on the bench, sunny, no masks. The crop removes debug text and subtitle (do not extend it down). Weak points: Walter cannot be seen, there is only one child and it is outdoors, not a classroom. Better later: Walter at the blackboard, Hailey, Ruby and other children turning to point at Eric and Mia."
+     },
+     "want": "Bright new classroom in Haven. Walter at a blackboard, Hailey and other children laughing and pointing to the back row where Eric and Mia sit holding hands; Lily leaning in the doorway. Sun through open windows, no masks anywhere."
+    },
+    {
+     "id": "P12-07",
+     "text": "النهاية أ+ (الشبكة مفتوحة، وأوين كان قد بقي عينًا في القلعة): هوك الجريح يبقى للحريق بدل لورا. عرف أن أوين يكذب عليه ولم يقتله، والآن يفهم لماذا؛ ولورا تعيش وتعلّم أطفال الملاذ.",
+     "speaker": "هوك",
+     "line": "سأبقى أنا. أنا أطفأتها. وأنا أشغّلها.",
+     "pic": null,
+     "want": "Two-part image. Left: Hawke, helped to his feet by Eric, walking alone toward the central column, almost smiling. Right, later: Laura at the Haven blackboard teaching children, Mia smiling at her; a cup of tea left on a scorched floor.",
+     "to_shoot": "Nothing exists. PHOTOGRAPH two pictures: Hawke, wounded, walking alone to the central column of the Heart with Eric behind him; and Laura at the Haven blackboard teaching children, Mia smiling at her."
+    },
+    {
+     "id": "P12-08",
+     "text": "النهاية ب (احتفظوا بالمفتاح): بعد سنة، إريك وحده في مكتب هوك. قرية في الشمال ستتأخر في دفع حصتها؛ وميا هناك في مستوصفها، تقول إنه إن أطفأ البرج فستفتحه بيدها.",
+     "speaker": "الراوي",
+     "line": "عاد الهواء إلى هارلو. لكن ليس للجميع. ورجلٌ واحد يجلس خلف بابٍ... أغلقه بنفسه.",
+     "pic": null,
+     "want": "Hawke's old office in the Citadel, dusk. Eric alone behind the desk with the globe on it, head down over papers, a single switch panel at his hand; Walter standing at the closed door, older and sad. Cold light, long shadows.",
+     "to_shoot": "No picture of Eric in Hawke's office. The film has the office itself (N35, globe on the desk), but the hand in that shot is Hawke's and it belongs to the opening, so it is not offered as this moment. PHOTOGRAPH: film office set, cold dusk light: Eric alone behind the desk with the globe, head down over papers, a switch panel by his hand, Walter at the closed door."
+    },
+    {
+     "id": "P12-09",
+     "text": "المشهد الأخير (بعد النهاية أ): ميا لم تعد تكتب له، صارت تكلّمه. ثم يخرج من الراديو صوت غريب من الشمال، خلف الجبال: عندهم ناس، ويسألون هل يسمعهم أحد. تنظر ميا إلى إريك.",
+     "speaker": "إريك",
+     "line": "...بعد أن نُصلح السطح.",
+     "pic": null,
+     "want": "Evening on the roof of the blue house. The closed notebook and an old radio with a glowing dial beside the red chair; Mia turned toward Eric with a mischievous smile, Eric holding a hammer and a roof plank, already giving in. Far north, blue mountains.",
+     "to_shoot": "The last scene was only captured with faults: Saved/PlayTest/c15s2_26 to 30 and c15s_26 to 30 show Eric in a gas mask or cut-off bodies at night on the Haven square, with subtitles. PHOTOGRAPH: evening on the blue house roof: red chair, closed notebook, old radio with a glowing dial, Mia turned to Eric smiling, Eric with a hammer and a plank, no masks, mountains to the north."
+    }
+   ]
+  }
+ ],
+ "q_title": "والآن رأيك",
+ "q_intro": "كن صريحًا. لكل إطار رقم، فاكتب الرقم بجانب ملاحظتك.",
+ "questions": [
+  "في أي صفحة شعرت بالملل أو أردت أن تقفز إلى ما بعدها؟ قل رقم الصفحة بصراحة.",
+  "أين تهت؟ هل هناك لحظة سألت فيها «من هذا؟» أو «لماذا فعل ذلك؟» ولم تجد الجواب؟",
+  "هل فهمت الفرق بين المرض الأول قبل سبع سنوات والرماديين؟ وهل فهمت كيف يتحكم هوك بالأبراج؟ اشرحه بكلماتك.",
+  "من الشخصية التي أحببتها أكثر، ومن التي لم تصدّقها أو لم تهتم لها؟ ولماذا؟",
+  "متى عرفتَ أو خمّنتَ ما كان خلف البوابة؟ وهل كانت لحظة اعتراف إريك لميا ومسامحتها له مقنعة أم سريعة؟",
+  "أي نهاية كنت ستختار: فتح الشبكة للجميع أم الاحتفاظ بالمفتاح؟ وأي نهاية بقيت في رأسك بعد أن أغلقت الكتاب؟",
+  "لو كان الجزء الأول (الغابة حتى الملاذ) مجانيًّا، هل كنت ستجرّبه؟ وهل كنت ستدفع لتكمل القصة؟ ما الذي كان سيجعلك تقول نعم بلا تردد؟"
+ ]
+}
